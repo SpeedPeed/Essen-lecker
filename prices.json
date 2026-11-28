@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-11-27",
+ "fetched": "2026-11-28",
  "stores": {
   "billa": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-28",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -503,9 +503,10 @@
     },
     "schupfnudeln": {
      "name": "Omis Schmankerl Schupfnudeln",
-     "price": 3.19,
+     "price": 2.39,
      "qty": 500,
-     "date": "2026-07-26"
+     "date": "2026-11-28",
+     "was": 3.19
     },
     "schnitzelfleisch": {
      "name": "Clever Schweinsschnitzel",
@@ -1351,7 +1352,7 @@
    }
   },
   "lidl": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-28",
    "offersOnly": true,
    "items": {
     "thunfisch": {
@@ -1461,7 +1462,7 @@
    }
   },
   "penny": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-28",
    "offersOnly": true,
    "items": {
     "lachs": {
@@ -1558,7 +1559,7 @@
    }
   },
   "hofer": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-28",
    "offersOnly": true,
    "items": {
     "aepfel": {
