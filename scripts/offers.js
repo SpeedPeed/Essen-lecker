@@ -24,7 +24,7 @@ async function fetchAll() {
 function packOfOffer(o) {
   const u = o.unit && o.unit.shortName, ref = o.referencePrice;
   if (!ref || !o.price) return null;
-  if (u === 'kg' && Math.abs(o.price - ref) < 0.005 && /kg|kilo/i.test(o.description || 'kg')) return { unit: 'g', q: 1000, weighted: true }; // Thekenware: Preis pro kg
+  if (u === 'kg' && Math.abs(o.price - ref) < 0.005 && /(per|je|pro)\s*(kg|kilo)/i.test(o.description || '')) return { unit: 'g', q: 1000, weighted: true }; // Thekenware: Preis pro kg
   if (u === 'kg') return { unit: 'g', q: Math.round(o.price / ref * 1000) };
   if (u === 'l') return { unit: 'ml', q: Math.round(o.price / ref * 1000) };
   if (u === 'Stk') return { unit: 'stk', q: Math.round(o.price / ref) || 1 };
@@ -42,7 +42,7 @@ function matchOffers(all, RULES, X, regular, today) {
     if (!pk) continue;
     for (const [id, [re, ex, min, max]] of Object.entries(RULES)) {
       const ing = D.INGREDIENTS[id], want = ing.unit === 'g' || ing.unit === 'ml' ? ing.unit : 'stk';
-      if (pk.unit !== want || (!pk.weighted && (pk.q < min / 2 || pk.q > max * 2))) continue;
+      if (pk.unit !== want || (!pk.weighted && (pk.q < min || pk.q > max))) continue; // gleiche Spanne wie Regal; Thekenware (Kilopreis) wird umgerechnet
       if (!new RegExp(re, 'i').test(name) || new RegExp([ex, X].filter(Boolean).join('|'), 'i').test(name)) continue;
       const unitPrice = o.price / pk.q, reg = regular(store, id);
       const qty = pk.weighted ? ing.packQty : pk.q, price = pk.weighted ? +(unitPrice * qty).toFixed(2) : o.price;

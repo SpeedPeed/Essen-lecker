@@ -90,12 +90,6 @@
      "qty": 250,
      "date": "2026-07-30"
     },
-    "bergkaese": {
-     "name": "Clever Cheddar Käse gerieben",
-     "price": 2.99,
-     "qty": 250,
-     "date": "2026-10-01"
-    },
     "mozzarella": {
      "name": "Clever Mozzarella",
      "price": 0.75,
@@ -109,17 +103,10 @@
      "date": "2026-06-03"
     },
     "frankfurter": {
-     "name": "Vega Vita Frankfurter",
-     "price": 1.99,
-     "qty": 180,
-     "was": 2.45,
-     "offer": {
-      "adv": "BILLA",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "proteinreich, 180 g"
-     }
+     "name": "Hofstädter Fair zum Tier Sacherwürstel",
+     "price": 5.49,
+     "qty": 320,
+     "date": "2026-11-19"
     },
     "topfen": {
      "name": "Clever Topfen 20%",
@@ -340,10 +327,10 @@
      "date": "2026-11-12"
     },
     "apfelmus": {
-     "name": "Alnatura Apfelmark",
-     "price": 2.69,
-     "qty": 700,
-     "date": "2025-09-15"
+     "name": "Machland Apfelmus",
+     "price": 2.19,
+     "qty": 560,
+     "date": "2025-11-18"
     },
     "lasagne": {
      "name": "Clever Lasagne",
@@ -454,17 +441,10 @@
      "date": "2026-11-22"
     },
     "lachs": {
-     "name": "Clever Lachsfilet",
-     "price": 1.69,
-     "qty": 100,
-     "was": 1.8,
-     "offer": {
-      "adv": "BILLA PLUS",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "im Fischregal, im Ganzen verpackt, in Selbstbedienung, ca. 1 Kilo, per 100 g"
-     }
+     "name": "Clever Wildlachsfilet ohne Haut",
+     "price": 4.49,
+     "qty": 250,
+     "date": "2026-11-22"
     },
     "garnelen": {
      "name": "Clever Riesengarnelen geschält",
@@ -617,30 +597,16 @@
      "date": "2026-09-08"
     },
     "parmesan": {
-     "name": "Despar Premium Grana Padano Riserva",
-     "price": 7.99,
-     "qty": 350,
-     "was": 9.99,
-     "offer": {
-      "adv": "SPAR",
-      "from": "2026-11-18",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "D.O.P. ca. 19% Fett absolut, aus past. Kuhmilch aus den Regionen Lombardei, Piemont, Veneto und der Provinz Trento hergestellter und mind. 20 Monate gereifter, würziger Hartkäse (herkunftsgeschützt), 350 g"
-     }
+     "name": "DESPAR Grana Padano gehobelt",
+     "price": 2.39,
+     "qty": 100,
+     "date": "2024-11-20"
     },
     "frankfurter": {
-     "name": "Tann Frankfurter",
-     "price": 2.1,
-     "qty": 300,
-     "was": 3.6,
-     "offer": {
-      "adv": "SPAR",
-      "from": "2026-11-25",
-      "to": "2026-12-16",
-      "loyalty": false,
-      "note": "HINWEIS: MIT GUTSCHEIN 1-kg-Packung, Beim Kauf von 1 Packung"
-     }
+     "name": "TANN Frankfurter 2 Paar per 250g-Packung",
+     "price": 3.39,
+     "qty": 250,
+     "date": "2023-01-02"
     },
     "topfen": {
      "name": "SPAR Österreichischer Speisetopfen",
@@ -1038,19 +1004,6 @@
       "note": "in Sonnenblumenöl 185 g oder Thunfisch natur 195 g"
      }
     },
-    "mozzarella": {
-     "name": "Milbona Mozzarella",
-     "price": 1.29,
-     "qty": 250,
-     "was": 1.76,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "je 250 g"
-     }
-    },
     "schinken": {
      "name": "Dulano Delikatess Kochhinterschinken",
      "price": 2.49,
@@ -1116,19 +1069,6 @@
       "note": "HINWEIS: MIT LIDL PLUS APP Klasse I per Stk."
      }
     },
-    "karotten": {
-     "name": "Karotten",
-     "price": 1.69,
-     "qty": 2012,
-     "was": 2.49,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "aus Österreich, Klasse I, je 2 kg"
-     }
-    },
     "pute": {
      "name": "Putengeschnetzeltes",
      "price": 3.49,
@@ -1142,19 +1082,6 @@
       "note": "Aus dem Putenbrustfilet Je 400 g"
      }
     },
-    "schnitzel": {
-     "name": "Schweinsschnitzel",
-     "price": 12.99,
-     "qty": 1799,
-     "was": 19.18,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "Familienpackung Je 1,8 kg"
-     }
-    },
     "parmesan": {
      "name": "Milbona Grana Padano",
      "price": 3.29,
@@ -1166,19 +1093,6 @@
       "to": "2026-12-02",
       "loyalty": false,
       "note": "gerieben, je 200 g"
-     }
-    },
-    "fischstaebchen": {
-     "name": "Ocean Sea Fischstäbchen",
-     "price": 4.99,
-     "qty": 901,
-     "was": 5.33,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "900 g"
      }
     },
     "eier": {
@@ -1196,9 +1110,9 @@
     },
     "schwarzbrot": {
      "name": "Hausbrot",
-     "price": 0.59,
-     "qty": 500,
-     "was": 0.81,
+     "price": 1.19,
+     "qty": 1000,
+     "was": 1.61,
      "offer": {
       "adv": "Lidl",
       "from": "2026-12-02",
@@ -1209,9 +1123,9 @@
     },
     "rindsgulasch": {
      "name": "Wiesentaler Gulaschfleisch XXL",
-     "price": 3.5,
-     "qty": 500,
-     "was": 6.67,
+     "price": 6.99,
+     "qty": 1000,
+     "was": 13.33,
      "offer": {
       "adv": "Lidl",
       "from": "2026-12-02",
@@ -1222,9 +1136,9 @@
     },
     "huhn": {
      "name": "Hendlbrustfilets XXL",
-     "price": 3.08,
-     "qty": 400,
-     "was": 4.32,
+     "price": 7.69,
+     "qty": 1000,
+     "was": 10.79,
      "offer": {
       "adv": "Lidl",
       "from": "2026-12-02",
@@ -1244,19 +1158,6 @@
       "to": "2026-12-05",
       "loyalty": true,
       "note": "HINWEIS: MIT LIDL PLUS APP Je 500 g"
-     }
-    },
-    "garnelen": {
-     "name": "Deluxe White Tiger Garnelen",
-     "price": 8.99,
-     "qty": 720,
-     "was": 14.21,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-25",
-      "to": "2026-12-24",
-      "loyalty": false,
-      "note": "ASC Roh, leicht zu schälen 720 g"
      }
     }
    }
@@ -1278,19 +1179,6 @@
       "note": "375 g"
      }
     },
-    "eier": {
-     "name": "Ich bin Österreich Eier",
-     "price": 2.99,
-     "qty": 15,
-     "was": 3.8,
-     "offer": {
-      "adv": "PENNY",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "Gewichtsklasse M 15 Stk."
-     }
-    },
     "pute": {
      "name": "Delikatessa Putenschnitzel",
      "price": 5.99,
@@ -1306,9 +1194,9 @@
     },
     "rindsgulasch": {
      "name": "Rindsgulaschfleisch",
-     "price": 6,
-     "qty": 500,
-     "was": 6.89,
+     "price": 11.99,
+     "qty": 1000,
+     "was": 13.78,
      "offer": {
       "adv": "PENNY",
       "from": "2026-11-25",
@@ -1329,19 +1217,6 @@
       "loyalty": false,
       "note": "od. Rotkraut Kl. I, pro kg"
      }
-    },
-    "baguette": {
-     "name": "Ich bin Österreich Jumbo Baguette",
-     "price": 0.99,
-     "qty": 401,
-     "was": 1.61,
-     "offer": {
-      "adv": "PENNY",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "klassisches Weizenbaguette – außen knusprig und innen flaumig 400g"
-     }
     }
    }
   },
@@ -1360,19 +1235,6 @@
       "to": "2026-12-03",
       "loyalty": false,
       "note": "300 g"
-     }
-    },
-    "erdaepfel": {
-     "name": "Kartoffeln",
-     "price": 3.49,
-     "qty": 4986,
-     "was": 4.99,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-11-29",
-      "to": "2026-12-03",
-      "loyalty": false,
-      "note": "aus Österreich Klasse I 5 kg"
      }
     },
     "zwiebel": {
