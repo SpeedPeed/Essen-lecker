@@ -24,6 +24,7 @@ async function fetchAll() {
 function packOfOffer(o) {
   const u = o.unit && o.unit.shortName, ref = o.referencePrice;
   if (!ref || !o.price) return null;
+  if (u === 'kg' && Math.abs(o.price - ref) < 0.005 && /kg|kilo/i.test(o.description || 'kg')) return { unit: 'g', q: 1000, weighted: true }; // Thekenware: Preis pro kg
   if (u === 'kg') return { unit: 'g', q: Math.round(o.price / ref * 1000) };
   if (u === 'l') return { unit: 'ml', q: Math.round(o.price / ref * 1000) };
   if (u === 'Stk') return { unit: 'stk', q: Math.round(o.price / ref) || 1 };
@@ -41,14 +42,15 @@ function matchOffers(all, RULES, X, regular, today) {
     if (!pk) continue;
     for (const [id, [re, ex, min, max]] of Object.entries(RULES)) {
       const ing = D.INGREDIENTS[id], want = ing.unit === 'g' || ing.unit === 'ml' ? ing.unit : 'stk';
-      if (pk.unit !== want || pk.q < min / 2 || pk.q > max * 2) continue;
+      if (pk.unit !== want || (!pk.weighted && (pk.q < min / 2 || pk.q > max * 2))) continue;
       if (!new RegExp(re, 'i').test(name) || new RegExp([ex, X].filter(Boolean).join('|'), 'i').test(name)) continue;
       const unitPrice = o.price / pk.q, reg = regular(store, id);
-      const was = o.oldPrice || (reg ? +(reg * pk.q).toFixed(2) : null);
-      if (!was || o.price > was * 0.97 || (reg && unitPrice >= reg)) continue; // keine echte Ersparnis ggü. günstigstem Regalprodukt
+      const qty = pk.weighted ? ing.packQty : pk.q, price = pk.weighted ? +(unitPrice * qty).toFixed(2) : o.price;
+      const was = pk.weighted ? (o.oldPrice ? +(o.oldPrice / 1000 * qty).toFixed(2) : reg ? +(reg * qty).toFixed(2) : null) : o.oldPrice || (reg ? +(reg * pk.q).toFixed(2) : null);
+      if (!was || price > was * 0.97 || (reg && unitPrice >= reg)) continue; // keine echte Ersparnis ggü. günstigstem Regalprodukt
       const cur = res[store] && res[store][id];
       if (cur && cur.price / cur.qty <= unitPrice) continue;
-      (res[store] ||= {})[id] = { name: name.trim(), price: o.price, qty: pk.q, was,
+      (res[store] ||= {})[id] = { name: name.trim(), price, qty, was,
         offer: { adv: o.advertisers[0].name, from: v.from.slice(0, 10), to: v.to.slice(0, 10), loyalty: !!o.requiresLoyalityMembership, note: o.description || '' } };
     }
   }

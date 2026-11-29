@@ -135,6 +135,10 @@ function vPlan() {
     ${!S.plan.length ? `<div class="card"><p>Keine passenden Rezepte für deine Filter gefunden. Passe dein Profil an.</p></div>` : ''}
     ${days.map(d => `<div class="daylabel">${dayLabel(d)}</div>${S.plan.map((s, i) => s.date !== d ? '' : slotCard(s, i)).join('')}`).join('')}`;
 }
+// Top-50-Markierung (LECKER) + Aktions-Badge
+const topEntry = r => r.top && D.TOP_LIST.find(t => t.rank === r.top);
+const topTag = r => r.top ? `<span class="tag top">⭐ Top ${r.top}</span>` : '';
+const badges = r => topTag(r) + offerTag(r);
 const offerTag = r => P.offersIn(r, S.profile).length ? '<span class="tag offer">🏷 Aktion</span>' : '';
 function vOffers() {
   const p = S.profile, st = P.store(p), list = P.offers(p), rs = recipes().filter(r => P.eligible(r, p)), planned = S.plan.map(s => s.rid);
@@ -165,7 +169,7 @@ function slotCard(s, i) {
   const r = R(s.rid);
   if (!r) return '';
   return `<div class="card day"><button style="display:contents" data-a="recipe" data-id="${r.id}">${photo(r)}<div class="grow" style="text-align:left">
-    <span class="tag">${both ? MEAL[s.meal] + ' · ' : ''}${esc(r.cat)}</span>${offerTag(r)}<h3>${esc(r.title)}</h3>
+    <span class="tag">${both ? MEAL[s.meal] + ' · ' : ''}${esc(r.cat)}</span>${badges(r)}<h3>${esc(r.title)}</h3>
     <div class="meta"><span>⏱ ${fmtTime(r.time)}</span><span>👥 ${fmtServ(P.servings(S.profile))}</span><span class="price">${eur(P.shareCost(r, S.profile), 0)}</span></div></div></button>
     <button class="swap" data-a="swap" data-i="${i}" aria-label="Gericht tauschen">⇄</button></div>`;
 }
@@ -187,7 +191,7 @@ function vSwapSheet() {
       ${slot.rid ? `<div class="muted" style="margin-top:6px;font-size:13px">Spart ${eur(cur - P.weekCost(rids.map((x, j) => j === i ? null : x), recipes(), p).total)} – Zutaten fallen aus der Einkaufsliste.</div>` : ''}</div>
     <h3 style="margin-top:16px">Anderes Gericht</h3>
     ${alts.map(({ r, t }) => { const d = t - cur, over = t > p.budget;
-      return `<button class="alt" data-a="pick" data-id="${r.id}">${photo(r)}<div class="grow"><b>${esc(r.title)}</b> ${offerTag(r)}
+      return `<button class="alt" data-a="pick" data-id="${r.id}">${photo(r)}<div class="grow"><b>${esc(r.title)}</b> ${badges(r)}
       <div class="meta"><span>⏱ ${fmtTime(r.time)}</span><span class="${over ? 'over' : 'price'}">${d > 0.005 ? '+' : ''}${eur(d)} Woche</span>${over ? '<span class="over">über Budget</span>' : ''}${rids.includes(r.id) ? '<span>· schon in dieser Woche</span>' : ''}</div></div></button>`; }).join('')}
   </div></div>`;
 }
@@ -213,9 +217,11 @@ function vRecipe() {
   const fav = S.favs.includes(r.id);
   return `<div class="row between" style="margin-bottom:12px"><button class="back" data-a="go" data-id="${ui.back}" aria-label="Zurück">←</button>
     <button class="back" data-a="fav" data-id="${r.id}" aria-label="Favorit" aria-pressed="${fav}">${fav ? '♥' : '♡'}</button></div>
-    ${photo(r, 'hero')}${credit(r.id)}<span class="tag">${esc(r.cat)}</span>${offerTag(r)}<h1 style="margin-top:8px">${esc(r.title)}</h1>
+    ${photo(r, 'hero')}${credit(r.id)}<span class="tag">${esc(r.cat)}</span>${badges(r)}<h1 style="margin-top:8px">${esc(r.title)}</h1>
     <div class="meta" style="font-size:14px;margin-bottom:16px"><span>⏱ ${fmtTime(r.time)}</span><span>👥 ${fmtServ(sv)} Portionen</span><span class="price">${eur(P.shareCost(r, p))}</span></div>
     ${P.eligible(r, p) ? '' : `<div class="card sand over">Passt nicht zu deinem Profil (Ernährung, Allergie, Abneigung oder Küchengerät).</div>`}
+    ${topEntry(r) ? `<div class="card top-card">⭐ <b>Platz ${r.top}</b> der <a href="${D.TOP_SOURCE.url}" target="_blank" rel="noopener">${esc(D.TOP_SOURCE.title)}</a>${topEntry(r).rating ? ` · ${topEntry(r).rating.toLocaleString('de-AT')} ★` : ''}
+      <div class="muted" style="margin-top:4px">Eigene Piatto-Version mit Zutaten aus österreichischen Supermärkten. <a href="${esc(topEntry(r).url)}" target="_blank" rel="noopener">Original „${esc(topEntry(r).title)}“ bei ${D.TOP_SOURCE.name} ↗</a></div></div>` : ''}
     <div class="card"><h3>Pro Portion</h3>${donut(r.m)}</div>
     <div class="card"><h3>Zutaten für ${fmtServ(sv)} Portionen</h3>${Object.entries(r.ing).map(([id, a]) => { const g = D.INGREDIENTS[id];
       return `<div class="ing"><span>${esc(g.name)}${P.packOf(id, p).was && !g.flags.includes('pantry') ? ' <span class="tag offer">Aktion</span>' : ''}</span><span class="muted">${fmtQty(a * sv, g.unit)}</span></div>`; }).join('')}</div>
@@ -296,17 +302,26 @@ function listText() {
 // ---------- Entdecken ----------
 function discoverList() {
   const q = ui.q.trim().toLowerCase(), p = S.profile;
+  if (ui.filter === 'top') return topList(q);
   const rs = recipes().filter(r => (ui.filter === 'alle' || (ui.filter === 'fav' && S.favs.includes(r.id)) || (ui.filter === 'passt' && P.eligible(r, p)) || (ui.filter === 'eigene' && r.custom))
     && (!q || (r.title + ' ' + r.cat + ' ' + Object.keys(r.ing).map(i => D.INGREDIENTS[i].name).join(' ')).toLowerCase().includes(q)));
-  return rs.length ? rs.map(r => `<div class="card day"><button style="display:contents" data-a="recipe" data-id="${r.id}">${photo(r)}<div class="grow" style="text-align:left"><span class="tag">${esc(r.cat)}</span>${offerTag(r)}
-    <h3>${esc(r.title)}</h3><div class="meta"><span>⏱ ${fmtTime(r.time)}</span><span>${r.m[0]} kcal</span><span class="price">${eur(P.shareCost(r, p))}</span></div></div></button>
-    <button class="swap" data-a="fav" data-id="${r.id}" aria-label="Favorit" aria-pressed="${S.favs.includes(r.id)}">${S.favs.includes(r.id) ? '♥' : '♡'}</button></div>`).join('') : '<p class="muted">Keine Rezepte gefunden.</p>';
+  const teaser = ui.filter === 'alle' && !q ? `<button class="card top-teaser" data-a="filter" data-id="top"><span style="font-size:28px">⭐</span><div class="grow" style="text-align:left"><b>Die 50 beliebtesten Rezepte</b><div class="muted">Von ${D.TOP_SOURCE.name} – ${D.RECIPES.filter(r => r.top).length} davon als Piatto-Version planbar</div></div><span aria-hidden="true">›</span></button>` : '';
+  return teaser + (rs.length ? rs.map(recipeCard).join('') : '<p class="muted">Keine Rezepte gefunden.</p>');
+}
+const recipeCard = r => `<div class="card day"><button style="display:contents" data-a="recipe" data-id="${r.id}">${photo(r)}<div class="grow" style="text-align:left"><span class="tag">${esc(r.cat)}</span>${badges(r)}
+    <h3>${esc(r.title)}</h3><div class="meta"><span>⏱ ${fmtTime(r.time)}</span><span>${r.m[0]} kcal</span><span class="price">${eur(P.shareCost(r, S.profile))}</span></div></div></button>
+    <button class="swap" data-a="fav" data-id="${r.id}" aria-label="Favorit" aria-pressed="${S.favs.includes(r.id)}">${S.favs.includes(r.id) ? '♥' : '♡'}</button></div>`;
+function topList(q) {
+  const rows = D.TOP_LIST.filter(t => !q || t.title.toLowerCase().includes(q) || (recipes().find(r => r.top === t.rank) || { title: '' }).title.toLowerCase().includes(q));
+  return `<div class="card sand"><b>⭐ ${esc(D.TOP_SOURCE.title)}</b><div class="muted" style="margin-top:4px">Gereiht nach Beliebtheit bei ${D.TOP_SOURCE.name}. ${D.RECIPES.filter(r => r.top).length} Hauptgerichte gibt's als Piatto-Version mit österreichischen Zutaten, Preisen und Einkaufsliste – Desserts & Brot nur als Link. <a href="${D.TOP_SOURCE.url}" target="_blank" rel="noopener">Zur Liste ↗</a></div></div>
+    ${rows.map(t => { const r = recipes().find(x => x.top === t.rank);
+      return r ? recipeCard(r) : `<a class="card day link-only" href="${esc(t.url)}" target="_blank" rel="noopener"><div class="photo" style="background:var(--sand)">🔗</div><div class="grow"><span class="tag top">⭐ Top ${t.rank}</span><h3>${esc(t.title)}</h3><div class="meta">Dessert/Gebäck – nur bei ${D.TOP_SOURCE.name} ↗</div></div></a>`; }).join('') || '<p class="muted">Nichts gefunden.</p>'}`;
 }
 function vDiscover() {
   if (ui.form) return vForm();
   return `<div class="row between"><h1>Entdecken</h1><button class="btn small" data-a="newrecipe">+ Eigenes Rezept</button></div>
     <input type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(ui.q)}" data-i="q" aria-label="Suche" style="margin:8px 0 12px">
-    <div class="chips" style="margin-bottom:12px">${[['alle', 'Alle'], ['passt', 'Passt zu mir'], ['fav', '♥ Favoriten'], ['eigene', 'Eigene']].map(([id, l]) => `<button class="chip" ${sel(ui.filter === id)} data-a="filter" data-id="${id}">${l}</button>`).join('')}</div>
+    <div class="chips" style="margin-bottom:12px">${[['alle', 'Alle'], ['top', '⭐ Top 50'], ['passt', 'Passt zu mir'], ['fav', '♥ Favoriten'], ['eigene', 'Eigene']].map(([id, l]) => `<button class="chip" ${sel(ui.filter === id)} data-a="filter" data-id="${id}">${l}</button>`).join('')}</div>
     <div id="dlist">${discoverList()}</div>`;
 }
 function vForm() {

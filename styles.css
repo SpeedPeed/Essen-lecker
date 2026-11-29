@@ -75,6 +75,12 @@ a { color: inherit; }
 .price { font-weight: 700; color: var(--sage); }
 .over { color: var(--danger); }
 
+/* Top 50 */
+.tag.top { background: var(--espresso); color: #fff; margin-left: 4px; }
+.top-card { border-left: 4px solid var(--gold); }
+.top-teaser { display: flex; gap: 12px; align-items: center; width: 100%; background: linear-gradient(135deg, #fff, var(--sand)); }
+.link-only { text-decoration: none; color: inherit; opacity: .85; }
+
 /* Bring! */
 .btn.bring { display: block; width: 100%; margin-top: 8px; background: #E5464B; color: #fff; }
 

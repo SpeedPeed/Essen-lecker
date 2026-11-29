@@ -8,7 +8,7 @@ const STORES = ['billa', 'spar'];
 // shortcut: nur BILLA wird bei heisse-preise.io täglich aktualisiert (SPAR zuletzt 09/2026, HOFER/MPREIS/UNIMARKT älter) – weitere Märkte ergänzen, sobald deren Daten wieder aktuell sind.
 
 // Zutat → [Muss-Regex, Ausschluss-Regex, min, max] (Menge in der Einheit aus data.js)
-const X = 'bio|demeter|zurück zum ursprung|ja! natürlich|natur\\*pur|vegan|laktosefrei|baby|kotányi|purina|hund|katze';
+const X = 'bio|demeter|zurück zum ursprung|ja! natürlich|natur\\*pur|vegan|laktosefrei|baby|kotányi|purina|hund|katze|schär|glutenfrei';
 const RULES = {
   erdaepfel: ['erdäpfel|kartoffel', 'süß|chips|püree|knödel|teig|pommes|rösti|wedges|puffer|salat|gnocchi|kroketten', 1500, 2500],
   zwiebel: ['^(\\S+ )?zwiebel', '\\d+ ?kg|rot|frühling|röst|gemüse|suppe|chips|würfel|perl|gewürz|creme', 500, 3000],
@@ -86,6 +86,20 @@ const RULES = {
   suppennudeln: ['suppennudeln|fadennudeln|suppen-nudeln|buchstaben', 'free from|glutenfrei|bio|vollkorn|dinkel|instant|huhn|hühner|rind|suppe mit|cup|becher|tasse|fertig', 200, 500],
   fischstaebchen: ['fischstäbchen', 'bio|vegan|veggie|mini|burger|wrap|käse|kinder', 300, 600],
   blaetterteig: ['blätterteig', 'bio|vegan|dinkel|vollkorn|tasche|gefüllt|strudel|schnecke|stange|kipferl|brezel|croissant|plunder|torte|apfel|topfen|spinat|schinken|käse|würstel|pizza|snack|mini|quadrate|eckerl', 250, 300],
+  frischkaese: ['frischkäse', 'kräuter|knoblauch|paprika|chili|schnittlauch|meerrettich|kren|honig|feige|lachs|light|leicht|0,2|balance|ziege|bio|frucht|tomate|olive|pfeffer|walnuss|gurke|bärlauch|curry|dattel|preiselbeer|röllchen|torte|kuchen|creme brulee|dessert|aufstrich|vegan|hafer|mandel|cashew|snack|dip|mini|portion|würfel|scheiben|rolle', 150, 300],
+  tortellini: ['tortellini', 'frosta|bolognese|sahne|bio|vegan|veggie|tk|tiefkühl|sauce|soße|salat|pfanne|fertig|gericht|vollkorn|dinkel|getrocknet|trocken|fleisch|schinken|prosciutto|rind|pilz|lachs|kürbis|gemüse|tomate|pesto|trüffel|spinat', 200, 500],
+  pute: ['puten(brust|geschnetzeltes|schnitzel|filet)|putenbrust', 'bio|wurst|schinken|aufschnitt|scheiben|gegrillt|gebraten|paniert|nuggets|knusp|mariniert|gewürzt|curry|kebab|gyros|salat|suppe|dose|tk|tiefkühl|innen|cordon|gefüllt|spieß|aufstrich|katze|hund|braten|keule|flügel|faschiert|leber|herz|räucher|geräuchert|kräuter|paprika|pfeffer|toast|sandwich', 300, 1000],
+  schnitzel: ['(schweins?|schweine)(schnitzel|karree|lachs)|schnitzel vom schwein|schweineschnitzel', 'bio|wiener art|paniert|panier|cordon|gefüllt|natur.*paniert|fertig|tk|tiefkühl|kalb|pute|huhn|hendl|vegan|veggie|gewürz|mariniert|chips|semmel|brot|burger|sandwich|wrap', 300, 1000],
+  gyros: ['gyros', 'bowl|style|simply|bio|pita|sauce|soße|gewürz|würz|tzatziki|tk|tiefkühl|vegan|veggie|kebab|salat|pfanne|fertig|wrap|pute|huhn|hähnchen|hendl|dose|chips|teller|box|snack|suppe|auflauf', 300, 600],
+  rindsteak: ['(rinder|rinds?|beef).*(steak|hüftsteak)|hüftsteak|rumpsteak', 'bio|wagyu|dry aged|faschiert|burger|gewürz|sauce|soße|tk|tiefkühl|kalb|pute|huhn|schwein|vegan|veggie|chips|sandwich|wrap|jerky|snack|pfeffer|kräuter|mariniert', 200, 500],
+  avocado: ['^(\\S+ )?avocados?( |$)', 'öl|creme|dip|guacamole|aufstrich|bio|mini|reif.*(2|3|4)|netz|tasse|maske|shampoo|baby', 1, 1],
+  spargel: ['grüner spargel|spargel grün', 'ravioli|frosta|beilage|karotte|bio|glas|dose|creme|suppe|tk|tiefkühl|spitzen|mini|weiß', 250, 1000],
+  baguette: ['baguette', 'bio|vollkorn|dinkel|knoblauch|kräuter|pizza|belegt|aufback|fertig|tk|tiefkühl|mini|käse|schinken|salami|tomate|olive|sandwich|chips|cracker|snack|zum fertigbacken', 200, 400],
+  toastbrot: ['toast(brot)?($| )', 'bio|vollkorn|dinkel|roggen|mehrkorn|eiweiß|protein|glutenfrei|schinken|käse|sandwich|toaster|schnitten|zwieback|butter(?!toast)|brioche|american|xxl', 400, 750],
+  raeucherlachs: ['räucherlachs|lachs geräuchert|geräucherter lachs', 'philadelphia|frischkäse|bio|creme|aufstrich|dip|quinoa|mohn|pastete|mousse|salat|wrap|sandwich|bagel|tatar|tartar|carpaccio|happen|röllchen|rolle|schnecke|torte|wildlachs.*bio|mini|kräuter|pfeffer|zitrone|dill|honig|senf|graved|gebeizt|forelle|ersatz|vegan|vegetarisch|snack', 75, 200],
+  kritharaki: ['kritharaki|reisnudeln|orzo|risoni', 'bio|vollkorn|dinkel|asia|glas|vietnam|thai|instant|cup|becher|salat|fertig|pfanne', 400, 1000],
+  getrParadeiser: ['getrocknete (tomaten|paradeiser)|(tomaten|paradeiser),? getrocknet', 'bio|pesto|creme|aufstrich|dip|chips|cracker|brot|ciabatta|focaccia|grissini|salz|gewürz|pulver|flocken|sauce|soße|frischkäse|käse|olive|mozzarella|pasta|nudel|salat|antipasti.*mix|mix', 150, 300],
+  broesel: ['(semmel|weck|panier)brösel', 'bio|glutenfrei|vollkorn|dinkel|würz|gewürz|kräuter|knusper|panko|fertig|mix|knoblauch|paprika|cracker|chips', 400, 1000],
   erbsen: ['erbsen', 'zucker|kicher|mais|karotten|gemüse|mix|dose|glas|getrocknet|trocken|schäl|split|gelb|grün.*bio|bio|nudel|pasta|chips|snack|wasabi|protein|mehl|suppe|eintopf|püree|creme|risotto|pfanne|knödel|reis|crunchy|geröstet|snap|zuckerschoten|schoten|edamame', 400, 1000],
   spinat: ['blattspinat|spinat', 'rahm|cremespinat|stangen|frisch|baby|salat|knödel|nockerl|nudel|pasta|ravioli|tortellini|lasagne|gnocchi|pizza|strudel|lachs|tasche|creme|suppe|feta|schafkäse|käse|ricotta|topfen|kroketten|laibchen|burger|bratling|wrap|tortilla|blätterteig|pide|börek|burek|knusper|mix|gemüse|pfanne|smoothie|saft|spätzle|chips|kräuter|zwiebel|pesto|aufstrich|quiche|dip|sauce|omelett|eier|wildspinat|junger|portionen|portion|gehackt|passiert|püree', 400, 1000],
   wokgemuese: ['wok', 'pfanne|sauce|soße|nudel|noodle|reis|huhn|hühner|hendl|garnele|shrimp|rind|schwein|ente|tofu|teriyaki|curry|sweet|chili|kit|box|set|öl|würz|gewürz|marinade|paste|bio|asia|frisch|kühl|fertig|thai|mie|udon|ramen|instant|becher|cup|topf|wokpfanne|wender|löffel|spatel', 500, 1000],
@@ -105,8 +119,9 @@ function pick(all, store, id) {
   const r = new RegExp(re, 'i'), x = new RegExp([ex, X].filter(Boolean).join('|'), 'i'), want = ourUnit(ing.unit);
   const fresh = store === 'billa';
   return all.filter(p => p.store === store && (!fresh || !p.unavailable) && (!p.isWeighted || want === 'g') && r.test(p.name) && !x.test(p.name))
-    .map(p => ({ p, ...norm(p) }))
-    .filter(c => c.unit === want && c.q >= min && c.q <= max && c.p.price > 0)
+    // Gewichtsware: Preis gilt pro kg → als 1000 g werten, Mengenfenster gilt dann nicht
+    .map(p => p.isWeighted ? { p, unit: 'g', q: 1000, weighted: true } : { p, ...norm(p) })
+    .filter(c => c.unit === want && (c.weighted || (c.q >= min && c.q <= max)) && c.p.price > 0)
     .sort((a, b) => a.p.price / a.q - b.p.price / b.q || a.p.price - b.p.price)[0];
 }
 
@@ -127,7 +142,9 @@ async function main() {
       if (!c) continue;
       const date = c.p.priceHistory[0].date;
       if (date > latest) latest = date;
-      items[id] = { name: c.p.name, price: c.p.price, qty: c.q, date };
+      // Gewichtsware (Kilopreis): auf unsere Packungsgröße umrechnen statt 1 kg zu kaufen
+      const w = c.p.isWeighted, pq = D.INGREDIENTS[id].packQty;
+      items[id] = { name: c.p.name, price: w ? +(c.p.price * pq / 1000).toFixed(2) : c.p.price, qty: w ? pq : c.q, date };
       const was = store === 'billa' && offerWas(c.p, out.fetched);
       if (was) items[id].was = was;
     }

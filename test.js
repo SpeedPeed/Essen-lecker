@@ -87,3 +87,13 @@ for (let k = 0; k < 5; k++) {
   assert.ok(w.filter(s => D.RECIPES.find(r => r.id === s.rid).sweet).length <= 1, 'zu viel Süßes');
 }
 const t0 = Date.now(); P.generate({ ...base, meals: { lunch: true, dinner: true } }, D.RECIPES); console.log('ok Süßspeisen, 14 Slots in', Date.now() - t0, 'ms');
+
+// Top-50-Liste: vollständig, Ränge eindeutig, jede Piatto-Version verweist auf einen Listeneintrag
+assert.strictEqual(D.TOP_LIST.length, 50);
+assert.deepStrictEqual(D.TOP_LIST.map(t => t.rank), [...Array(50)].map((_, i) => i + 1));
+const tops = D.RECIPES.filter(r => r.top);
+assert.strictEqual(new Set(tops.map(r => r.top)).size, tops.length, 'Rang doppelt vergeben');
+assert.ok(tops.every(r => D.TOP_LIST.some(t => t.rank === r.top && /^https:\/\/www\.lecker\.de\/.+\.html$/.test(t.url))));
+const topFan = { ...base, styles: ['top'], meals: { lunch: true, dinner: true }, budget: 200 };
+assert.ok(P.generate(topFan, D.RECIPES).filter(s => D.RECIPES.find(r => r.id === s.rid).top).length >= 8, 'Stil „Top 50“ bevorzugt Klassiker');
+console.log('ok Top 50:', tops.length, 'Piatto-Versionen');
