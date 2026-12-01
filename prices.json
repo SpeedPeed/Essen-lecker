@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "stores": {
   "billa": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-01",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -32,15 +32,17 @@
     },
     "karfiol": {
      "name": "Karfiol",
-     "price": 2.29,
+     "price": 1.99,
      "qty": 1,
-     "date": "2026-11-26"
+     "date": "2026-12-01",
+     "was": 2.29
     },
     "brokkoli": {
      "name": "BILLA Brokkoli",
-     "price": 1.89,
+     "price": 1.79,
      "qty": 500,
-     "date": "2026-09-24"
+     "date": "2026-12-01",
+     "was": 1.89
     },
     "weisskraut": {
      "name": "Da komm ich her! Weißkraut",
@@ -133,10 +135,17 @@
      "date": "2026-10-31"
     },
     "milch": {
-     "name": "Clever Vollmilch",
-     "price": 1.32,
+     "name": "Schärdinger Formil H-Milch",
+     "price": 0.89,
      "qty": 1000,
-     "date": "2026-07-01"
+     "was": 1.61,
+     "offer": {
+      "adv": "BILLA PLUS",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "od. Hafer Barista 1 Liter"
+     }
     },
     "butter": {
      "name": "Schärdinger Teebutter",
@@ -189,9 +198,16 @@
     },
     "huhn": {
      "name": "Clever Hendlfilet",
-     "price": 9.09,
+     "price": 6.99,
      "qty": 700,
-     "date": "2026-04-12"
+     "was": 9.09,
+     "offer": {
+      "adv": "BILLA PLUS",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "in Selbstbedienung, 700 g"
+     }
     },
     "penne": {
      "name": "Barilla Penne Rigate",
@@ -394,16 +410,29 @@
      "date": "2026-11-22"
     },
     "lachs": {
-     "name": "Clever Wildlachsfilet ohne Haut",
-     "price": 4.49,
-     "qty": 250,
-     "date": "2026-11-22"
+     "name": "Clever Lachsfilet",
+     "price": 4.99,
+     "qty": 300,
+     "was": 6.59,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "mit Haut 300 g"
+     }
     },
     "garnelen": {
      "name": "Clever Riesengarnelen geschält",
      "price": 3.99,
      "qty": 225,
      "date": "2026-11-22"
+    },
+    "kohlrabi": {
+     "name": "Da komm ich her! Kohlrabi",
+     "price": 0.79,
+     "qty": 1,
+     "date": "2026-09-24"
     },
     "roteRueben": {
      "name": "BILLA immer gut Rote Rüben gekocht",
@@ -641,6 +670,19 @@
       "loyalty": false,
       "note": "per Bund"
      }
+    },
+    "hendlkeulen": {
+     "name": "Clever Hendl-Keulenviertel",
+     "price": 3.69,
+     "qty": 1000,
+     "was": 5.14,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "Großpackung, ca. 2,5 Kilo, in Selbstbedienung, per Kilo"
+     }
     }
    }
   },
@@ -848,15 +890,15 @@
     },
     "faschiertes": {
      "name": "Tann Gemischt Faschiertes",
-     "price": 4.99,
+     "price": 3.14,
      "qty": 500,
-     "was": 6.99,
+     "was": 6.29,
      "offer": {
-      "adv": "SPAR",
-      "from": "2026-11-18",
-      "to": "2026-12-02",
+      "adv": "INTERSPAR",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
       "loyalty": false,
-      "note": "aus Österreich, Rind- und Schweinefleisch, in Selbstbedienung, 500-g-Packung"
+      "note": "aus Österreich Aus Rind- und Schweinefleisch, in Selbstbedienung per 500-g-Packung"
      }
     },
     "rindsgulasch": {
@@ -975,10 +1017,17 @@
      "date": "2023-03-07"
     },
     "thunfisch": {
-     "name": "S-BUDGET MSC Thunfisch Natur",
-     "price": 1.69,
-     "qty": 195,
-     "date": "2026-09-01"
+     "name": "S Budget Thunfischstücke",
+     "price": 1.09,
+     "qty": 185,
+     "was": 1.19,
+     "offer": {
+      "adv": "SPAR",
+      "from": "2026-12-02",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "pikant 185 g"
+     }
     },
     "oliven": {
      "name": "SPAR Spanische Oliven schwarz ohne Kern",
@@ -1011,10 +1060,17 @@
      "date": "2022-11-17"
     },
     "schinken": {
-     "name": "Holzbauer Toastschinken per Packung",
-     "price": 2.99,
+     "name": "Tann Toastschinken",
+     "price": 2.49,
      "qty": 200,
-     "date": "2023-04-14"
+     "was": 2.99,
+     "offer": {
+      "adv": "EUROSPAR",
+      "from": "2026-12-02",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "oder Toastgenuss aus Österreich, mager und saftig, ideal zum Belegen von Pizzen und für Toast, 200 g"
+     }
     },
     "knoedelbrot": {
      "name": "S-BUDGET Semmelwürfel",
@@ -1345,7 +1401,7 @@
    }
   },
   "lidl": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-01",
    "offersOnly": true,
    "items": {
     "thunfisch": {
@@ -1572,7 +1628,7 @@
    }
   },
   "penny": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-01",
    "offersOnly": true,
    "items": {
     "lachs": {
@@ -1708,7 +1764,7 @@
    }
   },
   "hofer": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-01",
    "offersOnly": true,
    "items": {
     "aepfel": {
@@ -1748,6 +1804,45 @@
       "to": "2026-12-03",
       "loyalty": false,
       "note": "aus Österreich gelb/rot Klasse I 2 kg/1 kg"
+     }
+    },
+    "spaetzle": {
+     "name": "Le Gusto Schwäbische Spätzle",
+     "price": 1.51,
+     "qty": 500,
+     "was": 1.58,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "500 g"
+     }
+    },
+    "eier": {
+     "name": "Sonnhof Eier",
+     "price": 1.99,
+     "qty": 10,
+     "was": 2.63,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "aus Bodenhaltung Gewichtsklasse L 10 Stück"
+     }
+    },
+    "butter": {
+     "name": "Milsani Teebutter",
+     "price": 1.06,
+     "qty": 250,
+     "was": 1.59,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "Österreichische Teebutter 250 g"
      }
     }
    }
