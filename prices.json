@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "stores": {
   "billa": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -76,10 +76,9 @@
     },
     "fruehlingszwiebel": {
      "name": "Jungzwiebel",
-     "price": 0.69,
+     "price": 0.75,
      "qty": 1,
-     "date": "2026-12-02",
-     "was": 1.59
+     "date": "2026-12-03"
     },
     "schwarzbrot": {
      "name": "Clever Mischbrot 45%",
@@ -101,9 +100,10 @@
     },
     "bergkaese": {
      "name": "Schärdinger Bergkäse gerieben",
-     "price": 3.19,
+     "price": 2.29,
      "qty": 200,
-     "date": "2026-11-05"
+     "date": "2026-12-03",
+     "was": 3.19
     },
     "mozzarella": {
      "name": "Clever Mozzarella",
@@ -225,9 +225,10 @@
     },
     "fleckerl": {
      "name": "Recheis Goldmarke Fleckerl",
-     "price": 2.37,
+     "price": 1.89,
      "qty": 500,
-     "date": "2026-10-15"
+     "date": "2026-12-03",
+     "was": 2.37
     },
     "risottoreis": {
      "name": "BILLA Risotto Reis Arborio",
@@ -339,9 +340,9 @@
     },
     "speck": {
      "name": "Clever Speckwürfel",
-     "price": 3.49,
+     "price": 3.99,
      "qty": 200,
-     "date": "2026-09-17"
+     "date": "2026-12-03"
     },
     "schinken": {
      "name": "Clever Toastschinken",
@@ -375,9 +376,10 @@
     },
     "suppennudeln": {
      "name": "Recheis Goldmarke Fadennudeln",
-     "price": 2.37,
+     "price": 1.89,
      "qty": 500,
-     "date": "2026-10-15"
+     "date": "2026-12-03",
+     "was": 2.37
     },
     "fischstaebchen": {
      "name": "Clever Fischstäbchen",
@@ -429,10 +431,11 @@
      "date": "2026-11-22"
     },
     "kohlrabi": {
-     "name": "Da komm ich her! Kohlrabi",
+     "name": "Kohlrabi",
      "price": 0.79,
      "qty": 1,
-     "date": "2026-09-24"
+     "date": "2026-12-02",
+     "was": 1.39
     },
     "roteRueben": {
      "name": "BILLA immer gut Rote Rüben gekocht",
@@ -580,10 +583,9 @@
     },
     "mienudeln": {
      "name": "Shan Shi Mie Nudeln",
-     "price": 1.89,
+     "price": 2.37,
      "qty": 250,
-     "date": "2026-11-19",
-     "was": 2.37
+     "date": "2026-12-03"
     },
     "weisseBohnen": {
      "name": "BILLA Dampfgegarte Weiße Bohnen",
@@ -599,10 +601,9 @@
     },
     "walnuesse": {
      "name": "BILLA Walnüsse Gerieben",
-     "price": 1.79,
+     "price": 1.99,
      "qty": 200,
-     "date": "2026-11-19",
-     "was": 1.99
+     "date": "2026-12-03"
     },
     "erdnuesse": {
      "name": "Billa Erdnüsse ohne Fett geröstet",
@@ -1374,7 +1375,7 @@
    }
   },
   "lidl": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "offersOnly": true,
    "items": {
     "eier": {
@@ -1497,7 +1498,7 @@
    }
   },
   "penny": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "offersOnly": true,
    "items": {
     "gouda": {
@@ -1555,48 +1556,9 @@
    }
   },
   "hofer": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "offersOnly": true,
    "items": {
-    "aepfel": {
-     "name": "Äpfel",
-     "price": 0.99,
-     "qty": 1000,
-     "was": 2.18,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-11-29",
-      "to": "2026-12-03",
-      "loyalty": false,
-      "note": "In Der Tasse Aus Österreich Klasse I per kg"
-     }
-    },
-    "lachs": {
-     "name": "Golden Seafood Lachsfilet",
-     "price": 3.99,
-     "qty": 300,
-     "was": 4.59,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-11-29",
-      "to": "2026-12-03",
-      "loyalty": false,
-      "note": "300 g"
-     }
-    },
-    "zwiebel": {
-     "name": "Zwiebeln",
-     "price": 1.18,
-     "qty": 1000,
-     "was": 1.69,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-11-29",
-      "to": "2026-12-03",
-      "loyalty": false,
-      "note": "aus Österreich gelb/rot Klasse I 2 kg/1 kg"
-     }
-    },
     "spaetzle": {
      "name": "Le Gusto Schwäbische Spätzle",
      "price": 1.51,
@@ -1608,6 +1570,19 @@
       "to": "2026-12-10",
       "loyalty": false,
       "note": "500 g"
+     }
+    },
+    "aepfel": {
+     "name": "Äpfel",
+     "price": 2.49,
+     "qty": 1992,
+     "was": 3.32,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-06",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "aus Österreich Klasse I 2 kg"
      }
     },
     "eier": {
