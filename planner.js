@@ -31,7 +31,6 @@
     let s = r.tags.filter(t => p.styles.includes(t)).length * 2;
     if (p.allergyMode !== 'strict') s -= p.allergies.filter(a => f.has(a)).length * 4; // Soft-Filter
     s += offersIn(r, p).length * 1.5; // Supermarkt-Aktionen bevorzugen
-    if (r.top) s += p.styles.includes('top') ? 3 : 0.5; // Top-50-Klassiker leicht bevorzugen, stark bei Stilwahl
     return s;
   }
 

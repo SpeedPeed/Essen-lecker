@@ -21,7 +21,7 @@ function normalize(x) {
   if (!D.STORES.some(st => st.id === profile.store)) profile.store = x.onboarded ? 'spar' : null;
   if (!(profile.budget > 0)) profile.budget = d.budget;
   return { ...x, profile, onboarded: !!x.onboarded, checked: obj(x.checked) ? x.checked : {}, extras: arr(x.extras).filter(e => typeof e === 'string'),
-    favs: arr(x.favs), custom: arr(x.custom).filter(r => obj(r) && r.id && obj(r.ing) && Array.isArray(r.steps)),
+    favs: arr(x.favs).filter(id => typeof id === 'string'), custom: arr(x.custom).filter(r => obj(r) && r.id && obj(r.ing) && Array.isArray(r.steps)),
     plan: arr(x.plan).filter(sl => obj(sl) && /^\d{4}-\d\d-\d\d$/.test(sl.date) && (sl.meal === 'lunch' || sl.meal === 'dinner')) };
 }
 S = normalize(S);
@@ -115,9 +115,11 @@ function vOnboarding() {
 // ---------- Plan ----------
 const WD = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
 const dayLabel = iso => { const d = new Date(iso + 'T12:00'); return `${WD[d.getDay()]}, ${d.getDate()}.${d.getMonth() + 1}.`; };
-let CREDITS = {};
-const photo = (r, cls = '') => `<div class="photo ${cls}" style="background:linear-gradient(135deg,hsl(${r.hue ?? 30} 70% 88%),hsl(${r.hue ?? 30} 55% 72%))" aria-hidden="true">${CREDITS[r.id] ? `<img src="img/${r.id}.jpg" alt="" loading="lazy">` : esc(r.emoji || '🍽️')}</div>`;
-const credit = id => { const c = CREDITS[id]; return c ? `<p class="muted" style="font-size:12px;margin-top:-8px">Foto: <a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.title)}</a> von ${esc(c.creator || 'unbekannt')}, ${c.licenseUrl ? `<a href="${esc(c.licenseUrl)}" target="_blank" rel="noopener">${esc(c.license)}</a>` : esc(c.license)}</p>` : ''; };
+// Echte Rezeptfotos von TheMealDB (Listen: 350-px-Vorschau, Rezeptansicht: Original). Eigene Rezepte: Emoji.
+const photo = (r, cls = '') => `<div class="photo ${cls}" style="background:linear-gradient(135deg,hsl(${r.hue ?? 30} 70% 88%),hsl(${r.hue ?? 30} 55% 72%))" aria-hidden="true">${r.img
+  ? `<img src="${esc(cls === 'hero' ? r.img : r.img + '/medium')}" alt="" loading="lazy" decoding="async">` : esc(r.emoji || '🍽️')}</div>`;
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+const credit = r => r.src ? `<p class="muted" style="font-size:12px;margin-top:-8px">Rezept &amp; Foto: <a href="${esc(r.src.db)}" target="_blank" rel="noopener">TheMealDB</a> („${esc(r.src.en)}“)${r.src.orig ? ` · Original: <a href="${esc(r.src.orig)}" target="_blank" rel="noopener">${esc(host(r.src.orig))}</a>` : ''} · übersetzt</p>` : '';
 const cost = () => P.weekCost(S.plan.map(s => s.rid), recipes(), S.profile);
 const itemCount = () => cost().items.filter(i => !i.pantry).length + S.extras.length;
 
@@ -149,9 +151,7 @@ function vPlan() {
     ${days.map(d => `<div class="daylabel">${dayLabel(d)}</div>${S.plan.map((s, i) => s.date !== d ? '' : slotCard(s, i)).join('')}`).join('')}`;
 }
 // Top-50-Markierung (LECKER) + Aktions-Badge
-const topEntry = r => r.top && D.TOP_LIST.find(t => t.rank === r.top);
-const topTag = r => r.top ? `<span class="tag top">⭐ Top ${r.top}</span>` : '';
-const badges = r => topTag(r) + offerTag(r);
+const badges = r => offerTag(r);
 function poolHint() {
   const p = S.profile, n = recipes().filter(r => P.eligible(r, p)).length, slots = S.plan.length;
   const strict = p.allergyMode === 'strict' && p.allergies.length ? `<p class="muted" style="margin:6px 0 0">Bei strengen Allergien bitte trotzdem die Etiketten prüfen – Suppenwürfel, Currypaste &amp; Co. können versteckte Allergene enthalten.</p>` : '';
@@ -249,11 +249,9 @@ function vRecipe() {
   const fav = S.favs.includes(r.id);
   return `<div class="row between" style="margin-bottom:12px"><button class="back" data-a="go" data-id="${ui.back}" aria-label="Zurück">←</button>
     <button class="back" data-a="fav" data-id="${r.id}" aria-label="Favorit" aria-pressed="${fav}">${fav ? '♥' : '♡'}</button></div>
-    ${photo(r, 'hero')}${credit(r.id)}<span class="tag">${esc(r.cat)}</span>${badges(r)}<h1 style="margin-top:8px">${esc(r.title)}</h1>
+    ${photo(r, 'hero')}${credit(r)}<span class="tag">${esc(r.cat)}</span>${badges(r)}<h1 style="margin-top:8px">${esc(r.title)}</h1>
     <div class="meta" style="font-size:14px;margin-bottom:16px"><span>⏱ ${fmtTime(r.time)}</span><span>👥 ${fmtServ(sv)} Portionen</span><span class="price">${eur(P.shareCost(r, p))}</span></div>
     ${P.eligible(r, p) ? '' : `<div class="card sand over">Passt nicht zu deinem Profil (Ernährung, Allergie, Abneigung oder Küchengerät).</div>`}
-    ${topEntry(r) ? `<div class="card top-card">⭐ <b>Platz ${r.top}</b> der <a href="${D.TOP_SOURCE.url}" target="_blank" rel="noopener">${esc(D.TOP_SOURCE.title)}</a>${topEntry(r).rating ? ` · ${topEntry(r).rating.toLocaleString('de-AT')} ★` : ''}
-      <div class="muted" style="margin-top:4px">Eigene Piatto-Version mit Zutaten aus österreichischen Supermärkten. <a href="${esc(topEntry(r).url)}" target="_blank" rel="noopener">Original „${esc(topEntry(r).title)}“ bei ${D.TOP_SOURCE.name} ↗</a></div></div>` : ''}
     <div class="card"><h3>Pro Portion</h3>${donut(r.m)}</div>
     <div class="card"><h3>Zutaten für ${fmtServ(sv)} Portionen</h3>${Object.entries(r.ing).map(([id, a]) => { const g = D.INGREDIENTS[id];
       return `<div class="ing"><span>${esc(g.name)}${P.packOf(id, p).was && !g.flags.includes('pantry') ? ' <span class="tag offer">Aktion</span>' : ''}</span><span class="muted">${fmtQty(a * sv, g.unit)}</span></div>`; }).join('')}</div>
@@ -335,26 +333,18 @@ function listText() {
 // ---------- Entdecken ----------
 function discoverList() {
   const q = ui.q.trim().toLowerCase(), p = S.profile;
-  if (ui.filter === 'top') return topList(q);
   const rs = recipes().filter(r => (ui.filter === 'alle' || (ui.filter === 'fav' && S.favs.includes(r.id)) || (ui.filter === 'passt' && P.eligible(r, p)) || (ui.filter === 'eigene' && r.custom))
-    && (!q || (r.title + ' ' + r.cat + ' ' + Object.keys(r.ing).map(i => D.INGREDIENTS[i].name).join(' ')).toLowerCase().includes(q)));
-  const teaser = ui.filter === 'alle' && !q ? `<button class="card top-teaser" data-a="filter" data-id="top"><span style="font-size:28px">⭐</span><div class="grow" style="text-align:left"><b>Die 50 beliebtesten Rezepte</b><div class="muted">Von ${D.TOP_SOURCE.name} – ${D.RECIPES.filter(r => r.top).length} davon als Piatto-Version planbar</div></div><span aria-hidden="true">›</span></button>` : '';
-  return teaser + (rs.length ? rs.map(recipeCard).join('') : '<p class="muted">Keine Rezepte gefunden.</p>');
+    && (!q || (r.title + ' ' + r.cat + ' ' + Object.keys(r.ing).filter(i => !D.INGREDIENTS[i].flags.includes('pantry')).map(i => D.INGREDIENTS[i].name).join(' ')).toLowerCase().includes(q)));
+  return rs.length ? rs.map(recipeCard).join('') : '<p class="muted">Keine Rezepte gefunden.</p>';
 }
 const recipeCard = r => `<div class="card day"><button style="display:contents" data-a="recipe" data-id="${r.id}">${photo(r)}<div class="grow" style="text-align:left"><span class="tag">${esc(r.cat)}</span>${badges(r)}
     <h3>${esc(r.title)}</h3><div class="meta"><span>⏱ ${fmtTime(r.time)}</span><span>${r.m[0]} kcal</span><span class="price">${eur(P.shareCost(r, S.profile))}</span></div></div></button>
     <button class="swap" data-a="fav" data-id="${r.id}" aria-label="Favorit" aria-pressed="${S.favs.includes(r.id)}">${S.favs.includes(r.id) ? '♥' : '♡'}</button></div>`;
-function topList(q) {
-  const rows = D.TOP_LIST.filter(t => !q || t.title.toLowerCase().includes(q) || (recipes().find(r => r.top === t.rank) || { title: '' }).title.toLowerCase().includes(q));
-  return `<div class="card sand"><b>⭐ ${esc(D.TOP_SOURCE.title)}</b><div class="muted" style="margin-top:4px">Gereiht nach Beliebtheit bei ${D.TOP_SOURCE.name}. ${D.RECIPES.filter(r => r.top).length} Hauptgerichte gibt's als Piatto-Version mit österreichischen Zutaten, Preisen und Einkaufsliste – Desserts & Brot nur als Link. <a href="${D.TOP_SOURCE.url}" target="_blank" rel="noopener">Zur Liste ↗</a></div></div>
-    ${rows.map(t => { const r = recipes().find(x => x.top === t.rank);
-      return r ? recipeCard(r) : `<a class="card day link-only" href="${esc(t.url)}" target="_blank" rel="noopener"><div class="photo" style="background:var(--sand)">🔗</div><div class="grow"><span class="tag top">⭐ Top ${t.rank}</span><h3>${esc(t.title)}</h3><div class="meta">Dessert/Gebäck – nur bei ${D.TOP_SOURCE.name} ↗</div></div></a>`; }).join('') || '<p class="muted">Nichts gefunden.</p>'}`;
-}
 function vDiscover() {
   if (ui.form) return vForm();
   return `<div class="row between"><h1>Entdecken</h1><button class="btn small" data-a="newrecipe">+ Eigenes Rezept</button></div>
     <input type="search" placeholder="Rezept oder Zutat suchen …" value="${esc(ui.q)}" data-i="q" aria-label="Suche" style="margin:8px 0 12px">
-    <div class="chips" style="margin-bottom:12px">${[['alle', 'Alle'], ['top', '⭐ Top 50'], ['passt', 'Passt zu mir'], ['fav', '♥ Favoriten'], ['eigene', 'Eigene']].map(([id, l]) => `<button class="chip" ${sel(ui.filter === id)} data-a="filter" data-id="${id}">${l}</button>`).join('')}</div>
+    <div class="chips" style="margin-bottom:12px">${[['alle', 'Alle'], ['passt', 'Passt zu mir'], ['fav', '♥ Favoriten'], ['eigene', 'Eigene']].map(([id, l]) => `<button class="chip" ${sel(ui.filter === id)} data-a="filter" data-id="${id}">${l}</button>`).join('')}</div>
     <div id="dlist">${discoverList()}</div>`;
 }
 function vForm() {
@@ -628,11 +618,10 @@ if (ui.view === 'onboarding') ui.draft = structuredClone(S.profile);
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 // Echte Preise laden; ohne Datei (z. B. file://) bleiben die Schätzungen.
 const getJSON = url => fetch(url).then(r => r.ok ? r.json() : null).catch(() => null);
-Promise.all([getJSON('prices.json'), getJSON('img/credits.json')]).then(([pr, cr]) => {
+getJSON('prices.json').then(pr => {
   if (pr) P.setPrices(pr);
-  CREDITS = cr || {};
-  // planVersion 2: alte Pläne mit doppelten Rezepten einmalig neu erstellen
-  if (S.onboarded && (!S.plan.length || S.planVersion !== 2)) { regenerate(); S.planVersion = 2; save(); }
+  // planVersion 3: Umstieg auf echte TheMealDB-Rezepte – alte Pläne einmalig neu erstellen (ausgesetzte Tage bleiben)
+  if (S.onboarded && (!S.plan.length || S.planVersion !== 3)) { S.plan = S.plan.map(s => s.rid && !R(s.rid) ? { ...s, rid: null } : s); regenerate(); S.planVersion = 3; save(); }
   // Neue Woche: Ist der letzte Plantag vorbei, automatisch weiterplanen (Kochpause-Tage bleiben), Häkchen zurücksetzen.
   else if (S.onboarded && S.plan.every(s => s.date < P.isoDay())) { regenerate(); S.checked = {}; save(); setTimeout(() => toast('Neue Woche – dein Plan wurde neu erstellt'), 300); }
   render();

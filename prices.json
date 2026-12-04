@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-11-29",
+ "fetched": "2026-12-04",
  "stores": {
   "billa": {
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-04",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -176,9 +176,16 @@
     },
     "huhn": {
      "name": "Clever Hendlfilet",
-     "price": 9.09,
+     "price": 6.99,
      "qty": 700,
-     "date": "2026-04-12"
+     "was": 9.09,
+     "offer": {
+      "adv": "BILLA PLUS",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "in Selbstbedienung, 700 g"
+     }
     },
     "penne": {
      "name": "Barilla Penne Rigate",
@@ -357,10 +364,17 @@
      "date": "2026-08-27"
     },
     "frischkaese": {
-     "name": "Clever Frischkäse Natur",
-     "price": 1.13,
-     "qty": 200,
-     "date": "2026-07-25"
+     "name": "Salzburg Milch Frischkäse",
+     "price": 1.24,
+     "qty": 300,
+     "was": 2.49,
+     "offer": {
+      "adv": "BILLA PLUS",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "div. Sorten 300 g"
+     }
     },
     "pute": {
      "name": "Clever Putenschnitzel",
@@ -399,10 +413,17 @@
      "date": "2026-07-01"
     },
     "raeucherlachs": {
-     "name": "Clever Räucherlachs",
-     "price": 4.99,
-     "qty": 200,
-     "date": "2026-04-12"
+     "name": "Billa immer gut Räucherlachs",
+     "price": 2.44,
+     "qty": 100,
+     "was": 4.89,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "100 g"
+     }
     },
     "kritharaki": {
      "name": "Garofalo Orzo",
@@ -421,6 +442,134 @@
      "price": 1.32,
      "qty": 1000,
      "date": "2026-07-01"
+    },
+    "cherryparadeiser": {
+     "name": "Clever Cherrytomaten",
+     "price": 2.29,
+     "qty": 500,
+     "date": "2026-10-20"
+    },
+    "rucola": {
+     "name": "Simply Good Rucola Salat",
+     "price": 1.7,
+     "qty": 125,
+     "date": "2026-07-01"
+    },
+    "gruenebohnen": {
+     "name": "Clever Fisolen geschnitten",
+     "price": 1.49,
+     "qty": 800,
+     "date": "2026-04-12"
+    },
+    "roteruebe": {
+     "name": "BILLA immer gut Rote Rüben gekocht",
+     "price": 1.69,
+     "qty": 500,
+     "date": "2026-10-14"
+    },
+    "orange": {
+     "name": "SanLucar Orangen",
+     "price": 2.49,
+     "qty": 1000,
+     "date": "2026-05-16"
+    },
+    "cremefraiche": {
+     "name": "Clever Crème Fraîche Natur",
+     "price": 1.09,
+     "qty": 150,
+     "date": "2026-04-12"
+    },
+    "ziegenkaese": {
+     "name": "Chavroux Ziegenfrischkäse",
+     "price": 3.89,
+     "qty": 150,
+     "date": "2026-05-21"
+    },
+    "huhnkeulen": {
+     "name": "Clever Hühner-Unterkeulen Natur",
+     "price": 3.74,
+     "qty": 500,
+     "date": "2026-11-18"
+    },
+    "schweinsschulter": {
+     "name": "Fair zum Tier! Bauchfleisch",
+     "price": 5.99,
+     "qty": 1000,
+     "was": 12.79,
+     "offer": {
+      "adv": "BILLA PLUS",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "vom STROHwohlschwein ausgelöst, im Ganzen od. geschnitten, natur od. mariniert, per Kilo"
+     }
+    },
+    "bratwurst": {
+     "name": "Die Grillerei Bratwürstel Frisch",
+     "price": 2.84,
+     "qty": 300,
+     "date": "2026-09-24"
+    },
+    "chorizo": {
+     "name": "Campofrio Chorizo Picante",
+     "price": 4.99,
+     "qty": 225,
+     "date": "2025-02-06"
+    },
+    "weissfisch": {
+     "name": "Clever Alaska-Seelachsfilets ohne Haut",
+     "price": 6.55,
+     "qty": 950,
+     "date": "2026-11-26"
+    },
+    "reisnudeln": {
+     "name": "BILLA Reisnudeln",
+     "price": 1.42,
+     "qty": 250,
+     "date": "2026-07-26"
+    },
+    "weisseBohnen": {
+     "name": "BILLA Dampfgegarte Weiße Bohnen",
+     "price": 1.49,
+     "qty": 326,
+     "date": "2026-09-10"
+    },
+    "fischsauce": {
+     "name": "Blue Elephant Thai Fischsoße",
+     "price": 3.99,
+     "qty": 200,
+     "date": "2026-10-22"
+    },
+    "erdnuesse": {
+     "name": "Clever Erdnüsse",
+     "price": 1.49,
+     "qty": 401,
+     "was": 2.66,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "400 g Packung"
+     }
+    },
+    "kapern": {
+     "name": "Clever Kapern",
+     "price": 0.85,
+     "qty": 105,
+     "date": "2026-04-12"
+    },
+    "weisswein": {
+     "name": "Wegenstein Grüner Veltliner",
+     "price": 2.99,
+     "qty": 1000,
+     "date": "2026-11-01"
+    },
+    "rotwein": {
+     "name": "Wegenstein Blauer Zweigelt",
+     "price": 2.69,
+     "qty": 1000,
+     "date": "2026-11-01"
     },
     "erbsen": {
      "name": "Clever Junge Erbsen",
@@ -441,29 +590,23 @@
      "date": "2026-11-22"
     },
     "lachs": {
-     "name": "Clever Wildlachsfilet ohne Haut",
-     "price": 4.49,
-     "qty": 250,
-     "date": "2026-11-22"
+     "name": "Clever Lachsfilet",
+     "price": 4.99,
+     "qty": 300,
+     "was": 6.59,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "mit Haut 300 g"
+     }
     },
     "garnelen": {
      "name": "Clever Riesengarnelen geschält",
      "price": 3.99,
      "qty": 225,
      "date": "2026-11-22"
-    },
-    "fruehlingszwiebel": {
-     "name": "Jungzwiebel",
-     "price": 0.69,
-     "qty": 1,
-     "was": 0.92,
-     "offer": {
-      "adv": "BILLA",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "per Bund"
-     }
     }
    }
   },
@@ -632,11 +775,11 @@
      "qty": 1000,
      "was": 1.42,
      "offer": {
-      "adv": "EUROSPAR",
+      "adv": "SPAR",
       "from": "2026-11-18",
-      "to": "2026-12-02",
+      "to": "2026-12-09",
       "loyalty": false,
-      "note": "3,5% Fett oder 0,5% Fett aus Österreich, 1 Liter"
+      "note": "3,5% oder 0,5% Fett, aus Österreich, 1 Liter"
      }
     },
     "butter": {
@@ -671,15 +814,15 @@
     },
     "faschiertes": {
      "name": "Tann Gemischt Faschiertes",
-     "price": 4.99,
+     "price": 3.14,
      "qty": 500,
-     "was": 6.99,
+     "was": 6.29,
      "offer": {
-      "adv": "SPAR",
-      "from": "2026-11-18",
-      "to": "2026-12-02",
+      "adv": "INTERSPAR",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
       "loyalty": false,
-      "note": "aus Österreich, Rind- und Schweinefleisch, in Selbstbedienung, 500-g-Packung"
+      "note": "aus Österreich Aus Rind- und Schweinefleisch, in Selbstbedienung per 500-g-Packung"
      }
     },
     "rindsgulasch": {
@@ -689,17 +832,10 @@
      "date": "2026-04-14"
     },
     "huhn": {
-     "name": "S Budget Hendlfilet",
-     "price": 7.59,
-     "qty": 700,
-     "was": 9.09,
-     "offer": {
-      "adv": "EUROSPAR",
-      "from": "2026-11-18",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "aus Österreich, in Selbstbedienung, 700-g-Packung"
-     }
+     "name": "SPAR Feinstes Geflügel Hendlfilet 2 Stück",
+     "price": 6.48,
+     "qty": 400,
+     "date": "2026-07-30"
     },
     "penne": {
      "name": "DESPAR Penne Rigate",
@@ -792,10 +928,17 @@
      "date": "2023-03-07"
     },
     "thunfisch": {
-     "name": "S-BUDGET MSC Thunfisch Natur",
-     "price": 1.69,
-     "qty": 195,
-     "date": "2026-09-01"
+     "name": "S Budget Thunfischstücke",
+     "price": 1.09,
+     "qty": 185,
+     "was": 1.19,
+     "offer": {
+      "adv": "SPAR",
+      "from": "2026-12-02",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "pikant 185 g"
+     }
     },
     "oliven": {
      "name": "SPAR Spanische Oliven schwarz ohne Kern",
@@ -888,17 +1031,10 @@
      "date": "2024-05-02"
     },
     "rindsteak": {
-     "name": "Tann Rinds-Gustosteak",
-     "price": 6.9,
+     "name": "TANN Rinds-Gustosteak SKIN ca. 350g",
+     "price": 8.1,
      "qty": 300,
-     "was": 8.1,
-     "offer": {
-      "adv": "SPAR-Gourmet",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "aus Österreich, vom Qualitätsrind, ca. 350-g-Packung, in Selbstbedienung, per Kilo"
-     }
+     "date": "2025-09-08"
     },
     "avocado": {
      "name": "S-BUDGET Avocado genussreif",
@@ -948,6 +1084,144 @@
      "qty": 1000,
      "date": "2026-07-01"
     },
+    "roteZwiebel": {
+     "name": "DESPAR PREMIUM Rote Zwiebeln \"Cipolla Rossa\" in Weinessig",
+     "price": 3.29,
+     "qty": 560,
+     "date": "2024-09-10"
+    },
+    "schalotten": {
+     "name": "Jumbo Bananen Schalotten Jumbo Bananen  Schalotten KG    GVE 3",
+     "price": 1.88,
+     "qty": 250,
+     "date": "2026-07-01"
+    },
+    "suesskartoffel": {
+     "name": "Süßkartoffel weiß lose Suesskartoffel weiss us Kl1 kg  KG  1",
+     "price": 3.8,
+     "qty": 1000,
+     "date": "2026-07-01"
+    },
+    "cherryparadeiser": {
+     "name": "SPAR Rispentomaten per Tasse",
+     "price": 1.89,
+     "qty": 500,
+     "date": "2026-07-01"
+    },
+    "rucola": {
+     "name": "SPAR Rucola-Salat",
+     "price": 1.7,
+     "qty": 125,
+     "date": "2026-07-01"
+    },
+    "gruenebohnen": {
+     "name": "SPAR Fisolen geschnitten",
+     "price": 3.13,
+     "qty": 1000,
+     "date": "2026-07-01"
+    },
+    "pakchoi": {
+     "name": "Pak Choi 1 STK",
+     "price": 1.7,
+     "qty": 1,
+     "date": "2026-07-01"
+    },
+    "roteruebe": {
+     "name": "SPAR PREMIUM Rote Rüben",
+     "price": 1.79,
+     "qty": 300,
+     "date": "2023-04-28"
+    },
+    "orange": {
+     "name": "SPAR Orangen Navelina",
+     "price": 2.99,
+     "qty": 2000,
+     "date": "2026-03-01"
+    },
+    "cremefraiche": {
+     "name": "S-BUDGET Crème fraîche natur",
+     "price": 1.09,
+     "qty": 150,
+     "date": "2025-06-27"
+    },
+    "ziegenkaese": {
+     "name": "El Pastor Ziegenkäse",
+     "price": 2.09,
+     "qty": 100,
+     "date": "2020-09-28"
+    },
+    "huhnkeulen": {
+     "name": "S-BUDGET Maishendl Unterkeulen",
+     "price": 7.19,
+     "qty": 800,
+     "date": "2026-09-03"
+    },
+    "bratwurst": {
+     "name": "S-BUDGET Bratwürstel XXL",
+     "price": 3.88,
+     "qty": 400,
+     "date": "2026-07-21"
+    },
+    "chorizo": {
+     "name": "Goikoa Prestigio Chorizo Extra picante",
+     "price": 4.69,
+     "qty": 225,
+     "date": "2023-05-15"
+    },
+    "weissfisch": {
+     "name": "S-BUDGET ASC Pangasiusfilet",
+     "price": 6.49,
+     "qty": 900,
+     "date": "2026-03-28"
+    },
+    "reisnudeln": {
+     "name": "SPAR ASIA Reisnudeln",
+     "price": 1.42,
+     "qty": 250,
+     "date": "2026-07-03"
+    },
+    "weisseBohnen": {
+     "name": "SPAR Cannellini Bohnen",
+     "price": 0.79,
+     "qty": 400,
+     "date": "2023-11-14"
+    },
+    "fischsauce": {
+     "name": "Exotic Food Fischsauce 70% Sardellenextrakt",
+     "price": 2.49,
+     "qty": 200,
+     "date": "2024-08-20"
+    },
+    "austernsauce": {
+     "name": "Shan'shi Oyster Sauce Würzsauce",
+     "price": 2.19,
+     "qty": 200,
+     "date": "2023-03-07"
+    },
+    "erdnuesse": {
+     "name": "SPAR Erdnüsse geröstet & gesalzen",
+     "price": 0.79,
+     "qty": 200,
+     "date": "2021-05-05"
+    },
+    "kapern": {
+     "name": "S-BUDGET Kapern",
+     "price": 1.19,
+     "qty": 150,
+     "date": "2026-04-08"
+    },
+    "weisswein": {
+     "name": "Kellermeister Grüner Veltliner",
+     "price": 2.99,
+     "qty": 1000,
+     "date": "2025-05-14"
+    },
+    "rotwein": {
+     "name": "Kellermeister Blauer Zweigelt trocken",
+     "price": 2.59,
+     "qty": 1000,
+     "date": "2025-12-17"
+    },
     "erbsen": {
      "name": "S-BUDGET Erbsen tiefgekühlt",
      "price": 1.89,
@@ -973,128 +1247,24 @@
      "date": "2026-02-12"
     },
     "schnitzel": {
-     "name": "Tann Schweinsschnitzelteile",
-     "price": 3,
+     "name": "Tann Schweinsschnitzel",
+     "price": 3.5,
      "qty": 500,
-     "was": 5.5,
+     "was": 6,
      "offer": {
-      "adv": "INTERSPAR",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
+      "adv": "SPAR-Gourmet",
+      "from": "2026-12-02",
+      "to": "2026-12-16",
       "loyalty": false,
-      "note": "aus Österreich Im Stück, ca. 1-kg-Packung, in Selbstbedienung per kg"
+      "note": "aus Österreich, geschnitten, nur 2 – 3% Fett, in Bedienung, per Kilo"
      }
     }
    }
   },
   "lidl": {
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-04",
    "offersOnly": true,
    "items": {
-    "thunfisch": {
-     "name": "Nixe Thunfischfilets",
-     "price": 1.26,
-     "qty": 185,
-     "was": 1.69,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "in Sonnenblumenöl 185 g oder Thunfisch natur 195 g"
-     }
-    },
-    "schinken": {
-     "name": "Dulano Delikatess Kochhinterschinken",
-     "price": 2.49,
-     "qty": 250,
-     "was": 2.95,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "je 250 g"
-     }
-    },
-    "weisskraut": {
-     "name": "Weißkraut",
-     "price": 0.79,
-     "qty": 1000,
-     "was": 0.99,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": true,
-      "note": "HINWEIS: MIT LIDL PLUS APP aus Österreich Klasse I per kg"
-     }
-    },
-    "paradeiser": {
-     "name": "Romatomaten",
-     "price": 1.49,
-     "qty": 500,
-     "was": 1.99,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": true,
-      "note": "HINWEIS: MIT LIDL PLUS APP Klasse I 500 g"
-     }
-    },
-    "melanzani": {
-     "name": "Melanzani",
-     "price": 0.89,
-     "qty": 1,
-     "was": 1.29,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": true,
-      "note": "HINWEIS: MIT LIDL PLUS APP Klasse I per Stk."
-     }
-    },
-    "karfiol": {
-     "name": "Karfiol",
-     "price": 1.69,
-     "qty": 1,
-     "was": 2.29,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
-      "loyalty": true,
-      "note": "HINWEIS: MIT LIDL PLUS APP Klasse I per Stk."
-     }
-    },
-    "pute": {
-     "name": "Putengeschnetzeltes",
-     "price": 3.49,
-     "qty": 400,
-     "was": 4.99,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "Aus dem Putenbrustfilet Je 400 g"
-     }
-    },
-    "parmesan": {
-     "name": "Milbona Grana Padano",
-     "price": 3.29,
-     "qty": 200,
-     "was": 4.43,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
-      "loyalty": false,
-      "note": "gerieben, je 200 g"
-     }
-    },
     "eier": {
      "name": "Nestgold Eier",
      "price": 2.49,
@@ -1159,95 +1329,277 @@
       "loyalty": true,
       "note": "HINWEIS: MIT LIDL PLUS APP Je 500 g"
      }
+    },
+    "orange": {
+     "name": "Orangen",
+     "price": 2.49,
+     "qty": 1992,
+     "was": 3.49,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": true,
+      "note": "HINWEIS: MIT LIDL PLUS APP Klasse I, je 2 kg"
+     }
+    },
+    "lamm": {
+     "name": "Deluxe Merino Lammkeule",
+     "price": 7.5,
+     "qty": 500,
+     "was": 8.89,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-11-25",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "je kg"
+     }
     }
    }
   },
   "penny": {
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-04",
    "offersOnly": true,
    "items": {
-    "lachs": {
-     "name": "Berida Lachsfilets",
-     "price": 5.99,
-     "qty": 375,
-     "was": 9.99,
+    "raeucherlachs": {
+     "name": "FjordGold Räucherlachs",
+     "price": 3.55,
+     "qty": 200,
+     "was": 4.58,
      "offer": {
       "adv": "PENNY",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
+      "from": "2026-12-06",
+      "to": "2026-12-09",
       "loyalty": false,
-      "note": "375 g"
+      "note": "200 g"
+     }
+    },
+    "erdnuesse": {
+     "name": "Bravo Erdnüsse",
+     "price": 1.99,
+     "qty": 500,
+     "was": 2.79,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-02",
+      "to": "2026-12-30",
+      "loyalty": false,
+      "note": "500 g"
+     }
+    },
+    "rotwein": {
+     "name": "3 Madlhaus Gols Zweigelt Blaufränkisch",
+     "price": 2.99,
+     "qty": 749,
+     "was": 4.29,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "Chardonnay, Cuvée Viki od. Gelber Muskateller Qualitätswein trocken, 0,75 l"
+     }
+    },
+    "frischkaese": {
+     "name": "Ich bin Österreich Frischkäse",
+     "price": 0.89,
+     "qty": 200,
+     "was": 1.13,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "div. Sorten 200 g"
      }
     },
     "pute": {
-     "name": "Delikatessa Putenschnitzel",
-     "price": 5.99,
-     "qty": 550,
-     "was": 6.94,
+     "name": "Delikatessa Putengeschnetzeltes",
+     "price": 3.29,
+     "qty": 300,
+     "was": 3.79,
      "offer": {
       "adv": "PENNY",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
       "loyalty": false,
-      "note": "550 g"
+      "note": "300 g"
      }
     },
-    "rindsgulasch": {
-     "name": "Rindsgulaschfleisch",
-     "price": 11.99,
-     "qty": 1000,
-     "was": 13.78,
+    "schnitzel": {
+     "name": "Ich bin Österreich Schweinsschnitzelfleisch",
+     "price": 4,
+     "qty": 500,
+     "was": 5.51,
      "offer": {
       "adv": "PENNY",
-      "from": "2026-11-25",
-      "to": "2026-12-02",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
       "loyalty": false,
-      "note": "im Ganzen ca. 1 kg"
+      "note": "geschnitten od. im Stück, pro kg"
      }
     },
-    "weisskraut": {
-     "name": "Ich bin Österreich Weisskraut",
-     "price": 0.99,
-     "qty": 1000,
-     "was": 1.19,
+    "melanzani": {
+     "name": "Melanzani",
+     "price": 1,
+     "qty": 1,
+     "was": 1.29,
      "offer": {
       "adv": "PENNY",
-      "from": "2026-11-29",
-      "to": "2026-12-02",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
       "loyalty": false,
-      "note": "od. Rotkraut Kl. I, pro kg"
+      "note": "Kl. I, pro Stück"
+     }
+    },
+    "butter": {
+     "name": "Ich bin Österreich Teebutter",
+     "price": 1.29,
+     "qty": 250,
+     "was": 1.7,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "250 g"
      }
     }
    }
   },
   "hofer": {
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-04",
    "offersOnly": true,
    "items": {
-    "lachs": {
-     "name": "Golden Seafood Lachsfilet",
-     "price": 3.99,
-     "qty": 300,
-     "was": 4.59,
+    "reisnudeln": {
+     "name": "Asia Green Garden Reisnudel",
+     "price": 1.49,
+     "qty": 250,
+     "was": 1.58,
      "offer": {
       "adv": "HOFER",
-      "from": "2026-11-29",
-      "to": "2026-12-03",
+      "from": "2026-12-03",
+      "to": "2026-12-10",
       "loyalty": false,
-      "note": "300 g"
+      "note": "Vermicelli oder Breit 250 g"
      }
     },
-    "zwiebel": {
-     "name": "Zwiebeln",
-     "price": 1.18,
-     "qty": 1000,
-     "was": 1.69,
+    "spaetzle": {
+     "name": "Le Gusto Schwäbische Spätzle",
+     "price": 1.51,
+     "qty": 500,
+     "was": 1.58,
      "offer": {
       "adv": "HOFER",
-      "from": "2026-11-29",
-      "to": "2026-12-03",
+      "from": "2026-12-03",
+      "to": "2026-12-10",
       "loyalty": false,
-      "note": "aus Österreich gelb/rot Klasse I 2 kg/1 kg"
+      "note": "500 g"
+     }
+    },
+    "weisswein": {
+     "name": "Weisswein Lieblich",
+     "price": 2.49,
+     "qty": 750,
+     "was": 3.49,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-06",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "11% Vol. 0,75 l"
+     }
+    },
+    "cremefraiche": {
+     "name": "Milsani Creme Fraîche",
+     "price": 0.79,
+     "qty": 150,
+     "was": 1.09,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-06",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "verschiedene Sorten 150 g"
+     }
+    },
+    "rotwein": {
+     "name": "Zweigelt",
+     "price": 1.99,
+     "qty": 1000,
+     "was": 2.69,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "trocken, 12,5% Vol. 1 l"
+     }
+    },
+    "eier": {
+     "name": "Sonnhof Eier",
+     "price": 1.99,
+     "qty": 10,
+     "was": 2.63,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "aus Bodenhaltung Gewichtsklasse L 10 Stück"
+     }
+    },
+    "butter": {
+     "name": "Milsani Teebutter",
+     "price": 1.06,
+     "qty": 250,
+     "was": 1.59,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "Österreichische Teebutter 250 g"
+     }
+    },
+    "huhnkeulen": {
+     "name": "XXL Hühneroberkeulen",
+     "price": 3.99,
+     "qty": 1000,
+     "was": 4.39,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "natur per kg"
+     }
+    },
+    "pute": {
+     "name": "Putenbrustfilet",
+     "price": 3.11,
+     "qty": 400,
+     "was": 4.83,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "im Ganzen, natur per kg"
+     }
+    },
+    "orange": {
+     "name": "Orangen",
+     "price": 2.44,
+     "qty": 2000,
+     "was": 3.49,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "Klasse I 2 kg"
      }
     }
    }
