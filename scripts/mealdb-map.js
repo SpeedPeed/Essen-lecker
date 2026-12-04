@@ -43,7 +43,7 @@ const M = {
   pork: ['schnitzel', 1], 'pork chops': ['schnitzel', 180], 'pork tenderloin': ['schnitzel', 1], 'pork shoulder': ['schweinsschulter', 1], 'pork belly slices': ['schweinsschulter', 1],
   bacon: ['speck', 25], 'bacon lardon': ['speck', 1], ham: ['schinken', 25], chorizo: ['chorizo', 1], sausages: ['bratwurst', 75], 'italian fennel sausages': ['bratwurst', 75], kielbasa: ['bratwurst', 1], 'german sausages': ['bratwurst', 75],
   lamb: ['lamm', 1], 'lamb leg': ['lamm', 1], 'lamb shoulder': ['lamm', 1], 'lamb loin chops': ['lamm', 100],
-  salmon: ['lachs', 125], 'salmon fillets': ['lachs', 125], prawns: ['garnelen', 1], 'king prawns': ['garnelen', 1], 'raw king prawns': ['garnelen', 1], 'tiger prawns': ['garnelen', 1], 'raw tiger prawns': ['garnelen', 1], shrimp: ['garnelen', 1],
+  salmon: ['lachs', 125], 'salmon fillets': ['lachs', 125], prawns: ['garnelen', 25], 'king prawns': ['garnelen', 25], 'raw king prawns': ['garnelen', 25], 'tiger prawns': ['garnelen', 25], 'raw tiger prawns': ['garnelen', 25], shrimp: ['garnelen', 25],
   'white fish': ['weissfisch', 125], 'fish fillet': ['weissfisch', 125], cod: ['weissfisch', 150], haddock: ['weissfisch', 150], 'smoked haddock': ['weissfisch', 150], tuna: ['thunfisch', 1],
   // Trockensortiment & Konserven
   rice: ['reis', 1], 'basmati rice': ['reis', 1], 'jasmine rice': ['reis', 1], 'long grain rice': ['reis', 1], 'brown rice': ['reis', 1], 'paella rice': ['reis', 1],

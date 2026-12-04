@@ -207,6 +207,12 @@
      "qty": 500,
      "date": "2026-10-15"
     },
+    "risottoreis": {
+     "name": "BILLA Risotto Reis Arborio",
+     "price": 1.42,
+     "qty": 500,
+     "date": "2026-07-01"
+    },
     "reis": {
      "name": "Clever Langkornreis",
      "price": 1.13,
@@ -364,17 +370,16 @@
      "date": "2026-08-27"
     },
     "frischkaese": {
-     "name": "Salzburg Milch Frischkäse",
-     "price": 1.24,
-     "qty": 300,
-     "was": 2.49,
-     "offer": {
-      "adv": "BILLA PLUS",
-      "from": "2026-12-02",
-      "to": "2026-12-09",
-      "loyalty": false,
-      "note": "div. Sorten 300 g"
-     }
+     "name": "Clever Frischkäse Natur",
+     "price": 1.13,
+     "qty": 200,
+     "date": "2026-07-25"
+    },
+    "tortellini": {
+     "name": "BILLA Tortelloni Käse",
+     "price": 3.99,
+     "qty": 500,
+     "date": "2026-10-14"
     },
     "pute": {
      "name": "Clever Putenschnitzel",
@@ -541,17 +546,10 @@
      "date": "2026-10-22"
     },
     "erdnuesse": {
-     "name": "Clever Erdnüsse",
-     "price": 1.49,
-     "qty": 401,
-     "was": 2.66,
-     "offer": {
-      "adv": "BILLA",
-      "from": "2026-12-02",
-      "to": "2026-12-09",
-      "loyalty": false,
-      "note": "400 g Packung"
-     }
+     "name": "Billa Erdnüsse ohne Fett geröstet",
+     "price": 1.99,
+     "qty": 300,
+     "date": "2026-08-30"
     },
     "kapern": {
      "name": "Clever Kapern",
@@ -607,6 +605,181 @@
      "price": 3.99,
      "qty": 225,
      "date": "2026-11-22"
+    },
+    "roteRueben": {
+     "name": "BILLA immer gut Rote Rüben gekocht",
+     "price": 1.69,
+     "qty": 500,
+     "date": "2026-10-14"
+    },
+    "aepfel": {
+     "name": "Wunderlinge Äpfel",
+     "price": 2.66,
+     "qty": 2000,
+     "date": "2026-10-28"
+    },
+    "bananen": {
+     "name": "Clever Bananen",
+     "price": 1.69,
+     "qty": 1000,
+     "date": "2026-10-20"
+    },
+    "spinatFrisch": {
+     "name": "Simply Good Jungspinat",
+     "price": 1.89,
+     "qty": 125,
+     "date": "2026-07-01"
+    },
+    "rotezwiebel": {
+     "name": "Da komm ich her! Zwiebel Rot",
+     "price": 1.69,
+     "qty": 1000,
+     "date": "2026-09-29"
+    },
+    "gouda": {
+     "name": "BILLA Sandwich Gouda",
+     "price": 1.45,
+     "qty": 170,
+     "date": "2026-09-24"
+    },
+    "halloumi": {
+     "name": "Gazi Grillkäse Natur",
+     "price": 3.19,
+     "qty": 200,
+     "date": "2026-07-16"
+    },
+    "ricotta": {
+     "name": "Galbani Ricotta",
+     "price": 2.79,
+     "qty": 250,
+     "date": "2025-05-22"
+    },
+    "hafermilch": {
+     "name": "Joya Frischer Hafer Drink",
+     "price": 2.49,
+     "qty": 1000,
+     "date": "2026-02-01"
+    },
+    "pizzateig": {
+     "name": "BILLA Pizzateig XXL",
+     "price": 2.59,
+     "qty": 550,
+     "date": "2026-06-29"
+    },
+    "strudelteig": {
+     "name": "Tante Fanny Gezogener Strudelteig",
+     "price": 1.99,
+     "qty": 120,
+     "date": "2026-11-05"
+    },
+    "schupfnudeln": {
+     "name": "Omis Schmankerl Schupfnudeln",
+     "price": 3.19,
+     "qty": 500,
+     "date": "2026-11-29"
+    },
+    "schnitzelfleisch": {
+     "name": "Clever Schweinsschnitzel",
+     "price": 6.99,
+     "qty": 700,
+     "date": "2026-04-12"
+    },
+    "putenbrust": {
+     "name": "Clever Putenschnitzel",
+     "price": 8.24,
+     "qty": 550,
+     "date": "2026-11-18"
+    },
+    "leberkaese": {
+     "name": "Clever Backofen-Leberkäse",
+     "price": 2.49,
+     "qty": 400,
+     "date": "2026-10-27"
+    },
+    "haferflocken": {
+     "name": "Clever Haferflocken Kernig",
+     "price": 0.79,
+     "qty": 500,
+     "date": "2026-09-22"
+    },
+    "polenta": {
+     "name": "BILLA Polenta",
+     "price": 0.99,
+     "qty": 500,
+     "date": "2025-10-22"
+    },
+    "griess": {
+     "name": "Clever Weizengrieß",
+     "price": 0.94,
+     "qty": 1000,
+     "date": "2026-07-01"
+    },
+    "mienudeln": {
+     "name": "Shan Shi Mie Nudeln",
+     "price": 1.89,
+     "qty": 250,
+     "date": "2026-11-19"
+    },
+    "cashews": {
+     "name": "Karanga Cashew Sauce",
+     "price": 4.99,
+     "qty": 218,
+     "date": "2026-10-31"
+    },
+    "walnuesse": {
+     "name": "BILLA Walnüsse Gerieben",
+     "price": 1.79,
+     "qty": 200,
+     "date": "2026-11-19"
+    },
+    "rosinen": {
+     "name": "BILLA Rosinen",
+     "price": 2.49,
+     "qty": 500,
+     "date": "2026-09-24"
+    },
+    "tahini": {
+     "name": "Koska Sesampaste Tahin",
+     "price": 3.99,
+     "qty": 300,
+     "date": "2025-11-10"
+    },
+    "getrTomaten": {
+     "name": "Clever Getrocknete Tomaten",
+     "price": 2.55,
+     "qty": 280,
+     "date": "2026-10-08"
+    },
+    "pommes": {
+     "name": "Clever Wellenpommes",
+     "price": 1.69,
+     "qty": 1000,
+     "date": "2026-11-22"
+    },
+    "beeren": {
+     "name": "BILLA Beerenmischung",
+     "price": 4.79,
+     "qty": 300,
+     "date": "2026-11-22"
+    },
+    "kaisergemuese": {
+     "name": "Clever Kaisergemüse",
+     "price": 2.37,
+     "qty": 1000,
+     "date": "2026-11-22"
+    },
+    "hendlkeulen": {
+     "name": "Clever Hendl-Keulenviertel",
+     "price": 3.69,
+     "qty": 1000,
+     "was": 5.14,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "Großpackung, ca. 2,5 Kilo, in Selbstbedienung, per Kilo"
+     }
     }
    }
   },
@@ -855,6 +1028,12 @@
      "qty": 500,
      "date": "2026-07-01"
     },
+    "risottoreis": {
+     "name": "DESPAR Riso Arborio",
+     "price": 2.66,
+     "qty": 1000,
+     "date": "2026-07-01"
+    },
     "reis": {
      "name": "S-BUDGET Langkornreis",
      "price": 1.23,
@@ -1024,6 +1203,12 @@
      "qty": 200,
      "date": "2026-07-21"
     },
+    "tortellini": {
+     "name": "SPAR Feine Küche Tortelloni mit Käsefüllung",
+     "price": 3.89,
+     "qty": 500,
+     "date": "2023-01-01"
+    },
     "pute": {
      "name": "S-BUDGET Mini-Putenschnitzel",
      "price": 6.49,
@@ -1107,6 +1292,18 @@
      "price": 1.89,
      "qty": 500,
      "date": "2026-07-01"
+    },
+    "chilischote": {
+     "name": "SPAR Pfefferoni bunt",
+     "price": 1.42,
+     "qty": 100,
+     "date": "2026-07-01"
+    },
+    "sellerie": {
+     "name": "Sellerie per kg Sellerie per kg                 KG  1",
+     "price": 0.76,
+     "qty": 500,
+     "date": "2026-07-20"
     },
     "rucola": {
      "name": "SPAR Rucola-Salat",
@@ -1246,6 +1443,194 @@
      "qty": 225,
      "date": "2026-02-12"
     },
+    "roteRueben": {
+     "name": "SPAR PREMIUM Rote Rüben",
+     "price": 1.79,
+     "qty": 300,
+     "date": "2023-04-28"
+    },
+    "aepfel": {
+     "name": "S-BUDGET Apfel rot Sorte: siehe Etikett 2kg Sack",
+     "price": 3.32,
+     "qty": 2000,
+     "date": "2026-07-01"
+    },
+    "bananen": {
+     "name": "S-BUDGET Bananen per kg",
+     "price": 1.59,
+     "qty": 1000,
+     "date": "2026-08-30"
+    },
+    "rotezwiebel": {
+     "name": "SPAR Zwiebel rot",
+     "price": 1.61,
+     "qty": 1000,
+     "date": "2026-07-01"
+    },
+    "gouda": {
+     "name": "SPAR österreichischer Gouda aus Heumilch",
+     "price": 3.19,
+     "qty": 250,
+     "date": "2026-04-06"
+    },
+    "halloumi": {
+     "name": "SPAR Halloumi Klassik",
+     "price": 3.79,
+     "qty": 250,
+     "date": "2023-12-20"
+    },
+    "ricotta": {
+     "name": "DESPAR Ricotta",
+     "price": 1.79,
+     "qty": 250,
+     "date": "2025-05-14"
+    },
+    "hafermilch": {
+     "name": "S-BUDGET Haferdrink",
+     "price": 0.99,
+     "qty": 1000,
+     "date": "2025-08-30"
+    },
+    "pizzateig": {
+     "name": "Tante Fanny Frischer Blech-Pizzateig",
+     "price": 2.49,
+     "qty": 600,
+     "date": "2026-02-09"
+    },
+    "strudelteig": {
+     "name": "SPAR Filo -& Yufka-Teig",
+     "price": 1.79,
+     "qty": 300,
+     "date": "2023-12-05"
+    },
+    "schupfnudeln": {
+     "name": "SPAR Feine Küche Schupfnudeln",
+     "price": 2.99,
+     "qty": 500,
+     "date": "2023-01-24"
+    },
+    "schnitzelfleisch": {
+     "name": "Tann Schweinsschnitzel",
+     "price": 3.5,
+     "qty": 500,
+     "was": 6,
+     "offer": {
+      "adv": "SPAR-Gourmet",
+      "from": "2026-12-02",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "aus Österreich, geschnitten, nur 2 – 3% Fett, in Bedienung, per Kilo"
+     }
+    },
+    "hendlkeulen": {
+     "name": "S-BUDGET Backhendlkeulen",
+     "price": 5.99,
+     "qty": 750,
+     "date": "2023-08-01"
+    },
+    "putenbrust": {
+     "name": "S-BUDGET Landputenbrust",
+     "price": 4.8,
+     "qty": 400,
+     "date": "2026-03-12"
+    },
+    "leberkaese": {
+     "name": "S-BUDGET Leberkäse per Packung",
+     "price": 3.99,
+     "qty": 500,
+     "date": "2022-11-01"
+    },
+    "haferflocken": {
+     "name": "S-BUDGET Haferflocken Kleinblatt",
+     "price": 0.65,
+     "qty": 500,
+     "date": "2024-02-13"
+    },
+    "polenta": {
+     "name": "DESPAR Polenta Pronta Gialla",
+     "price": 0.79,
+     "qty": 1000,
+     "date": "2022-09-30"
+    },
+    "griess": {
+     "name": "S-BUDGET Weizengrieß Type 480",
+     "price": 0.94,
+     "qty": 1000,
+     "date": "2026-07-01"
+    },
+    "bulgur": {
+     "name": "S-BUDGET Bulgur",
+     "price": 1.99,
+     "qty": 1000,
+     "date": "2025-09-16"
+    },
+    "mienudeln": {
+     "name": "SPAR ASIA Mie Nudeln ohne Ei",
+     "price": 1.42,
+     "qty": 250,
+     "date": "2026-07-01"
+    },
+    "cashews": {
+     "name": "S-BUDGET Cashewkerne Natur",
+     "price": 1.86,
+     "qty": 150,
+     "date": "2023-12-28"
+    },
+    "walnuesse": {
+     "name": "SPAR PREMIUM Walnüsse Sorte Franquette",
+     "price": 1.74,
+     "qty": 300,
+     "date": "2026-02-02"
+    },
+    "rosinen": {
+     "name": "Spar Rosinen",
+     "price": 1.99,
+     "qty": 500,
+     "was": 2.49,
+     "offer": {
+      "adv": "SPAR",
+      "from": "2026-11-18",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "500 g"
+     }
+    },
+    "tahini": {
+     "name": "Koska Tahin",
+     "price": 2.99,
+     "qty": 300,
+     "date": "2022-09-30"
+    },
+    "getrTomaten": {
+     "name": "S-BUDGET Tomaten sonnengetrocknet",
+     "price": 1.99,
+     "qty": 280,
+     "date": "2025-05-14"
+    },
+    "zartbitter": {
+     "name": "S-BUDGET Dunkle Schokolade",
+     "price": 0.79,
+     "qty": 100,
+     "date": "2024-03-08"
+    },
+    "pommes": {
+     "name": "S-BUDGET Pommes Frites",
+     "price": 1.79,
+     "qty": 1200,
+     "date": "2026-07-23"
+    },
+    "beeren": {
+     "name": "SPAR Beerenmix tiefgekühlt",
+     "price": 2.99,
+     "qty": 250,
+     "date": "2022-04-28"
+    },
+    "kaisergemuese": {
+     "name": "SPAR Kaisergemüse",
+     "price": 3.13,
+     "qty": 1000,
+     "date": "2026-07-01"
+    },
     "schnitzel": {
      "name": "Tann Schweinsschnitzel",
      "price": 3.5,
@@ -1343,6 +1728,32 @@
       "note": "HINWEIS: MIT LIDL PLUS APP Klasse I, je 2 kg"
      }
     },
+    "kohlrabi": {
+     "name": "Kohlrabi",
+     "price": 0.59,
+     "qty": 1,
+     "was": 0.79,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-02",
+      "to": "2026-12-05",
+      "loyalty": true,
+      "note": "HINWEIS: MIT LIDL PLUS APP Klasse I, je Stk."
+     }
+    },
+    "aepfel": {
+     "name": "Äpfel Tessa",
+     "price": 1.69,
+     "qty": 1000,
+     "was": 2.49,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-02",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "rot aus Österreich Klasse I, je kg"
+     }
+    },
     "lamm": {
      "name": "Deluxe Merino Lammkeule",
      "price": 7.5,
@@ -1375,17 +1786,17 @@
       "note": "200 g"
      }
     },
-    "erdnuesse": {
-     "name": "Bravo Erdnüsse",
+    "gouda": {
+     "name": "Lindenhof Gouda",
      "price": 1.99,
-     "qty": 500,
-     "was": 2.79,
+     "qty": 250,
+     "was": 2.49,
      "offer": {
       "adv": "PENNY",
       "from": "2026-12-02",
       "to": "2026-12-30",
       "loyalty": false,
-      "note": "500 g"
+      "note": "250 g"
      }
     },
     "rotwein": {
@@ -1399,6 +1810,19 @@
       "to": "2026-12-09",
       "loyalty": false,
       "note": "Chardonnay, Cuvée Viki od. Gelber Muskateller Qualitätswein trocken, 0,75 l"
+     }
+    },
+    "leberkaese": {
+     "name": "Landhof Leberkäse",
+     "price": 1.65,
+     "qty": 300,
+     "was": 2.29,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "Classic, Käse-Leberkäse od. Pikanter Leberkäse pro kg ca. 1,5 kg"
      }
     },
     "frischkaese": {
@@ -1428,6 +1852,19 @@
      }
     },
     "schnitzel": {
+     "name": "Ich bin Österreich Schweinsschnitzelfleisch",
+     "price": 4,
+     "qty": 500,
+     "was": 5.51,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "loyalty": false,
+      "note": "geschnitten od. im Stück, pro kg"
+     }
+    },
+    "schnitzelfleisch": {
      "name": "Ich bin Österreich Schweinsschnitzelfleisch",
      "price": 4,
      "qty": 500,
@@ -1472,19 +1909,6 @@
    "asOf": "2026-12-04",
    "offersOnly": true,
    "items": {
-    "reisnudeln": {
-     "name": "Asia Green Garden Reisnudel",
-     "price": 1.49,
-     "qty": 250,
-     "was": 1.58,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-10",
-      "loyalty": false,
-      "note": "Vermicelli oder Breit 250 g"
-     }
-    },
     "spaetzle": {
      "name": "Le Gusto Schwäbische Spätzle",
      "price": 1.51,
@@ -1522,6 +1946,19 @@
       "to": "2026-12-10",
       "loyalty": false,
       "note": "verschiedene Sorten 150 g"
+     }
+    },
+    "aepfel": {
+     "name": "Äpfel",
+     "price": 2.49,
+     "qty": 1992,
+     "was": 3.32,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-06",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "aus Österreich Klasse I 2 kg"
      }
     },
     "rotwein": {
@@ -1577,6 +2014,19 @@
      }
     },
     "pute": {
+     "name": "Putenbrustfilet",
+     "price": 3.11,
+     "qty": 400,
+     "was": 4.83,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "im Ganzen, natur per kg"
+     }
+    },
+    "putenbrust": {
      "name": "Putenbrustfilet",
      "price": 3.11,
      "qty": 400,

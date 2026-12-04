@@ -154,7 +154,7 @@
   "id": "m53329",
   "title": "Arepa Pelúa mit Rindfleisch und Käse",
   "cat": "Venezolanisch",
-  "time": 115,
+  "time": 120,
   "tags": [
    "eiweiss"
   ],
@@ -810,7 +810,7 @@
   "id": "m52874",
   "title": "Rindfleisch-Senf-Pie",
   "cat": "Britisch",
-  "time": 45,
+  "time": 140,
   "tags": [
    "eiweiss",
    "haus",
@@ -1017,7 +1017,7 @@
   "id": "m52812",
   "title": "Geschmorte Rinderbrust",
   "cat": "Amerikanisch",
-  "time": 240,
+  "time": 370,
   "tags": [
    "eiweiss",
    "haus"
@@ -1028,21 +1028,21 @@
    "kochfeld"
   ],
   "m": [
-   717,
-   81,
-   39,
-   26
+   598,
+   67,
+   32,
+   22
   ],
   "ing": {
-   "rindsgulasch": 365,
+   "rindsgulasch": 305,
    "salz": 0,
-   "zwiebel": 90,
-   "knoblauch": 1,
+   "zwiebel": 75,
+   "knoblauch": 0.85,
    "oregano": 0,
-   "bruehe": 0.2,
-   "karotten": 50,
+   "bruehe": 0.15,
+   "karotten": 40,
    "essig": 0,
-   "erdaepfel": 145
+   "erdaepfel": 120
   },
   "steps": [
    {
@@ -1530,19 +1530,19 @@
    "kochfeld"
   ],
   "m": [
-   724,
-   55,
-   111,
-   16
+   786,
+   56,
+   85,
+   24
   ],
   "ing": {
-   "rindsgulasch": 60,
-   "brokkoli": 1050,
-   "erdaepfel": 45,
-   "karotten": 20,
+   "rindsgulasch": 120,
+   "brokkoli": 150,
+   "erdaepfel": 90,
+   "karotten": 40,
    "mehl": 0,
-   "eier": 1,
-   "milch": 50,
+   "eier": 2,
+   "milch": 100,
    "oel": 0
   },
   "steps": [
@@ -1733,7 +1733,9 @@
   "title": "Belgischer Stoemp mit Würstel",
   "cat": "Schwein",
   "time": 40,
-  "tags": [],
+  "tags": [
+   "haus"
+  ],
   "needs": [
    "kochfeld"
   ],
@@ -1866,6 +1868,7 @@
   "cat": "Huhn",
   "time": 35,
   "tags": [
+   "kalorienarm",
    "eiweiss",
    "lieferdienst",
    "familie"
@@ -1874,23 +1877,23 @@
    "kochfeld"
   ],
   "m": [
-   666,
-   75,
-   45,
-   20
+   444,
+   50,
+   30,
+   13
   ],
   "leftovers": true,
   "ing": {
    "olivenoel": 0,
-   "zwiebel": 150,
-   "ingwer": 10,
-   "paradeiser": 100,
+   "zwiebel": 100,
+   "ingwer": 5,
+   "paradeiser": 65,
    "chili": 0,
    "curry": 0,
    "kreuzkuemmel": 0,
-   "huhn": 300,
-   "erdaepfel": 150,
-   "koriander": 0.15
+   "huhn": 200,
+   "erdaepfel": 100,
+   "koriander": 0.1
   },
   "steps": [
    {
@@ -1969,7 +1972,7 @@
   "id": "m53018",
   "title": "Bigos (Polnischer Jägereintopf)",
   "cat": "Polnisch",
-  "time": 170,
+  "time": 175,
   "tags": [
    "eiweiss",
    "haus"
@@ -1979,32 +1982,32 @@
    "kochfeld"
   ],
   "m": [
-   702,
-   50,
-   34,
-   40
+   561,
+   40,
+   27,
+   32
   ],
   "leftovers": true,
   "ing": {
-   "speck": 15,
-   "bratwurst": 115,
-   "schnitzel": 115,
+   "speck": 10,
+   "bratwurst": 90,
+   "schnitzel": 90,
    "mehl": 0,
-   "knoblauch": 0.75,
-   "zwiebel": 40,
-   "champignons": 70,
-   "weisskraut": 180,
-   "sauerkraut": 125,
-   "rotwein": 15,
+   "knoblauch": 0.6,
+   "zwiebel": 30,
+   "champignons": 55,
+   "weisskraut": 145,
+   "sauerkraut": 100,
+   "rotwein": 10,
    "oregano": 0,
    "basilikum": 0.05,
    "majoran": 0,
    "paprikapulver": 0,
    "kuemmel": 0,
    "chili": 0,
-   "bruehe": 0.65,
-   "paradeismark": 10,
-   "dosenparadeiser": 45,
+   "bruehe": 0.5,
+   "paradeismark": 5,
+   "dosenparadeiser": 35,
    "essig": 0
   },
   "steps": [
@@ -2155,7 +2158,7 @@
   "id": "m53482",
   "title": "Feijoada (Eintopf mit schwarzen Bohnen und Fleisch)",
   "cat": "Rind",
-  "time": 115,
+  "time": 120,
   "tags": [
    "eiweiss",
    "haus"
@@ -2379,7 +2382,7 @@
   "id": "m52940",
   "title": "Brown Stew Chicken (Jamaikanischer Hühnereintopf)",
   "cat": "Karibisch",
-  "time": 40,
+  "time": 85,
   "tags": [
    "eiweiss",
    "haus",
@@ -2389,25 +2392,25 @@
    "kochfeld"
   ],
   "m": [
-   865,
-   56,
-   40,
-   54
+   577,
+   37,
+   27,
+   36
   ],
   "leftovers": true,
   "ing": {
-   "huhn": 200,
-   "paradeiser": 50,
-   "zwiebel": 150,
-   "knoblauch": 1,
-   "paprika": 0.5,
-   "karotten": 40,
-   "limette": 0.5,
+   "huhn": 135,
+   "paradeiser": 35,
+   "zwiebel": 100,
+   "knoblauch": 0.65,
+   "paprika": 0.35,
+   "karotten": 25,
+   "limette": 0.35,
    "oregano": 0,
    "curry": 0,
-   "sojasauce": 15,
+   "sojasauce": 10,
    "mehl": 0,
-   "kokosmilch": 240,
+   "kokosmilch": 160,
    "oel": 0
   },
   "steps": [
@@ -2453,21 +2456,21 @@
    "kochfeld"
   ],
   "m": [
-   760,
-   70,
-   48,
-   32
+   570,
+   52,
+   36,
+   24
   ],
   "leftovers": true,
   "ing": {
    "olivenoel": 0,
-   "rindsgulasch": 305,
-   "zwiebel": 50,
-   "bruehe": 0.5,
-   "karotten": 135,
+   "rindsgulasch": 225,
+   "zwiebel": 40,
+   "bruehe": 0.4,
+   "karotten": 100,
    "sellerie": 15,
-   "petersilie": 0.4,
-   "erdaepfel": 150,
+   "petersilie": 0.3,
+   "erdaepfel": 115,
    "lauch": 0.15
   },
   "steps": [
@@ -2500,31 +2503,33 @@
   "cat": "Russisch",
   "time": 40,
   "tags": [
-   "haus"
+   "kalorienarm",
+   "haus",
+   "gesund"
   ],
   "needs": [
    "ofen",
    "kochfeld"
   ],
   "m": [
-   746,
-   17,
-   81,
-   43
+   373,
+   8,
+   40,
+   22
   ],
   "leftovers": true,
   "ing": {
-   "butter": 25,
-   "zwiebel": 75,
-   "weisskraut": 450,
-   "karotten": 40,
-   "sellerie": 25,
+   "butter": 10,
+   "zwiebel": 40,
+   "weisskraut": 225,
+   "karotten": 20,
+   "sellerie": 15,
    "oregano": 0,
-   "bruehe": 2,
-   "erdaepfel": 180,
-   "paradeiser": 100,
-   "sauerrahm": 125,
-   "dill": 0.15
+   "bruehe": 1,
+   "erdaepfel": 90,
+   "paradeiser": 50,
+   "sauerrahm": 65,
+   "dill": 0.05
   },
   "steps": [
    {
@@ -2573,25 +2578,25 @@
    "kochfeld"
   ],
   "m": [
-   853,
-   47,
-   35,
-   61
+   569,
+   31,
+   23,
+   41
   ],
   "ing": {
    "olivenoel": 0,
-   "faschiertes": 225,
-   "zwiebel": 75,
-   "karotten": 80,
-   "paprika": 0.5,
-   "paradeismark": 10,
-   "knoblauch": 1,
+   "faschiertes": 150,
+   "zwiebel": 50,
+   "karotten": 55,
+   "paprika": 0.35,
+   "paradeismark": 5,
+   "knoblauch": 0.65,
    "salz": 0,
    "paprikapulver": 0,
    "kreuzkuemmel": 0,
-   "weisskraut": 225,
+   "weisskraut": 150,
    "essig": 0,
-   "petersilie": 0.1
+   "petersilie": 0.05
   },
   "steps": [
    {
@@ -3305,24 +3310,24 @@
    "kochfeld"
   ],
   "m": [
-   712,
-   75,
-   26,
-   34
+   569,
+   60,
+   20,
+   27
   ],
   "ing": {
-   "huhn": 300,
-   "zwiebel": 190,
-   "paradeiser": 50,
-   "knoblauch": 2,
+   "huhn": 240,
+   "zwiebel": 150,
+   "paradeiser": 40,
+   "knoblauch": 1.6,
    "ingwer": 5,
    "oel": 0,
    "kreuzkuemmel": 0,
    "curry": 0,
    "chili": 0,
-   "chilischote": 10,
-   "joghurt": 45,
-   "schlagobers": 45,
+   "chilischote": 5,
+   "joghurt": 35,
+   "schlagobers": 35,
    "salz": 0
   },
   "steps": [
@@ -3964,25 +3969,25 @@
    "kochfeld"
   ],
   "m": [
-   675,
-   115,
-   34,
-   11
+   679,
+   50,
+   91,
+   15
   ],
   "leftovers": true,
   "ing": {
-   "spaghetti": 35,
-   "gruenebohnen": 25,
+   "spaghetti": 95,
+   "gruenebohnen": 65,
    "olivenoel": 0,
-   "knoblauch": 0.25,
+   "knoblauch": 0.65,
    "chilischote": 5,
-   "garnelen": 675,
-   "cherryparadeiser": 25,
-   "basilikum": 0.05,
-   "salat": 0.15,
-   "schwarzbrot": 5,
-   "topfen": 5,
-   "limette": 0.15,
+   "garnelen": 200,
+   "cherryparadeiser": 60,
+   "basilikum": 0.15,
+   "salat": 0.35,
+   "schwarzbrot": 10,
+   "topfen": 10,
+   "limette": 0.35,
    "zucker": 0
   },
   "steps": [
@@ -4498,6 +4503,7 @@
   "cat": "Irisch",
   "time": 35,
   "tags": [
+   "kalorienarm",
    "eiweiss",
    "haus"
   ],
@@ -4505,21 +4511,21 @@
    "kochfeld"
   ],
   "m": [
-   736,
-   54,
-   52,
-   32
+   491,
+   36,
+   35,
+   21
   ],
   "ing": {
-   "butter": 10,
-   "schnitzel": 180,
-   "speck": 50,
-   "erdaepfel": 180,
-   "karotten": 60,
-   "weisskraut": 225,
+   "butter": 5,
+   "schnitzel": 120,
+   "speck": 35,
+   "erdaepfel": 120,
+   "karotten": 40,
+   "weisskraut": 150,
    "oregano": 0,
-   "weisswein": 50,
-   "bruehe": 1
+   "weisswein": 35,
+   "bruehe": 0.65
   },
   "steps": [
    {
@@ -4547,6 +4553,7 @@
   "cat": "Irisch",
   "time": 65,
   "tags": [
+   "kalorienarm",
    "eiweiss",
    "haus"
   ],
@@ -4555,16 +4562,16 @@
    "kochfeld"
   ],
   "m": [
-   724,
-   78,
-   49,
-   24
+   482,
+   52,
+   33,
+   16
   ],
   "ing": {
-   "rindsgulasch": 340,
-   "erdaepfel": 150,
-   "karotten": 100,
-   "weisskraut": 225
+   "rindsgulasch": 225,
+   "erdaepfel": 100,
+   "karotten": 65,
+   "weisskraut": 150
   },
   "steps": [
    {
@@ -5270,7 +5277,9 @@
   "title": "Empanadas",
   "cat": "Argentinisch",
   "time": 60,
-  "tags": [],
+  "tags": [
+   "haus"
+  ],
   "needs": [
    "ofen",
    "mixer",
@@ -5722,7 +5731,9 @@
   "title": "Flamiche (Französische Lauchtarte)",
   "cat": "Vegetarisch",
   "time": 85,
-  "tags": [],
+  "tags": [
+   "gesund"
+  ],
   "needs": [
    "ofen",
    "mixer",
@@ -5775,7 +5786,9 @@
   "title": "Flämischer Hutsepot (Gemüseeintopf mit Würstel)",
   "cat": "Schwein",
   "time": 40,
-  "tags": [],
+  "tags": [
+   "haus"
+  ],
   "needs": [
    "kochfeld"
   ],
@@ -5898,21 +5911,22 @@
   "time": 15,
   "tags": [
    "schnell",
-   "eiweiss",
-   "mediterran"
+   "kalorienarm",
+   "mediterran",
+   "gesund"
   ],
   "needs": [
    "kochfeld"
   ],
   "m": [
-   815,
-   144,
-   1,
-   29
+   382,
+   24,
+   2,
+   32
   ],
   "ing": {
-   "garnelen": 900,
-   "knoblauch": 1,
+   "garnelen": 150,
+   "knoblauch": 1.5,
    "olivenoel": 0,
    "chili": 0,
    "petersilie": 0.05
@@ -5982,6 +5996,7 @@
   "cat": "Griechisch",
   "time": 65,
   "tags": [
+   "kalorienarm",
    "mediterran",
    "gesund"
   ],
@@ -5990,22 +6005,22 @@
    "kochfeld"
   ],
   "m": [
-   542,
-   18,
-   59,
-   24
+   362,
+   12,
+   40,
+   16
   ],
   "ing": {
-   "weisseBohnen": 200,
+   "weisseBohnen": 135,
    "olivenoel": 0,
-   "zwiebel": 75,
-   "knoblauch": 1,
-   "paradeismark": 15,
-   "paradeiser": 400,
+   "zwiebel": 50,
+   "knoblauch": 0.65,
+   "paradeismark": 10,
+   "paradeiser": 265,
    "zucker": 0,
    "oregano": 0,
    "curry": 0,
-   "petersilie": 0.1
+   "petersilie": 0.05
   },
   "steps": [
    {
@@ -6096,6 +6111,7 @@
   "time": 15,
   "tags": [
    "schnell",
+   "kalorienarm",
    "asiatisch",
    "gesund"
   ],
@@ -6104,15 +6120,15 @@
    "kochfeld"
   ],
   "m": [
-   589,
-   13,
-   61,
-   38
+   295,
+   6,
+   31,
+   19
   ],
   "ing": {
-   "melanzani": 3,
-   "kokosmilch": 200,
-   "zitrone": 0.1,
+   "melanzani": 1.5,
+   "kokosmilch": 100,
+   "zitrone": 0.05,
    "salz": 0,
    "chili": 0,
    "zwiebel": 5
@@ -6214,28 +6230,27 @@
   "time": 25,
   "tags": [
    "schnell",
-   "eiweiss",
    "haus"
   ],
   "needs": [
    "kochfeld"
   ],
   "m": [
-   706,
-   31,
-   70,
-   36
+   530,
+   23,
+   52,
+   27
   ],
   "ing": {
-   "erdaepfel": 265,
+   "erdaepfel": 200,
    "butter": 15,
-   "knoblauch": 1,
-   "weisskraut": 300,
-   "fruehlingszwiebel": 0.4,
-   "schlagobers": 35,
+   "knoblauch": 0.75,
+   "weisskraut": 225,
+   "fruehlingszwiebel": 0.3,
+   "schlagobers": 25,
    "essig": 0,
-   "schinken": 60,
-   "eier": 1.35
+   "schinken": 45,
+   "eier": 1
   },
   "steps": [
    {
@@ -6266,28 +6281,29 @@
   "time": 25,
   "tags": [
    "schnell",
-   "haus"
+   "haus",
+   "gesund"
   ],
   "needs": [
    "ofen",
    "kochfeld"
   ],
   "m": [
-   734,
-   16,
-   62,
-   48
+   551,
+   12,
+   47,
+   36
   ],
   "ing": {
-   "erdaepfel": 150,
-   "karotten": 150,
-   "gruenebohnen": 60,
-   "erbsen": 30,
+   "erdaepfel": 115,
+   "karotten": 115,
+   "gruenebohnen": 45,
+   "erbsen": 25,
    "dill": 0.05,
    "schnittlauch": 0.05,
-   "milch": 240,
-   "schlagobers": 40,
-   "butter": 30,
+   "milch": 180,
+   "schlagobers": 30,
+   "butter": 25,
    "salz": 0
   },
   "steps": [
@@ -6328,20 +6344,20 @@
    "kochfeld"
   ],
   "m": [
-   771,
-   49,
-   90,
-   25
+   514,
+   33,
+   60,
+   17
   ],
   "ing": {
-   "erdaepfel": 450,
-   "brokkoli": 175,
-   "knoblauch": 1,
-   "huhn": 150,
+   "erdaepfel": 300,
+   "brokkoli": 115,
+   "knoblauch": 0.65,
+   "huhn": 100,
    "essig": 0,
    "zucker": 0,
-   "bruehe": 0.5,
-   "butter": 10,
+   "bruehe": 0.35,
+   "butter": 5,
    "oel": 0,
    "olivenoel": 0
   },
@@ -6434,23 +6450,23 @@
    "kochfeld"
   ],
   "m": [
-   726,
-   46,
-   24,
-   51
+   605,
+   39,
+   20,
+   43
   ],
   "ing": {
-   "melanzani": 0.6,
+   "melanzani": 0.5,
    "olivenoel": 0,
-   "zwiebel": 30,
-   "knoblauch": 0.4,
+   "zwiebel": 25,
+   "knoblauch": 0.35,
    "curry": 0,
-   "paradeiser": 160,
-   "petersilie": 0.2,
-   "lamm": 240,
+   "paradeiser": 135,
+   "petersilie": 0.15,
+   "lamm": 200,
    "paprikapulver": 0,
-   "zitrone": 0.2,
-   "joghurt": 30,
+   "zitrone": 0.15,
+   "joghurt": 25,
    "gurke": 0.1,
    "minze": 0.05
   },
@@ -6487,7 +6503,9 @@
   "title": "Jamaikanische Rindfleisch-Patties",
   "cat": "Karibisch",
   "time": 65,
-  "tags": [],
+  "tags": [
+   "haus"
+  ],
   "needs": [
    "ofen",
    "kochfeld"
@@ -6636,7 +6654,9 @@
   "title": "Jamaikanischer Reis mit Bohnen aus dem Instant Pot",
   "cat": "Karibisch",
   "time": 45,
-  "tags": [],
+  "tags": [
+   "gesund"
+  ],
   "needs": [
    "kochfeld"
   ],
@@ -6823,27 +6843,28 @@
   "time": 15,
   "tags": [
    "schnell",
+   "kalorienarm",
    "gesund"
   ],
   "needs": [
    "kochfeld"
   ],
   "m": [
-   515,
-   11,
-   121,
-   2
+   343,
+   7,
+   81,
+   1
   ],
   "ing": {
-   "kuerbis": 500,
-   "zwiebel": 375,
-   "chilischote": 10,
+   "kuerbis": 335,
+   "zwiebel": 250,
+   "chilischote": 5,
    "oel": 0,
    "curry": 0,
-   "knoblauch": 0.5,
+   "knoblauch": 0.35,
    "zucker": 0,
    "salz": 0,
-   "joghurt": 30
+   "joghurt": 20
   },
   "steps": [
    {
@@ -7480,6 +7501,7 @@
   "time": 30,
   "tags": [
    "schnell",
+   "kalorienarm",
    "eiweiss",
    "haus"
   ],
@@ -7487,19 +7509,19 @@
    "kochfeld"
   ],
   "m": [
-   564,
-   61,
-   44,
-   18
+   376,
+   41,
+   29,
+   12
   ],
   "leftovers": true,
   "ing": {
-   "rindsgulasch": 250,
-   "weisskraut": 450,
+   "rindsgulasch": 165,
+   "weisskraut": 300,
    "paprikapulver": 0,
-   "paradeismark": 10,
-   "paprika": 1,
-   "zwiebel": 75,
+   "paradeismark": 5,
+   "paprika": 0.65,
+   "zwiebel": 50,
    "chili": 0,
    "salz": 0,
    "olivenoel": 0
@@ -7541,22 +7563,23 @@
   "cat": "Vegetarisch",
   "time": 45,
   "tags": [
-   "eiweiss",
+   "kalorienarm",
    "haus",
-   "familie"
+   "familie",
+   "gesund"
   ],
   "needs": [
    "ofen"
   ],
   "m": [
-   867,
-   32,
-   171,
-   8
+   434,
+   16,
+   85,
+   4
   ],
   "ing": {
-   "kuerbis": 1000,
-   "eier": 1,
+   "kuerbis": 500,
+   "eier": 0.5,
    "mehl": 0,
    "olivenoel": 0
   },
@@ -7685,7 +7708,7 @@
   "id": "m52877",
   "title": "Lamm-Erdäpfel-Pastete",
   "cat": "Britisch",
-  "time": 45,
+  "time": 90,
   "tags": [
    "haus",
    "familie"
@@ -8263,7 +8286,7 @@
   "id": "m52927",
   "title": "Montreal Smoked Meat (geräucherte Rinderbrust)",
   "cat": "Kanadisch",
-  "time": 205,
+  "time": 220,
   "tags": [
    "kalorienarm",
    "eiweiss",
@@ -8394,20 +8417,20 @@
    "kochfeld"
   ],
   "m": [
-   786,
-   75,
-   54,
-   30
+   524,
+   50,
+   36,
+   20
   ],
   "ing": {
-   "rindsgulasch": 250,
-   "melanzani": 0.5,
-   "joghurt": 75,
-   "eier": 0.5,
-   "parmesan": 25,
-   "paradeiser": 200,
-   "paradeismark": 30,
-   "erdaepfel": 175
+   "rindsgulasch": 165,
+   "melanzani": 0.35,
+   "joghurt": 50,
+   "eier": 0.35,
+   "parmesan": 15,
+   "paradeiser": 135,
+   "paradeismark": 20,
+   "erdaepfel": 115
   },
   "steps": [
    {
@@ -8906,24 +8929,24 @@
    "kochfeld"
   ],
   "m": [
-   784,
-   118,
-   17,
-   26
+   588,
+   88,
+   12,
+   19
   ],
   "ing": {
-   "huhn": 500,
-   "chilischote": 15,
-   "knoblauch": 0.65,
+   "huhn": 375,
+   "chilischote": 10,
+   "knoblauch": 0.5,
    "ingwer": 5,
    "oregano": 0,
    "koriander": 0.05,
    "paprikapulver": 0,
    "essig": 0,
    "oel": 0,
-   "roteZwiebel": 50,
-   "karotten": 55,
-   "roteruebe": 35,
+   "roteZwiebel": 40,
+   "karotten": 40,
+   "roteruebe": 25,
    "weisskraut": 5,
    "mayonnaise": 0,
    "joghurt": 10,
@@ -9091,19 +9114,19 @@
    "kochfeld"
   ],
   "m": [
-   718,
-   81,
-   63,
-   11
+   538,
+   60,
+   47,
+   8
   ],
   "ing": {
-   "schnitzel": 335,
-   "weisswein": 65,
+   "schnitzel": 250,
+   "weisswein": 50,
    "paprikapulver": 0,
-   "zitrone": 0.85,
+   "zitrone": 0.65,
    "olivenoel": 0,
    "mayonnaise": 0,
-   "erdaepfel": 335,
+   "erdaepfel": 250,
    "oel": 0
   },
   "steps": [
@@ -9483,32 +9506,33 @@
   "time": 25,
   "tags": [
    "schnell",
-   "eiweiss"
+   "eiweiss",
+   "gesund"
   ],
   "needs": [
    "ofen",
    "kochfeld"
   ],
   "m": [
-   811,
-   47,
-   27,
-   59
+   608,
+   36,
+   20,
+   44
   ],
   "ing": {
-   "eier": 3.35,
+   "eier": 2.5,
    "olivenoel": 0,
-   "zucchini": 0.65,
-   "fruehlingszwiebel": 0.15,
-   "paprika": 1.35,
-   "knoblauch": 0.35,
+   "zucchini": 0.5,
+   "fruehlingszwiebel": 0.1,
+   "paprika": 1,
+   "knoblauch": 0.25,
    "chilischote": 5,
-   "frischkaese": 100,
-   "milch": 30,
-   "schnittlauch": 0.15,
+   "frischkaese": 75,
+   "milch": 25,
+   "schnittlauch": 0.1,
    "basilikum": 0.05,
-   "rucola": 40,
-   "parmesan": 35
+   "rucola": 30,
+   "parmesan": 25
   },
   "steps": [
    {
@@ -9598,17 +9622,17 @@
    "kochfeld"
   ],
   "m": [
-   727,
-   61,
-   101,
-   7
+   509,
+   43,
+   71,
+   5
   ],
   "ing": {
    "butter": 5,
-   "zwiebel": 45,
-   "bruehe": 0.3,
-   "huhn": 215,
-   "erdaepfel": 570,
+   "zwiebel": 30,
+   "bruehe": 0.2,
+   "huhn": 150,
+   "erdaepfel": 400,
    "salz": 0
   },
   "steps": [
@@ -9648,26 +9672,27 @@
   "time": 25,
   "tags": [
    "schnell",
+   "kalorienarm",
    "gesund"
   ],
   "needs": [
    "kochfeld"
   ],
   "m": [
-   539,
-   13,
-   58,
-   33
+   216,
+   5,
+   23,
+   13
   ],
   "ing": {
-   "melanzani": 1,
-   "zucchini": 2,
-   "paprika": 1,
-   "paradeiser": 200,
+   "melanzani": 0.4,
+   "zucchini": 0.8,
+   "paprika": 0.4,
+   "paradeiser": 80,
    "olivenoel": 0,
-   "basilikum": 0.5,
-   "zwiebel": 75,
-   "knoblauch": 1.5,
+   "basilikum": 0.2,
+   "zwiebel": 30,
+   "knoblauch": 0.6,
    "essig": 0,
    "zucker": 0
   },
@@ -9755,7 +9780,7 @@
   "id": "m52941",
   "title": "Red Peas Soup – karibischer Kidneybohnen-Eintopf",
   "cat": "Karibisch",
-  "time": 240,
+  "time": 270,
   "tags": [
    "eiweiss"
   ],
@@ -9987,19 +10012,19 @@
    "kochfeld"
   ],
   "m": [
-   737,
-   64,
-   32,
-   41
+   553,
+   48,
+   24,
+   30
   ],
   "leftovers": true,
   "ing": {
-   "huhnkeulen": 335,
-   "zwiebel": 100,
-   "karotten": 135,
-   "lauch": 0.35,
+   "huhnkeulen": 250,
+   "zwiebel": 75,
+   "karotten": 100,
+   "lauch": 0.25,
    "sellerie": 15,
-   "weisskraut": 75,
+   "weisskraut": 55,
    "curry": 0,
    "oregano": 0,
    "petersilie": 0.05,
@@ -10260,7 +10285,7 @@
   "id": "m53511",
   "title": "Pökelrind mit Bohnen (karibisch)",
   "cat": "Rind",
-  "time": 125,
+  "time": 130,
   "tags": [
    "eiweiss"
   ],
@@ -10575,75 +10600,6 @@
   }
  },
  {
-  "id": "m53314",
-  "title": "Sauerkraut-Piroggen",
-  "cat": "Ukrainisch",
-  "time": 55,
-  "tags": [
-   "haus",
-   "familie"
-  ],
-  "needs": [
-   "kochfeld"
-  ],
-  "m": [
-   724,
-   18,
-   99,
-   27
-  ],
-  "ing": {
-   "oel": 0,
-   "schalotten": 55,
-   "sauerkraut": 50,
-   "weisskraut": 50,
-   "eier": 0.35,
-   "mehl": 0,
-   "butter": 15,
-   "sauerrahm": 20
-  },
-  "steps": [
-   {
-    "x": "Zuerst die knusprigen Schalotten zubereiten: Öl in einem Topf auf 180 °C erhitzen (ein Brotwürfel wird darin in 15 Sek. goldbraun). Schalotten in etwas Mehl wenden und 1 Min. frittieren, bis sie hellgolden und knusprig sind. Auf Küchenpapier abtropfen lassen. Sie können bis zu zwei Tage vorher zubereitet und luftdicht aufbewahrt werden.",
-    "t": 1
-   },
-   {
-    "x": "Für die Füllung Öl in einer mittelgroßen beschichteten Pfanne erhitzen und Schalotten darin 10 Min. sanft braten, bis sie goldig werden.",
-    "t": 10
-   },
-   {
-    "x": "Sauerkraut und Kraut zugeben und 5–10 Min. garen, bis das Kraut weich ist. Abschmecken: bei Bedarf etwas Salz, oder Zucker, falls es zu sauer ist. In eine Schüssel geben und vollständig abkühlen lassen.",
-    "t": 10
-   },
-   {
-    "x": "Für den Teig Eier und Öl mit 125 ml Wasser verrühren, dann nach und nach das Mehl einarbeiten und mit den Händen gut vermischen. Auf einer gut bemehlten Fläche kneten, bis der Teig nicht mehr an den Händen klebt. Es soll ein fester, elastischer Teig entstehen. In Frischhaltefolie wickeln und mindestens 30 Min. oder über Nacht im Kühlschrank rasten lassen.",
-    "t": 30
-   },
-   {
-    "x": "Arbeitsfläche großzügig bemehlen. Teig zu einem Kreis von 40 cm ausrollen bzw. bis er etwa so dick wie eine Münze (ca. 3 mm) ist."
-   },
-   {
-    "x": "Mit einem Ausstecher (9 cm) Kreise ausstechen – es sollten ca. 25 Stück werden. Teigreste nicht wegwerfen – sie werden mit den Piroggen mitgekocht, damit nichts verschwendet wird."
-   },
-   {
-    "x": "Ein gut bemehltes Blech bereitstellen. Je 1 TL Füllung in die Mitte jedes Kreises geben. In der Hand über der Füllung zu Halbmonden zusammenklappen und die Ränder fest verschließen. Auf das bemehlte Blech legen, sodass sie sich nicht berühren."
-   },
-   {
-    "x": "Einen großen Topf Salzwasser aufkochen und die Piroggen vorsichtig hineingeben. 2 Min. kochen bzw. bis sie an die Oberfläche steigen.",
-    "t": 2
-   },
-   {
-    "x": "Abtropfen lassen und mit einem Stück Butter und etwas Sauerrahm servieren. Zum Schluss mit den knusprigen Schalotten bestreuen."
-   }
-  ],
-  "img": "https://www.themealdb.com/images/media/meals/gqlxgc1764368767.jpg",
-  "src": {
-   "db": "https://www.themealdb.com/meal/53314",
-   "orig": "https://www.bbcgoodfood.com/recipes/pierogi",
-   "en": "Sauerkraut pierogii"
-  }
- },
- {
   "id": "m53167",
   "title": "Reis mit Meeresfrüchten",
   "cat": "Spanisch",
@@ -10801,28 +10757,29 @@
   "time": 25,
   "tags": [
    "schnell",
-   "eiweiss",
-   "mediterran"
+   "kalorienarm",
+   "mediterran",
+   "gesund"
   ],
   "needs": [
    "kochfeld"
   ],
   "m": [
-   656,
-   34,
-   43,
-   41
+   437,
+   22,
+   29,
+   27
   ],
   "ing": {
    "olivenoel": 0,
-   "roteZwiebel": 150,
-   "chilischote": 10,
-   "knoblauch": 0.5,
-   "koriander": 0.15,
-   "cherryparadeiser": 400,
+   "roteZwiebel": 100,
+   "chilischote": 5,
+   "knoblauch": 0.35,
+   "koriander": 0.1,
+   "cherryparadeiser": 265,
    "zucker": 0,
-   "eier": 2,
-   "feta": 100
+   "eier": 1.35,
+   "feta": 65
   },
   "steps": [
    {
@@ -10995,8 +10952,11 @@
   },
   "steps": [
    {
-    "x": "Gemüse in einer Schüssel vermischen und salzen. 5 Min. ziehen lassen. Öl zugeben. Mit Feta und Petersilie bestreuen. Servieren.",
+    "x": "Gemüse in einer Schüssel vermischen und salzen. 5 Min. ziehen lassen.",
     "t": 5
+   },
+   {
+    "x": "Öl zugeben. Mit Feta und Petersilie bestreuen. Servieren."
    }
   ],
   "img": "https://www.themealdb.com/images/media/meals/bqx8mc1782684286.jpg",
@@ -11490,7 +11450,7 @@
   "cat": "Spanisch",
   "time": 45,
   "tags": [
-   "eiweiss",
+   "kalorienarm",
    "mediterran",
    "haus",
    "familie"
@@ -11500,21 +11460,21 @@
    "kochfeld"
   ],
   "m": [
-   788,
-   52,
-   118,
-   11
+   315,
+   21,
+   47,
+   4
   ],
   "ing": {
-   "erdaepfel": 500,
+   "erdaepfel": 200,
    "paprikapulver": 0,
    "olivenoel": 0,
-   "zwiebel": 150,
-   "knoblauch": 1,
-   "dosenparadeiser": 400,
-   "huhn": 150,
-   "paprika": 0.45,
-   "oliven": 15
+   "zwiebel": 60,
+   "knoblauch": 0.4,
+   "dosenparadeiser": 160,
+   "huhn": 60,
+   "paprika": 0.2,
+   "oliven": 5
   },
   "steps": [
    {
@@ -11685,7 +11645,7 @@
   "time": 20,
   "tags": [
    "schnell",
-   "eiweiss",
+   "kalorienarm",
    "mediterran",
    "gesund"
   ],
@@ -11694,20 +11654,20 @@
    "kochfeld"
   ],
   "m": [
-   646,
-   36,
-   59,
-   30
+   431,
+   24,
+   39,
+   20
   ],
   "ing": {
    "oel": 0,
-   "zwiebel": 75,
-   "chilischote": 10,
+   "zwiebel": 50,
+   "chilischote": 5,
    "curry": 0,
-   "cherryparadeiser": 150,
-   "erdaepfel": 250,
-   "koriander": 0.5,
-   "eier": 4
+   "cherryparadeiser": 100,
+   "erdaepfel": 165,
+   "koriander": 0.35,
+   "eier": 2.65
   },
   "steps": [
    {
@@ -11937,24 +11897,26 @@
   "title": "Stamppot (Niederländischer Grünkohl-Erdäpfelstampf)",
   "cat": "Schwein",
   "time": 40,
-  "tags": [],
+  "tags": [
+   "kalorienarm"
+  ],
   "needs": [
    "kochfeld"
   ],
   "m": [
-   622,
-   23,
-   80,
-   25
+   415,
+   15,
+   54,
+   17
   ],
   "ing": {
-   "erdaepfel": 375,
+   "erdaepfel": 250,
    "oregano": 0,
-   "schalotten": 20,
+   "schalotten": 15,
    "butter": 10,
-   "spinat": 190,
-   "bratwurst": 40,
-   "milch": 125,
+   "spinat": 125,
+   "bratwurst": 25,
+   "milch": 85,
    "curry": 0,
    "salz": 0
   },
@@ -12096,26 +12058,27 @@
   "cat": "Amerikanisch",
   "time": 35,
   "tags": [
-   "eiweiss"
+   "kalorienarm",
+   "gesund"
   ],
   "needs": [
    "kochfeld"
   ],
   "m": [
-   857,
-   30,
-   99,
-   42
+   343,
+   12,
+   40,
+   17
   ],
   "ing": {
    "olivenoel": 0,
-   "melanzani": 3,
+   "melanzani": 1.2,
    "chili": 0,
-   "kichererbsen": 200,
-   "cherryparadeiser": 180,
-   "joghurt": 135,
+   "kichererbsen": 80,
+   "cherryparadeiser": 70,
+   "joghurt": 55,
    "kreuzkuemmel": 0,
-   "petersilie": 0.15
+   "petersilie": 0.05
   },
   "steps": [
    {
@@ -12322,22 +12285,22 @@
    "kochfeld"
   ],
   "m": [
-   485,
-   27,
-   57,
-   16
+   323,
+   18,
+   38,
+   10
   ],
   "ing": {
    "oel": 0,
-   "lauch": 1,
-   "zucchini": 0.5,
-   "bruehe": 1,
-   "weisseBohnen": 200,
-   "gruenebohnen": 100,
-   "paradeiser": 150,
-   "knoblauch": 1.5,
-   "basilikum": 0.15,
-   "parmesan": 20
+   "lauch": 0.65,
+   "zucchini": 0.35,
+   "bruehe": 0.65,
+   "weisseBohnen": 135,
+   "gruenebohnen": 65,
+   "paradeiser": 100,
+   "knoblauch": 1,
+   "basilikum": 0.1,
+   "parmesan": 15
   },
   "steps": [
    {
@@ -13354,7 +13317,9 @@
   "cat": "Thailändisch",
   "time": 45,
   "tags": [
-   "asiatisch"
+   "kalorienarm",
+   "asiatisch",
+   "gesund"
   ],
   "needs": [
    "ofen",
@@ -13362,24 +13327,24 @@
    "kochfeld"
   ],
   "m": [
-   741,
-   13,
-   71,
-   50
+   371,
+   7,
+   36,
+   25
   ],
   "leftovers": true,
   "ing": {
-   "kuerbis": 750,
+   "kuerbis": 375,
    "oel": 0,
-   "zwiebel": 75,
-   "ingwer": 10,
+   "zwiebel": 40,
+   "ingwer": 5,
    "curry": 0,
-   "currypaste": 30,
-   "kokosmilch": 200,
-   "bruehe": 0.8,
-   "limette": 0.5,
+   "currypaste": 15,
+   "kokosmilch": 100,
+   "bruehe": 0.4,
+   "limette": 0.25,
    "zucker": 0,
-   "chilischote": 10
+   "chilischote": 5
   },
   "steps": [
    {
@@ -13525,53 +13490,6 @@
    "db": "https://www.themealdb.com/meal/52912",
    "orig": "https://www.bbcgoodfood.com/recipes/3028701/threecheese-souffls",
    "en": "Three-cheese souffles"
-  }
- },
- {
-  "id": "m53196",
-  "title": "Tom Yum (scharf-saure Suppe) mit Garnelen",
-  "cat": "Thailändisch",
-  "time": 15,
-  "tags": [
-   "schnell",
-   "eiweiss",
-   "asiatisch",
-   "gesund"
-  ],
-  "needs": [
-   "kochfeld"
-  ],
-  "m": [
-   553,
-   112,
-   17,
-   8
-  ],
-  "leftovers": true,
-  "ing": {
-   "bruehe": 0.7,
-   "curry": 0,
-   "ingwer": 40,
-   "koriander": 0.75,
-   "garnelen": 675,
-   "fischsauce": 25,
-   "chilischote": 45,
-   "limette": 0.45
-  },
-  "steps": [
-   {
-    "x": "Suppe in einem mittelgroßen Topf aufkochen. Zitronengras, Galgant, Korianderwurzeln und Limettenblätter dazugeben und 2 Min. köcheln lassen.",
-    "t": 2
-   },
-   {
-    "x": "Garnelen, Fischsauce, Chilis und Limettensaft dazugeben und wieder aufkochen. Abschmecken und mit mehr Limettensaft oder Fischsauce nachwürzen, mit Korianderblättern garnieren und servieren."
-   }
-  ],
-  "img": "https://www.themealdb.com/images/media/meals/9c5nlx1763424766.jpg",
-  "src": {
-   "db": "https://www.themealdb.com/meal/53196",
-   "orig": "https://www.bbcgoodfood.com/recipes/tom-yum-hot-sour-soup-prawns",
-   "en": "Tom yum (hot & sour) soup with prawns"
   }
  },
  {
@@ -13780,7 +13698,7 @@
   "id": "m53057",
   "title": "Traditionelles kroatisches Gulasch",
   "cat": "Kroatisch",
-  "time": 75,
+  "time": 125,
   "tags": [
    "eiweiss",
    "mediterran",
@@ -14232,6 +14150,7 @@
   "time": 25,
   "tags": [
    "schnell",
+   "kalorienarm",
    "eiweiss",
    "asiatisch"
   ],
@@ -14240,26 +14159,26 @@
    "kochfeld"
   ],
   "m": [
-   553,
-   61,
-   33,
-   21
+   368,
+   41,
+   22,
+   14
   ],
   "ing": {
    "zucker": 0,
-   "limette": 1.5,
-   "chilischote": 15,
-   "koriander": 0.5,
+   "limette": 1,
+   "chilischote": 10,
+   "koriander": 0.35,
    "oel": 0,
-   "fischsauce": 10,
-   "sojasauce": 10,
-   "schnitzel": 250,
-   "weisskraut": 115,
-   "gurke": 0.5,
-   "sellerie": 125,
+   "fischsauce": 5,
+   "sojasauce": 5,
+   "schnitzel": 165,
+   "weisskraut": 75,
+   "gurke": 0.35,
+   "sellerie": 85,
    "fruehlingszwiebel": 0.05,
    "curry": 0,
-   "minze": 0.25
+   "minze": 0.15
   },
   "steps": [
    {

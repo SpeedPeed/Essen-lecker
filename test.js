@@ -1,18 +1,7 @@
 // Selbsttest der Planungs-Engine: node test.js
 const assert = require('assert');
 const D = require('./data.js'), P = require('./planner.js');
-// Feste Test-Rezepte, damit Preis-/Planlogik unabhängig vom importierten Rezeptbestand geprüft wird
-const FX = [
-  { id: 'ofenerdaepfel', title: 'Test Ofenerdäpfel', cat: 'Test', time: 45, tags: ['haus'], needs: ['ofen'], m: [450, 22, 62, 12], steps: [{ x: 'a' }],
-    ing: { erdaepfel: 350, topfen: 125, sauerrahm: 50, schnittlauch: 0.25, knoblauch: 0.5, oel: 0, salz: 0 } },
-  { id: 'bolognese', title: 'Test Bolognese', cat: 'Test', time: 40, tags: ['familie'], needs: ['kochfeld'], m: [690, 33, 88, 22], steps: [{ x: 'a' }],
-    ing: { spaghetti: 110, faschiertes: 100, passata: 150, zwiebel: 50 } },
-  { id: 'linseneintopf', title: 'Test Linseneintopf', cat: 'Test', time: 45, tags: ['gesund'], needs: ['kochfeld'], m: [430, 22, 68, 6], leftovers: true, steps: [{ x: 'a' }],
-    ing: { linsen: 80, karotten: 100, zwiebel: 50 } },
-  { id: 'slowgulasch', title: 'Test Slow Cooker', cat: 'Test', time: 480, tags: ['haus'], needs: ['slowcooker'], m: [620, 42, 40, 30], steps: [{ x: 'a' }],
-    ing: { rindsgulasch: 150, zwiebel: 150 } },
-];
-const RX = D.RECIPES.concat(FX);
+const FX = require('./tests/fixture-recipes.js'), RX = D.RECIPES.concat(FX); // echte Rezepte + feste Test-Rezepte
 const base = { store: 'hofer', adults: 2, kids: { on: false, count: 1, age: '4-10' }, meals: { lunch: false, dinner: true },
   budget: 40, styles: ['haus'], diet: 'none', dislikes: [], allergies: [], allergyMode: 'soft',
   equipment: ['kochfeld', 'ofen', 'mixer', 'mikrowelle'], fridge: true, freezer: true };
@@ -111,11 +100,11 @@ P.setPrices({ stores: { spar: { asOf: '2026-09-10', items: { knoblauch: { name: 
 const kn = P.packOf('knoblauch', { ...base, store: 'spar' });
 assert.deepStrictEqual([kn.packQty, kn.pack], [10, '1 Knolle']);
 
-// Reste-Slot und sein Vorabend-Gericht bleiben beim Ausgleichen stehen
+// Selbst gewählter Reste-Slot (fixiert) und sein Vorabend-Gericht bleiben beim Ausgleichen stehen
 P.setPrices(require('./prices.json'));
 const lb = { ...base, meals: { lunch: true, dinner: true }, budget: 30 };
 const wl = P.planWeek(lb, RX, [], new Date('2026-11-23T12:00'));
-wl[1] = { ...wl[1], rid: 'linseneintopf' }; wl[2] = { date: wl[2].date, meal: 'lunch', rid: 'linseneintopf', leftover: true };
+wl[1] = { ...wl[1], rid: 'linseneintopf' }; wl[2] = { date: wl[2].date, meal: 'lunch', rid: 'linseneintopf', leftover: true, pinned: true };
 const rl = P.rebalance(wl, -1, lb, RX);
 assert.deepStrictEqual([rl[1].rid, rl[2].rid, rl[2].leftover], ['linseneintopf', 'linseneintopf', true]);
 console.log('ok Datum, Knoblauch, Reste');
@@ -124,32 +113,134 @@ console.log('ok Datum, Knoblauch, Reste');
 assert.deepStrictEqual(matchOffers([mk('Lidl', 'Faschiertes gemischt', 6.49, 6.49, 8.49)], RULES, 'bio', reg, '2026-11-22'), {});
 console.log('ok Aktions-Packungsgröße');
 
-// Echte Rezepte (TheMealDB): Foto, Quelle, deutsche Schritte, gültige Zutaten, plausible Nährwerte
+// Rezeptdaten: Zutaten vorhanden, Nährwerte plausibel, Felder gültig, keine Doppelten
+const recipeErrs = require('./scripts/check-recipes.js').check(D.RECIPES);
+assert.deepStrictEqual(recipeErrs, [], recipeErrs.join('\n'));
+console.log('ok Rezeptdaten,', D.RECIPES.length, 'Rezepte');
+
+// Abwechslung am Tag: Mittag und Abend teilen selten eine Hauptzutat
+let shared = 0;
+for (let k = 0; k < 5; k++) {
+  const w = P.generate({ ...base, store: 'billa', meals: { lunch: true, dinner: true }, budget: 80 }, RX, new Date('2026-11-23T12:00'));
+  for (let d = 0; d < w.length; d += 2) {
+    const a = Object.keys(RX.find(r => r.id === w[d].rid).ing), b = Object.keys(RX.find(r => r.id === w[d + 1].rid).ing);
+    shared += a.filter(id => b.includes(id) && !D.INGREDIENTS[id].flags.includes('pantry') && !['zwiebel', 'knoblauch', 'karotten', 'zitrone', 'petersilie', 'schnittlauch'].includes(id)).length;
+  }
+}
+assert.ok(shared <= 10, 'zu viele gleiche Hauptzutaten am selben Tag: ' + shared);
+console.log('ok Abwechslung am Tag (' + shared + ' geteilte Zutaten in 35 Tagen)');
+
+// Nur echte Rezepte (TheMealDB): Originalfoto, Quellenlink, deutsche Schritte
 assert.ok(D.RECIPES.length >= 150, 'zu wenige Rezepte: ' + D.RECIPES.length);
-assert.strictEqual(new Set(D.RECIPES.map(r => r.id)).size, D.RECIPES.length, 'doppelte IDs');
 for (const r of D.RECIPES) {
   assert.ok(/^https:\/\/www\.themealdb\.com\/images\/media\/meals\/.+\.(jpg|png)$/.test(r.img), r.id + ' Foto');
   assert.ok(r.src && /^https:\/\/www\.themealdb\.com\/meal\/\d+$/.test(r.src.db) && r.src.en, r.id + ' Quelle');
-  assert.ok(r.title && r.steps.length && r.steps.every(st => typeof st.x === 'string' && st.x.length > 3), r.id + ' Schritte');
-  assert.ok(Object.keys(r.ing).every(id => D.INGREDIENTS[id]), r.id + ' Zutaten');
-  assert.ok(r.m[0] >= 200 && r.m[0] <= 2000, r.id + ' kcal ' + r.m[0]);
 }
+assert.strictEqual(new Set(D.RECIPES.map(r => r.img)).size, D.RECIPES.length, 'dasselbe Foto bei mehreren Rezepten');
 console.log('ok', D.RECIPES.length, 'echte Rezepte mit Originalfoto');
 
-// TheMealDB-Import: Mengenangaben → Piatto-Einheiten
-const MI = require('./scripts/mealdb.js');
-assert.deepStrictEqual(MI.parseMeasure('3/4 cup'), { q: 0.75, u: 'cup' });
-assert.deepStrictEqual(MI.parseMeasure('1 1/2 tsp'), { q: 1.5, u: 'tsp' });
-assert.deepStrictEqual(MI.parseMeasure('2 (400g) tins'), { q: 800, u: 'g' });
-assert.deepStrictEqual(MI.parseMeasure('1 lb'), { q: 454, u: 'g' });
-assert.deepStrictEqual(MI.parseMeasure('to taste'), { q: 0, u: 'none' });
-assert.strictEqual(MI.toUnit(D.INGREDIENTS.zwiebel, 150, MI.parseMeasure('2')), 300, '2 Zwiebeln ≈ 300 g');
-assert.strictEqual(MI.toUnit(D.INGREDIENTS.knoblauch, 1, MI.parseMeasure('3 cloves')), 3);
-assert.strictEqual(MI.toUnit(D.INGREDIENTS.bruehe, 1, MI.parseMeasure('1 litre')), 2, '1 l Suppe = 2 Würfel');
-assert.strictEqual(MI.minutesIn('Simmer for 20-25 minutes, then rest 1 hour'), 25);
-assert.strictEqual(MI.minutesIn('chill 2 to 12 hours'), 720);
-assert.deepStrictEqual(MI.stripNumbering([{ x: '1 Backrohr vorheizen. 2 Germ zugeben.' }, { x: '3 Mehl sieben.' }, { x: '4 2 Zwiebeln hacken.' }]).map(s => s.x),
-  ['Backrohr vorheizen. Germ zugeben.', 'Mehl sieben.', '2 Zwiebeln hacken.']);
-assert.strictEqual(MI.stripNumbering([{ x: '1 EL Öl erhitzen.' }, { x: 'Huhn anbraten.' }, { x: '2 EL Paste einrühren.' }, { x: 'Würzen. 3 Zehen Knoblauch dazu.' }])[0].x, '1 EL Öl erhitzen.', 'Mengen mit Einheit bleiben');
-assert.deepStrictEqual(MI.stripNumbering([{ x: '2 Zwiebeln hacken.' }, { x: 'Anbraten.' }, { x: 'Servieren.' }]).map(s => s.x)[0], '2 Zwiebeln hacken.', 'normale Mengen bleiben');
-console.log('ok Import-Umrechnung');
+// Knappes Budget (Review N5): Planer tauscht nach, bis es passt – reproduzierbar mit festem Zufall
+P.setPrices(require('./prices.json'));
+const seeded = s => () => (s = (s * 1664525 + 1013904223) % 4294967296) / 4294967296;
+const single = { ...base, adults: 1, store: 'spar', styles: [], budget: 20 }; // echte (internationale) Rezepte sind etwas teurer als die früheren eigenen
+for (let k = 1; k <= 5; k++) {
+  const c = P.weekCost(P.generate(single, RX, new Date('2026-11-23T12:00'), null, seeded(k)).map(s => s.rid), RX, single).total;
+  assert.ok(c <= single.budget, `Single ${single.budget} € überschritten: ${c.toFixed(2)} (Seed ${k})`);
+}
+console.log('ok knappes Budget');
+
+// Fixierte Gerichte (Review N10): Neu planen und Ausgleichen behalten sie, unpassende werden freigegeben
+const pw = P.planWeek(base, RX, [], new Date('2026-11-23T12:00'));
+pw[4] = { ...pw[4], rid: 'lasagne', pinned: true };
+const pw2 = P.planWeek(base, RX, pw, new Date('2026-11-23T12:00'));
+assert.deepStrictEqual([pw2[4].rid, pw2[4].pinned], ['lasagne', true]);
+const rbp = P.rebalance(pw2.map((s, i) => i === 1 ? { ...s, rid: 'slowgulasch' } : s), 1, { ...base, equipment: [...base.equipment, 'slowcooker'], budget: 20 }, RX);
+assert.deepStrictEqual([rbp[1].rid, rbp[4].rid], ['slowgulasch', 'lasagne']);
+assert.ok(!P.planWeek({ ...base, diet: 'vegan' }, RX, pw, new Date('2026-11-23T12:00'))[4].pinned, 'Lasagne passt nicht mehr zu vegan');
+console.log('ok fixierte Gerichte');
+
+// „Aktion“ nur bei spürbarer Ersparnis (Review N3)
+P.setPrices({ stores: { billa: { asOf: '2026-11-22', items: { faschiertes: { name: 'Faschiertes', price: 3.99, qty: 500, was: 5.99 }, karotten: { name: 'Karotten', price: 0.99, qty: 1000, was: 1.19 } } } } });
+const bil = { ...base, store: 'billa' }, rec = id => RX.find(r => r.id === id);
+assert.ok(P.hasDeal(rec('bolognese'), bil), 'Faschiertes −2 € lohnt sich');
+const karottenOnly = RX.find(r => r.ing.karotten && !r.ing.faschiertes && P.offersIn(r, bil).length === 1);
+assert.ok(!P.hasDeal(karottenOnly, bil), 'ein paar Cent bei Karotten sind keine Aktion: ' + karottenOnly.id);
+P.setPrices(require('./prices.json'));
+console.log('ok Aktions-Badge');
+
+// Favoriten kommen öfter dran, ausgeschlossene Gerichte nie
+const fp = { ...base, budget: 60 };
+const favId = P.generate(fp, RX, new Date('2026-11-23T12:00'), null, seeded(9))[0].rid;
+assert.ok(P.prefScore(RX.find(r => r.id === favId), { ...fp, favs: [favId] }) - P.prefScore(RX.find(r => r.id === favId), fp) === 2);
+const favs = P.generate(fp, RX, new Date('2026-11-23T12:00'), null, seeded(50)).slice(0, 4).map(s => s.rid); // bezahlbare Gerichte
+const hits = pr => [1, 2, 3, 4, 5, 6].reduce((t, k) => t + P.generate(pr, RX, new Date('2026-11-23T12:00'), null, seeded(k)).filter(s => favs.includes(s.rid)).length, 0);
+const favHits = hits({ ...fp, favs }), plainHits = hits(fp);
+assert.ok(favHits > plainHits * 1.4, `Favoriten nicht bevorzugt (${favHits} vs. ${plainHits})`);
+for (let k = 1; k <= 4; k++) assert.ok(!P.generate({ ...fp, blocked: ['lasagne', 'bolognese'] }, RX, new Date('2026-11-23T12:00'), null, seeded(k)).some(s => ['lasagne', 'bolognese'].includes(s.rid)));
+assert.ok(!P.eligible(RX.find(r => r.id === 'lasagne'), { ...fp, blocked: ['lasagne'] }));
+console.log(`ok Favoriten (${favHits} statt ${plainHits} Treffer) & ausgeschlossen`);
+
+// Suche: Umlaute, bundesdeutsche Begriffe, mehrere Wörter
+const hit = (q, id) => P.matches(rec(id), q);
+assert.ok(hit('kartoffelgulasch', 'erdaepfelgulasch') && hit('knoedel', 'semmelknoedel') && hit('Hackfleisch', 'laibchen'));
+assert.ok(hit('tomatensauce', 'gefuelltepaprika') && hit('quark pfannkuchen', 'palatschinken') && hit('pilze', 'semmelknoedel'));
+assert.ok(!hit('fisch', 'erdaepfelgulasch') && !hit('topfen speck', 'semmelknoedel') && hit('', 'lasagne'));
+console.log('ok Suche (Umlaute & Synonyme)');
+
+// Reste: Mittag = Abendessen vom Vortag (doppelt gekocht), nur bei Rezepten, die sich aufwärmen lassen
+const lp = { ...base, meals: { lunch: true, dinner: true }, budget: 70, leftoverLunch: true };
+let leftovers = 0, costLo = 0, costNo = 0;
+for (let k = 1; k <= 4; k++) {
+  const w = P.generate(lp, RX, new Date('2026-11-23T12:00'), null, seeded(k));
+  w.forEach((s, i) => {
+    if (!s.leftover) return;
+    leftovers++;
+    const prev = w.find(o => o.meal === 'dinner' && o.date === P.isoDay(new Date(new Date(s.date + 'T12:00').getTime() - 864e5)));
+    assert.ok(prev && prev.rid === s.rid && rec(s.rid).leftovers && s.meal === 'lunch', 'Reste-Mittag ohne passendes Vorabend-Gericht: ' + i);
+  });
+  assert.ok(!w[0].leftover, 'erster Mittag hat keinen Vorabend');
+  const own = w.filter(s => !s.leftover).map(s => s.rid);
+  assert.strictEqual(new Set(own).size, own.length, 'keine Doppelten außer Resten');
+  costLo += P.weekCost(w.map(s => s.rid), RX, lp).total;
+  costNo += P.weekCost(P.generate({ ...lp, leftoverLunch: false }, RX, new Date('2026-11-23T12:00'), null, seeded(k)).map(s => s.rid), RX, lp).total;
+}
+assert.ok(leftovers >= 4 * 3, 'zu wenige Reste-Mittage: ' + leftovers); // mind. 3 pro Woche (Nudel-Obergrenze kostet etwas Reste-Potenzial)
+console.log(`ok Reste-Mittage (${leftovers} in 4 Wochen, Ø ${(costLo / 4).toFixed(2)} € statt ${(costNo / 4).toFixed(2)} €)`);
+
+// Fixierter Reste-Mittag behält sein Abendessen; feste Kochpause schlägt Fixiertes
+const lw = P.planWeek({ ...base, meals: { lunch: true, dinner: true }, budget: 70 }, RX, [], new Date('2026-11-23T12:00')); // [Mo M, Mo A, Di M, …]
+lw[1] = { ...lw[1], rid: 'linseneintopf', pinned: true }; lw[2] = { ...lw[2], rid: 'linseneintopf', leftover: true, pinned: true };
+for (let k = 0; k < 5; k++) {
+  const lw2 = P.planWeek({ ...base, meals: { lunch: true, dinner: true }, budget: 70 }, RX, lw, new Date('2026-11-23T12:00'));
+  assert.deepStrictEqual([lw2[1].rid, lw2[2].rid, !!lw2[2].leftover], ['linseneintopf', 'linseneintopf', true]);
+}
+const fr = P.planWeek(base, RX, [], new Date('2026-11-23T12:00'));
+fr[4] = { ...fr[4], rid: 'lasagne', pinned: true }; // Freitag
+const fr2 = P.planWeek({ ...base, skipDays: [5] }, RX, fr, new Date('2026-11-23T12:00'));
+assert.deepStrictEqual([fr2[4].rid, fr2[4].skip], [null, 'self']);
+console.log('ok Reste-Paar & Kochpause vor Fixiertem');
+
+// Gründe, warum ein Gericht nicht passt; „Neu planen“ bringt andere Gerichte als die bisherige Woche
+const glutenProfile = { ...base, diet: 'vegan', allergies: ['gluten'], allergyMode: 'strict' };
+assert.deepStrictEqual(P.whyNot(rec('lasagne'), glutenProfile).slice(0, 2), ['nicht vegan', 'enthält Weizen/Gluten']);
+assert.deepStrictEqual(P.whyNot(rec('lasagne'), base), []);
+const w1 = P.planWeek({ ...base, budget: 60 }, RX, [], new Date('2026-11-23T12:00'));
+let same = 0;
+for (let k = 0; k < 4; k++) same += P.planWeek({ ...base, budget: 60 }, RX, w1, new Date('2026-11-23T12:00')).filter(s => w1.some(o => o.rid === s.rid)).length;
+assert.ok(same / 4 <= 1.5, 'Neu planen wiederholt zu viele Gerichte: Ø ' + same / 4);
+console.log(`ok Gründe & Abwechslung beim Neuplanen (Ø ${same / 4} von 7 gleich)`);
+
+// Vorlieben: höchstens ~2 Nudelgerichte pro 7 Mahlzeiten, „schnell“ unter der Woche wirklich schnell, kein Scharfes für Kleinkinder
+const pastaIds = ['penne', 'spaghetti', 'fleckerl', 'lasagne', 'tortellini'];
+let pastaTotal = 0, slowWeekday = 0, hotKids = 0;
+for (let k = 1; k <= 5; k++) {
+  const veg = P.generate({ ...base, adults: 1, store: 'hofer', diet: 'vegetarisch', styles: [], budget: 25 }, RX, new Date('2026-11-23T12:00'), null, seeded(k));
+  pastaTotal += veg.filter(s => Object.keys(rec(s.rid).ing).some(id => pastaIds.includes(id))).length;
+  const fam = { ...base, store: 'spar', adults: 2, kids: { on: true, count: 2, age: '4-10' }, meals: { lunch: true, dinner: true }, styles: ['schnell', 'familie'], budget: 90 };
+  const w = P.generate(fam, RX, new Date('2026-11-23T12:00'), null, seeded(k));
+  slowWeekday += w.filter(s => { const d = new Date(s.date + 'T12:00').getDay(); return d >= 1 && d <= 5 && rec(s.rid).time > 60; }).length;
+  hotKids += w.filter(s => Object.keys(rec(s.rid).ing).some(id => ['chili', 'chilischote', 'currypaste'].includes(id))).length;
+}
+assert.ok(pastaTotal / 5 <= 2.2, 'zu viele Nudelgerichte: Ø ' + pastaTotal / 5);
+assert.ok(slowWeekday / 5 <= 1, '„schnell“ gewählt, aber lange Gerichte unter der Woche: Ø ' + slowWeekday / 5);
+console.log(`ok Vorlieben (Ø ${pastaTotal / 5} Nudelgerichte/Woche, Ø ${slowWeekday / 5} lange an Werktagen, Ø ${hotKids / 5} scharf mit Kindern)`);

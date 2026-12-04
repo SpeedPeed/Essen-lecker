@@ -22,6 +22,8 @@ const HOME = new Set(['British', 'Irish', 'Polish', 'Dutch', 'Norway', 'Russian'
 const PIECE_G = { paprika: 150, zucchini: 250, melanzani: 300, karfiol: 600, eier: 55, avocado: 150, salat: 300, gurke: 350, limette: 60, zitrone: 100, knoblauch: 5,
   tortillas: 40, pita: 80, semmeln: 60, pakchoi: 200, fenchel: 250, lauch: 200, bruehe: 0, petersilie: 30, koriander: 30, minze: 30, basilikum: 30, dill: 30, schnittlauch: 30, fruehlingszwiebel: 100 };
 
+// Trockenware (zählt nicht zur Frischmenge, quillt beim Kochen)
+const DRY = new Set(['reis', 'reisnudeln', 'spaghetti', 'penne', 'lasagne', 'couscous', 'linsen', 'roteLinsen', 'kritharaki', 'fleckerl', 'bruehe']);
 const num = s => { s = s.replace(/½/g, ' 1/2').replace(/¼/g, ' 1/4').replace(/¾/g, ' 3/4').trim();
   let m = s.match(/^(\d+)\s+(\d+)\/(\d+)/); if (m) return +m[1] + +m[2] / +m[3];   // 1 1/2
   m = s.match(/^(\d+)\/(\d+)/); if (m) return +m[1] / +m[2];                       // 3/4
@@ -48,6 +50,7 @@ function parseMeasure(raw) {
   if (has(/tsp|teaspoon/)) return { q, u: 'tsp' };
   if (has(/\bcups?\b/)) return { q, u: 'cup' };
   if (has(/\b(tins?|cans?)\b/)) return { q, u: 'can' };
+  if (has(/florets?/)) return { q, u: 'floret' };
   if (has(/cloves?/)) return { q, u: 'clove' };
   if (has(/bunch/)) return { q, u: 'bunch' };
   if (has(/handful/)) return { q, u: 'handful' };
@@ -63,12 +66,12 @@ function toUnit(ing, piece, { q, u }) {
   if (metric) {
     const liquidCup = ing.unit === 'ml' ? 240 : 180;
     const g = { g: q, ml: q, tbsp: q * 15, tsp: q * 5, cup: q * liquidCup, can: q * 400, slice: q * (piece > 1 ? piece : 30), handful: q * 30, knob: q * 15, sprig: q * 3, bunch: q * 100,
-      clove: q * 5, pc: q * (piece > 1 ? piece : ing.packQty) }[u];
+      clove: q * 5, floret: q * 25, pc: q * (piece > 1 ? piece : ing.packQty) }[u];
     return g ?? 0;
   }
   // Zähleinheiten (Stk, Zehe, Bund, Kopf, Stange, Würfel)
   if (ing.unit === 'Würfel') return u === 'ml' ? q / 500 : u === 'cup' ? q * 0.5 : Math.min(q, 2); // 1 Würfel ≈ 500 ml Suppe
-  if (ing.unit === 'Bund') return { bunch: q, handful: q * 0.5, cup: q * 0.5, tbsp: q * 0.1, tsp: q * 0.05, g: q / 30, sprig: q * 0.05, pc: q * (piece || 0.25), slice: 0.1, ml: q / 30 }[u] ?? 0.25;
+  if (ing.unit === 'Bund' || ing.unit === 'Topf') return { bunch: q, handful: q * 0.5, cup: q * 0.5, tbsp: q * 0.1, tsp: q * 0.05, g: q / 30, sprig: q * 0.05, pc: q * (piece || 0.25), slice: 0.1, ml: q / 30 }[u] ?? 0.25;
   if (ing.unit === 'Zehe') return { clove: q, pc: q * (piece || 1), tsp: q, tbsp: q * 3, g: q / 5 }[u] ?? q;
   const pg = PIECE_G[ing.id] || 150;
   if (u === 'g' || u === 'ml') return q / pg;
@@ -106,7 +109,10 @@ function convert(m) {
   // Portionen über die Gesamtenergie schätzen (TheMealDB nennt keine Portionen): ~700 kcal je Hauptmahlzeit
   let kcal = pantryNut[0];
   for (const [id, q] of Object.entries(total)) { const n = NUT[id], I = D.INGREDIENTS[id]; if (n) kcal += I.unit === 'g' || I.unit === 'ml' ? n[0] * q / 100 : n[0] * q; }
-  const servings = Math.min(10, Math.max(2, Math.round(kcal / 700)));
+  // Leichte Gerichte (Suppen, Gemüse) haben wenig Energie, aber viel Menge → zusätzlich über die Frischware schätzen
+  let fresh = 0;
+  for (const [id, q] of Object.entries(total)) { const I = D.INGREDIENTS[id]; if (I.flags.includes('pantry') || DRY.has(id)) continue; fresh += I.unit === 'g' || I.unit === 'ml' ? q : q * (PIECE_G[id] ?? 150); }
+  const servings = Math.min(10, Math.max(2, Math.round(kcal / 700), Math.round(fresh / 550)));
   const ing = {}, mac = [...pantryNut];
   for (const [id, q] of Object.entries(total)) {
     const I = D.INGREDIENTS[id], per = q / servings;
@@ -161,7 +167,7 @@ async function main() {
   const candOut = ci >= 0 ? args.splice(ci, 2)[1] : null;
   const all = await load(args[0]);
   const de = fs.existsSync(__dirname + '/mealdb-de.json') ? JSON.parse(fs.readFileSync(__dirname + '/mealdb-de.json')) : {};
-  const stats = { total: all.length, main: 0, mapped: 0, used: 0 }, miss = {}, cands = [], recipes = [];
+  const stats = { total: all.length, main: 0, mapped: 0, used: 0 }, miss = {}, cands = [], recipes = [], titles = new Set();
   for (const m of all) {
     if (!MAIN.has(m.strCategory) || !m.strMealThumb) continue;
     stats.main++;
@@ -173,11 +179,19 @@ async function main() {
     cands.push({ id, title: m.strMeal, steps: mt.steps });
     const t = de[id];
     if (!t || t.skip) continue;
+    if (titles.has(t.title.toLowerCase())) continue; // doppelte Rezepte in der Quelle (z. B. Piroggen 2×)
+    titles.add(t.title.toLowerCase());
     // Timer per Index aus dem Original; danach Reste der Quellseite (Bildunterschriften, Werbung) entfernen
     const steps = t.steps.map((x, i) => { const min = minutesIn(mt.steps[i] || '') || +((x.match(/(\d+)\s*(Min|Std)/) || [])[1] || 0) * (/Std/.test(x) ? 60 : 1); return min && min <= 180 ? { x, t: min } : { x }; })
       .map(st => ({ ...st, x: st.x.replace(/\s*\((Bild|Video|Werbung|Anzeige)[^)]*\)/g, '').trim() })).filter(st => st.x.length > 3);
     stripNumbering(steps);
-    recipes.push({ id, title: t.title, cat: mt.cat, time: mt.time, tags: mt.tags, needs: mt.needs, m: conv.macro, leftovers: mt.leftovers || undefined,
+    // Nur ein langer Schritt → an Satzgrenzen in zwei Teile teilen (Kochmodus braucht mehrere Schritte)
+    if (steps.length === 1) { const ss = steps[0].x.split(/(?<=\.)\s+/), h = Math.ceil(ss.length / 2); if (ss.length > 1) { const t0 = steps[0].t; steps.splice(0, 1, { x: ss.slice(0, h).join(' ') }, { x: ss.slice(h).join(' ') }); if (t0) steps[/Min\./.test(steps[0].x) ? 0 : 1].t = t0; } }
+    const timerSum = steps.reduce((a, st) => a + (st.t || 0), 0);
+    const time = Math.min(480, Math.max(mt.time, Math.ceil(timerSum * 0.9 / 5) * 5));
+    const tags = mt.tags.filter(g => g !== 'schnell' || time <= 30);
+    if (!tags.length) tags.push(m.strCategory === 'Seafood' || m.strCategory === 'Vegetarian' || m.strCategory === 'Vegan' ? 'gesund' : 'haus');
+    recipes.push({ id, title: t.title, cat: mt.cat, time, tags, needs: mt.needs, m: conv.macro, leftovers: mt.leftovers || undefined,
       ing: conv.ing, steps, img: m.strMealThumb, src: { db: `https://www.themealdb.com/meal/${m.idMeal}`, orig: m.strSource || null, en: m.strMeal } });
     stats.used++;
   }
