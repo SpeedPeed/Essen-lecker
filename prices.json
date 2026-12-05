@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "stores": {
   "billa": {
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -32,15 +32,17 @@
     },
     "karfiol": {
      "name": "Karfiol",
-     "price": 2.29,
+     "price": 1.99,
      "qty": 1,
-     "date": "2026-11-26"
+     "date": "2026-12-01",
+     "was": 2.29
     },
     "brokkoli": {
      "name": "BILLA Brokkoli",
-     "price": 1.89,
+     "price": 1.79,
      "qty": 500,
-     "date": "2026-09-24"
+     "date": "2026-12-01",
+     "was": 1.89
     },
     "weisskraut": {
      "name": "Da komm ich her! Weißkraut",
@@ -71,6 +73,12 @@
      "price": 1.38,
      "qty": 50,
      "date": "2026-11-22"
+    },
+    "fruehlingszwiebel": {
+     "name": "Jungzwiebel",
+     "price": 0.75,
+     "qty": 1,
+     "date": "2026-12-03"
     },
     "schwarzbrot": {
      "name": "Clever Mischbrot 45%",
@@ -203,9 +211,10 @@
     },
     "fleckerl": {
      "name": "Recheis Goldmarke Fleckerl",
-     "price": 2.37,
+     "price": 1.89,
      "qty": 500,
-     "date": "2026-10-15"
+     "date": "2026-12-03",
+     "was": 2.37
     },
     "risottoreis": {
      "name": "BILLA Risotto Reis Arborio",
@@ -317,9 +326,9 @@
     },
     "speck": {
      "name": "Clever Speckwürfel",
-     "price": 3.49,
+     "price": 3.99,
      "qty": 200,
-     "date": "2026-09-17"
+     "date": "2026-12-03"
     },
     "schinken": {
      "name": "Clever Toastschinken",
@@ -353,9 +362,10 @@
     },
     "suppennudeln": {
      "name": "Recheis Goldmarke Fadennudeln",
-     "price": 2.37,
+     "price": 1.89,
      "qty": 500,
-     "date": "2026-10-15"
+     "date": "2026-12-03",
+     "was": 2.37
     },
     "fischstaebchen": {
      "name": "Clever Fischstäbchen",
@@ -449,10 +459,11 @@
      "date": "2026-07-01"
     },
     "cherryparadeiser": {
-     "name": "Clever Cherrytomaten",
-     "price": 2.29,
-     "qty": 500,
-     "date": "2026-10-20"
+     "name": "Rispentomaten",
+     "price": 0.83,
+     "qty": 250,
+     "date": "2026-12-02",
+     "was": 3.99
     },
     "rucola": {
      "name": "Simply Good Rucola Salat",
@@ -606,6 +617,13 @@
      "qty": 225,
      "date": "2026-11-22"
     },
+    "kohlrabi": {
+     "name": "Kohlrabi",
+     "price": 0.79,
+     "qty": 1,
+     "date": "2026-12-02",
+     "was": 1.39
+    },
     "roteRueben": {
      "name": "BILLA immer gut Rote Rüben gekocht",
      "price": 1.69,
@@ -716,9 +734,9 @@
     },
     "mienudeln": {
      "name": "Shan Shi Mie Nudeln",
-     "price": 1.89,
+     "price": 2.37,
      "qty": 250,
-     "date": "2026-11-19"
+     "date": "2026-12-03"
     },
     "cashews": {
      "name": "Karanga Cashew Sauce",
@@ -728,9 +746,9 @@
     },
     "walnuesse": {
      "name": "BILLA Walnüsse Gerieben",
-     "price": 1.79,
+     "price": 1.99,
      "qty": 200,
-     "date": "2026-11-19"
+     "date": "2026-12-03"
     },
     "rosinen": {
      "name": "BILLA Rosinen",
@@ -1646,8 +1664,157 @@
     }
    }
   },
+  "hofer": {
+   "asOf": "2026-12-05",
+   "offersOnly": true,
+   "items": {
+    "weisswein": {
+     "name": "Weisswein Lieblich",
+     "price": 2.49,
+     "qty": 750,
+     "was": 3.49,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-06",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "11% Vol. 0,75 l"
+     }
+    },
+    "spaetzle": {
+     "name": "Le Gusto Schwäbische Spätzle",
+     "price": 1.51,
+     "qty": 500,
+     "was": 1.58,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "500 g"
+     }
+    },
+    "cremefraiche": {
+     "name": "Milsani Creme Fraîche",
+     "price": 0.79,
+     "qty": 150,
+     "was": 1.09,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-06",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "verschiedene Sorten 150 g"
+     }
+    },
+    "aepfel": {
+     "name": "Äpfel",
+     "price": 2.49,
+     "qty": 1992,
+     "was": 3.32,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-06",
+      "to": "2026-12-10",
+      "loyalty": false,
+      "note": "aus Österreich Klasse I 2 kg"
+     }
+    },
+    "rotwein": {
+     "name": "Zweigelt",
+     "price": 1.99,
+     "qty": 1000,
+     "was": 2.69,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "trocken, 12,5% Vol. 1 l"
+     }
+    },
+    "eier": {
+     "name": "Sonnhof Eier",
+     "price": 1.99,
+     "qty": 10,
+     "was": 2.63,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "aus Bodenhaltung Gewichtsklasse L 10 Stück"
+     }
+    },
+    "butter": {
+     "name": "Milsani Teebutter",
+     "price": 1.06,
+     "qty": 250,
+     "was": 1.59,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "Österreichische Teebutter 250 g"
+     }
+    },
+    "huhnkeulen": {
+     "name": "XXL Hühneroberkeulen",
+     "price": 3.99,
+     "qty": 1000,
+     "was": 4.39,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "natur per kg"
+     }
+    },
+    "pute": {
+     "name": "Putenbrustfilet",
+     "price": 3.11,
+     "qty": 400,
+     "was": 4.83,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "im Ganzen, natur per kg"
+     }
+    },
+    "putenbrust": {
+     "name": "Putenbrustfilet",
+     "price": 3.11,
+     "qty": 400,
+     "was": 4.83,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "im Ganzen, natur per kg"
+     }
+    },
+    "orange": {
+     "name": "Orangen",
+     "price": 2.44,
+     "qty": 2000,
+     "was": 3.49,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-03",
+      "to": "2026-12-05",
+      "loyalty": false,
+      "note": "Klasse I 2 kg"
+     }
+    }
+   }
+  },
   "lidl": {
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "offersOnly": true,
    "items": {
     "eier": {
@@ -1770,7 +1937,7 @@
    }
   },
   "penny": {
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "offersOnly": true,
    "items": {
     "raeucherlachs": {
@@ -1901,155 +2068,6 @@
       "to": "2026-12-05",
       "loyalty": false,
       "note": "250 g"
-     }
-    }
-   }
-  },
-  "hofer": {
-   "asOf": "2026-12-04",
-   "offersOnly": true,
-   "items": {
-    "spaetzle": {
-     "name": "Le Gusto Schwäbische Spätzle",
-     "price": 1.51,
-     "qty": 500,
-     "was": 1.58,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-10",
-      "loyalty": false,
-      "note": "500 g"
-     }
-    },
-    "weisswein": {
-     "name": "Weisswein Lieblich",
-     "price": 2.49,
-     "qty": 750,
-     "was": 3.49,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-06",
-      "to": "2026-12-10",
-      "loyalty": false,
-      "note": "11% Vol. 0,75 l"
-     }
-    },
-    "cremefraiche": {
-     "name": "Milsani Creme Fraîche",
-     "price": 0.79,
-     "qty": 150,
-     "was": 1.09,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-06",
-      "to": "2026-12-10",
-      "loyalty": false,
-      "note": "verschiedene Sorten 150 g"
-     }
-    },
-    "aepfel": {
-     "name": "Äpfel",
-     "price": 2.49,
-     "qty": 1992,
-     "was": 3.32,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-06",
-      "to": "2026-12-10",
-      "loyalty": false,
-      "note": "aus Österreich Klasse I 2 kg"
-     }
-    },
-    "rotwein": {
-     "name": "Zweigelt",
-     "price": 1.99,
-     "qty": 1000,
-     "was": 2.69,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "trocken, 12,5% Vol. 1 l"
-     }
-    },
-    "eier": {
-     "name": "Sonnhof Eier",
-     "price": 1.99,
-     "qty": 10,
-     "was": 2.63,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "aus Bodenhaltung Gewichtsklasse L 10 Stück"
-     }
-    },
-    "butter": {
-     "name": "Milsani Teebutter",
-     "price": 1.06,
-     "qty": 250,
-     "was": 1.59,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "Österreichische Teebutter 250 g"
-     }
-    },
-    "huhnkeulen": {
-     "name": "XXL Hühneroberkeulen",
-     "price": 3.99,
-     "qty": 1000,
-     "was": 4.39,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "natur per kg"
-     }
-    },
-    "pute": {
-     "name": "Putenbrustfilet",
-     "price": 3.11,
-     "qty": 400,
-     "was": 4.83,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "im Ganzen, natur per kg"
-     }
-    },
-    "putenbrust": {
-     "name": "Putenbrustfilet",
-     "price": 3.11,
-     "qty": 400,
-     "was": 4.83,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "im Ganzen, natur per kg"
-     }
-    },
-    "orange": {
-     "name": "Orangen",
-     "price": 2.44,
-     "qty": 2000,
-     "was": 3.49,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "Klasse I 2 kg"
      }
     }
    }
