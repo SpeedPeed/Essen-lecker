@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "stores": {
   "billa": {
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-06",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -460,10 +460,10 @@
     },
     "cherryparadeiser": {
      "name": "Rispentomaten",
-     "price": 0.83,
+     "price": 0.75,
      "qty": 250,
-     "date": "2026-12-02",
-     "was": 3.99
+     "date": "2026-12-06",
+     "was": 3.32
     },
     "rucola": {
      "name": "Simply Good Rucola Salat",
@@ -1665,7 +1665,7 @@
    }
   },
   "hofer": {
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-06",
    "offersOnly": true,
    "items": {
     "weisswein": {
@@ -1719,169 +1719,13 @@
       "loyalty": false,
       "note": "aus Österreich Klasse I 2 kg"
      }
-    },
-    "rotwein": {
-     "name": "Zweigelt",
-     "price": 1.99,
-     "qty": 1000,
-     "was": 2.69,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "trocken, 12,5% Vol. 1 l"
-     }
-    },
-    "eier": {
-     "name": "Sonnhof Eier",
-     "price": 1.99,
-     "qty": 10,
-     "was": 2.63,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "aus Bodenhaltung Gewichtsklasse L 10 Stück"
-     }
-    },
-    "butter": {
-     "name": "Milsani Teebutter",
-     "price": 1.06,
-     "qty": 250,
-     "was": 1.59,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "Österreichische Teebutter 250 g"
-     }
-    },
-    "huhnkeulen": {
-     "name": "XXL Hühneroberkeulen",
-     "price": 3.99,
-     "qty": 1000,
-     "was": 4.39,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "natur per kg"
-     }
-    },
-    "pute": {
-     "name": "Putenbrustfilet",
-     "price": 3.11,
-     "qty": 400,
-     "was": 4.83,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "im Ganzen, natur per kg"
-     }
-    },
-    "putenbrust": {
-     "name": "Putenbrustfilet",
-     "price": 3.11,
-     "qty": 400,
-     "was": 4.83,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "im Ganzen, natur per kg"
-     }
-    },
-    "orange": {
-     "name": "Orangen",
-     "price": 2.44,
-     "qty": 2000,
-     "was": 3.49,
-     "offer": {
-      "adv": "HOFER",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "Klasse I 2 kg"
-     }
     }
    }
   },
   "lidl": {
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-06",
    "offersOnly": true,
    "items": {
-    "eier": {
-     "name": "Nestgold Eier",
-     "price": 2.49,
-     "qty": 10,
-     "was": 2.66,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-12-02",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "aus Bodenhaltung Größe M 10 Stk."
-     }
-    },
-    "schwarzbrot": {
-     "name": "Hausbrot",
-     "price": 1.19,
-     "qty": 1000,
-     "was": 1.61,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-12-02",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "je 1 kg"
-     }
-    },
-    "rindsgulasch": {
-     "name": "Wiesentaler Gulaschfleisch XXL",
-     "price": 6.99,
-     "qty": 1000,
-     "was": 13.33,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-12-02",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "oder Reisfleisch gewürfelt Je 1 kg"
-     }
-    },
-    "huhn": {
-     "name": "Hendlbrustfilets XXL",
-     "price": 7.69,
-     "qty": 1000,
-     "was": 10.79,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-12-02",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "Je 1 kg"
-     }
-    },
-    "faschiertes": {
-     "name": "Wiesentaler Faschiertes gemischt",
-     "price": 3.99,
-     "qty": 500,
-     "was": 5.59,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-12-02",
-      "to": "2026-12-05",
-      "loyalty": true,
-      "note": "HINWEIS: MIT LIDL PLUS APP Je 500 g"
-     }
-    },
     "orange": {
      "name": "Orangen",
      "price": 2.49,
@@ -1893,32 +1737,6 @@
       "to": "2026-12-09",
       "loyalty": true,
       "note": "HINWEIS: MIT LIDL PLUS APP Klasse I, je 2 kg"
-     }
-    },
-    "kohlrabi": {
-     "name": "Kohlrabi",
-     "price": 0.59,
-     "qty": 1,
-     "was": 0.79,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-12-02",
-      "to": "2026-12-05",
-      "loyalty": true,
-      "note": "HINWEIS: MIT LIDL PLUS APP Klasse I, je Stk."
-     }
-    },
-    "aepfel": {
-     "name": "Äpfel Tessa",
-     "price": 1.69,
-     "qty": 1000,
-     "was": 2.49,
-     "offer": {
-      "adv": "Lidl",
-      "from": "2026-12-02",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "rot aus Österreich Klasse I, je kg"
      }
     },
     "lamm": {
@@ -1933,11 +1751,76 @@
       "loyalty": false,
       "note": "je kg"
      }
+    },
+    "huhnkeulen": {
+     "name": "Wiesentaler XXL Maishendl Oberkeulen",
+     "price": 3.89,
+     "qty": 1000,
+     "was": 4.44,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-09",
+      "to": "2026-12-12",
+      "loyalty": false,
+      "note": "je 1 kg"
+     }
+    },
+    "cremefraiche": {
+     "name": "Alpengut Crème Fraîche",
+     "price": 0.79,
+     "qty": 150,
+     "was": 1.09,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-09",
+      "to": "2026-12-12",
+      "loyalty": true,
+      "note": "HINWEIS: MIT LIDL PLUS APP Natur oder Kräuter Je 150 g"
+     }
+    },
+    "aepfel": {
+     "name": "Äpfel",
+     "price": 2.39,
+     "qty": 1992,
+     "was": 3.32,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-09",
+      "to": "2026-12-16",
+      "loyalty": true,
+      "note": "HINWEIS: MIT LIDL PLUS APP rot aus Österreich Klasse I Je 2 kg"
+     }
+    },
+    "cherryparadeiser": {
+     "name": "Dattel-Cherrytomaten",
+     "price": 1.49,
+     "qty": 500,
+     "was": 1.99,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-09",
+      "to": "2026-12-16",
+      "loyalty": true,
+      "note": "HINWEIS: MIT LIDL PLUS APP Klasse I Je 500 g"
+     }
+    },
+    "avocado": {
+     "name": "Avocado",
+     "price": 0.79,
+     "qty": 1,
+     "was": 1.19,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-09",
+      "to": "2026-12-12",
+      "loyalty": false,
+      "note": "vorgereift Sorte Hass; Klasse I Je Stk.; Lose"
+     }
     }
    }
   },
   "penny": {
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-06",
    "offersOnly": true,
    "items": {
     "raeucherlachs": {
@@ -2055,19 +1938,6 @@
       "to": "2026-12-09",
       "loyalty": false,
       "note": "Kl. I, pro Stück"
-     }
-    },
-    "butter": {
-     "name": "Ich bin Österreich Teebutter",
-     "price": 1.29,
-     "qty": 250,
-     "was": 1.7,
-     "offer": {
-      "adv": "PENNY",
-      "from": "2026-12-03",
-      "to": "2026-12-05",
-      "loyalty": false,
-      "note": "250 g"
      }
     }
    }
