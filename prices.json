@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-12-06",
+ "fetched": "2026-12-07",
  "stores": {
   "billa": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-07",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -1665,7 +1665,7 @@
    }
   },
   "hofer": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-07",
    "offersOnly": true,
    "items": {
     "weisswein": {
@@ -1723,7 +1723,7 @@
    }
   },
   "lidl": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-07",
    "offersOnly": true,
    "items": {
     "orange": {
@@ -1778,6 +1778,19 @@
       "note": "HINWEIS: MIT LIDL PLUS APP Natur oder Kräuter Je 150 g"
      }
     },
+    "cashews": {
+     "name": "Alesto Cashewkerne",
+     "price": 1.73,
+     "qty": 200,
+     "was": 2.59,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-13",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "naturbelassen Je 200 g."
+     }
+    },
     "aepfel": {
      "name": "Äpfel",
      "price": 2.39,
@@ -1816,11 +1829,24 @@
       "loyalty": false,
       "note": "vorgereift Sorte Hass; Klasse I Je Stk.; Lose"
      }
+    },
+    "paradeiser": {
+     "name": "Romatomaten",
+     "price": 0.99,
+     "qty": 500,
+     "was": 1.99,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-13",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "Klasse I Je 500 g"
+     }
     }
    }
   },
   "penny": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-07",
    "offersOnly": true,
    "items": {
     "raeucherlachs": {
@@ -1938,6 +1964,123 @@
       "to": "2026-12-09",
       "loyalty": false,
       "note": "Kl. I, pro Stück"
+     }
+    },
+    "eier": {
+     "name": "Ich bin Österreich Eier",
+     "price": 2.49,
+     "qty": 10,
+     "was": 3.32,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "Aus Freilandhaltung Gewichtsklasse L 10 Stück"
+     }
+    },
+    "huhn": {
+     "name": "Federike Hühnerfilet",
+     "price": 7.49,
+     "qty": 1000,
+     "was": 11.48,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "natur 1kg"
+     }
+    },
+    "rindsgulasch": {
+     "name": "Rindsgulaschfleisch",
+     "price": 6,
+     "qty": 500,
+     "was": 6.89,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "im Stück pro kg"
+     }
+    },
+    "milch": {
+     "name": "Ich bin Österreich Vollmilch Länger Frisch",
+     "price": 0.95,
+     "qty": 1000,
+     "was": 1.32,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-12",
+      "loyalty": false,
+      "note": "3,5 % Fett, 1 l"
+     }
+    },
+    "zwiebel": {
+     "name": "Wunderlinge Zwiebeln",
+     "price": 0.99,
+     "qty": 1500,
+     "was": 2.06,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "Kl. II, pro Netz 1.5 kg"
+     }
+    },
+    "erdaepfel": {
+     "name": "Wunderlinge Erdäpfel",
+     "price": 1.79,
+     "qty": 2486,
+     "was": 2.85,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "Kl. II, pro Netz 2.5 kg"
+     }
+    },
+    "avocado": {
+     "name": "Avocado Hass",
+     "price": 0.79,
+     "qty": 1,
+     "was": 1.19,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-12",
+      "loyalty": false,
+      "note": "vorgereift pro Stück"
+     }
+    },
+    "champignons": {
+     "name": "Champignons",
+     "price": 1.59,
+     "qty": 500,
+     "was": 1.99,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-12",
+      "loyalty": false,
+      "note": "Weiß pro Packung 500g"
+     }
+    },
+    "butter": {
+     "name": "Heidi Butter",
+     "price": 1.19,
+     "qty": 250,
+     "was": 1.59,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-09",
+      "to": "2026-12-16",
+      "loyalty": false,
+      "note": "250 g"
      }
     }
    }
