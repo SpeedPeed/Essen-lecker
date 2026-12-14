@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-12-13",
+ "fetched": "2026-12-14",
  "stores": {
   "billa": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -1610,7 +1610,7 @@
    }
   },
   "lidl": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "offersOnly": true,
    "items": {
     "cashews": {
@@ -1653,16 +1653,16 @@
      }
     },
     "paradeiser": {
-     "name": "Romatomaten",
-     "price": 0.99,
+     "name": "Strauchtomaten",
+     "price": 0.9,
      "qty": 500,
-     "was": 1.99,
+     "was": 1.5,
      "offer": {
       "adv": "Lidl",
-      "from": "2026-12-13",
-      "to": "2026-12-16",
+      "from": "2026-12-20",
+      "to": "2026-12-22",
       "loyalty": false,
-      "note": "Klasse I Je 500 g"
+      "note": "Klasse I Je kg"
      }
     },
     "lamm": {
@@ -1717,6 +1717,19 @@
       "note": "HINWEIS: MIT LIDL PLUS APP Je 500 g"
      }
     },
+    "milch": {
+     "name": "Salzburger Bergbauern H-Milch",
+     "price": 0.89,
+     "qty": 1000,
+     "was": 1.15,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-20",
+      "to": "2026-12-22",
+      "loyalty": false,
+      "note": "1,5 % oder 3,5 % je 1 Liter"
+     }
+    },
     "erdnuesse": {
      "name": "Alesto Inferno Erdnüsse",
      "price": 0.49,
@@ -1728,6 +1741,32 @@
       "to": "2026-12-19",
       "loyalty": true,
       "note": "HINWEIS: MIT LIDL PLUS APP 150 g"
+     }
+    },
+    "fenchel": {
+     "name": "Fenchel",
+     "price": 0.69,
+     "qty": 1,
+     "was": 0.99,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-20",
+      "to": "2026-12-22",
+      "loyalty": false,
+      "note": "Klasse I Je Stk."
+     }
+    },
+    "orange": {
+     "name": "Orangen",
+     "price": 1.99,
+     "qty": 2010,
+     "was": 3.49,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-20",
+      "to": "2026-12-22",
+      "loyalty": true,
+      "note": "HINWEIS: MIT LIDL PLUS APP Klasse I Je 2 kg"
      }
     },
     "rotwein": {
@@ -1746,7 +1785,7 @@
    }
   },
   "penny": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "offersOnly": true,
    "items": {
     "frischkaese": {
@@ -1777,15 +1816,15 @@
     },
     "huhn": {
      "name": "Federike Hühnerfilet",
-     "price": 7.49,
-     "qty": 1000,
-     "was": 11.48,
+     "price": 5.49,
+     "qty": 800,
+     "was": 9.18,
      "offer": {
       "adv": "PENNY",
-      "from": "2026-12-09",
-      "to": "2026-12-16",
+      "from": "2026-12-20",
+      "to": "2026-12-23",
       "loyalty": false,
-      "note": "natur 1kg"
+      "note": "pro Packung 800g"
      }
     },
     "rindsgulasch": {
@@ -1795,8 +1834,8 @@
      "was": 6.89,
      "offer": {
       "adv": "PENNY",
-      "from": "2026-12-09",
-      "to": "2026-12-16",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
       "loyalty": false,
       "note": "im Stück pro kg"
      }
@@ -1839,11 +1878,219 @@
       "loyalty": false,
       "note": "250 g"
      }
+    },
+    "faschiertes": {
+     "name": "Faschiertes gemischt",
+     "price": 2.75,
+     "qty": 500,
+     "was": 4.59,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "pro kg"
+     }
+    },
+    "weissfisch": {
+     "name": "Icewind Alaska Seelachs Blöcke",
+     "price": 3.49,
+     "qty": 400,
+     "was": 3.67,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "400 g"
+     }
+    },
+    "seelachs": {
+     "name": "Icewind Alaska Seelachs Blöcke",
+     "price": 3.49,
+     "qty": 400,
+     "was": 3.67,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "400 g"
+     }
+    },
+    "garnelen": {
+     "name": "Berida White Tiger Garnelen",
+     "price": 6.99,
+     "qty": 450,
+     "was": 9.18,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "450 g"
+     }
+    },
+    "schinken": {
+     "name": "Ich bin Österreich Beinschinken",
+     "price": 1.89,
+     "qty": 175,
+     "was": 2.29,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "HINWEIS: MIT PENNY GUTSCHEIN 1.70 € HINWEIS: MIT PENNY GUTSCHEIN 1.70 € Farmerschinken od. Barbecueschinken 175 g"
+     }
+    },
+    "cremefraiche": {
+     "name": "Ich bin Österreich Crème Fraîche",
+     "price": 0.79,
+     "qty": 150,
+     "was": 1.29,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "Natur od. Kräuter 150 g"
+     }
+    },
+    "pute": {
+     "name": "Delikatessa Putengeschnetzeltes",
+     "price": 3.29,
+     "qty": 300,
+     "was": 3.79,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "300 g"
+     }
+    },
+    "sauerrahm": {
+     "name": "Ich bin Österreich Sauerrahm",
+     "price": 0.69,
+     "qty": 250,
+     "was": 1.19,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-20",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "250 g"
+     }
+    },
+    "schnitzel": {
+     "name": "Ich bin Österreich Schweinsschnitzelfleisch",
+     "price": 4,
+     "qty": 500,
+     "was": 5.51,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "geschnitten od. im Stück, pro kg"
+     }
+    },
+    "schnitzelfleisch": {
+     "name": "Ich bin Österreich Schweinsschnitzelfleisch",
+     "price": 4,
+     "qty": 500,
+     "was": 5.51,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "geschnitten od. im Stück, pro kg"
+     }
+    },
+    "weisskraut": {
+     "name": "Ich bin Österreich Weisskraut",
+     "price": 0.89,
+     "qty": 1000,
+     "was": 1.19,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-20",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "od. Rotkraut Kl. I, pro kg"
+     }
+    },
+    "karotten": {
+     "name": "Ich bin Österreich Karotten",
+     "price": 0.99,
+     "qty": 1000,
+     "was": 1.49,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "Kl. I, pro Packung 1kg"
+     }
+    },
+    "salat": {
+     "name": "Eissalat",
+     "price": 0.89,
+     "qty": 1,
+     "was": 1.49,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "Kl. I, pro Stück"
+     }
+    },
+    "raeucherlachs": {
+     "name": "FjordGold Räucherlachs",
+     "price": 3.55,
+     "qty": 200,
+     "was": 4.99,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-20",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "200 g"
+     }
+    },
+    "aepfel": {
+     "name": "Ich bin Österreich Äpfel",
+     "price": 2.19,
+     "qty": 2009,
+     "was": 3.32,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "Kl. I, pro Tragetasche 2 kg"
+     }
+    },
+    "weisswein": {
+     "name": "Sonntaler Chardonnay",
+     "price": 2.99,
+     "qty": 749,
+     "was": 3.99,
+     "offer": {
+      "adv": "PENNY",
+      "from": "2026-12-16",
+      "to": "2026-12-23",
+      "loyalty": false,
+      "note": "Spätlese Weiss, Spätlese Rot od. Weissburgunder Qualitätswein 0,75 l"
+     }
     }
    }
   },
   "hofer": {
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "offersOnly": true,
    "items": {
     "pommes": {
