@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-12-14",
+ "fetched": "2026-12-16",
  "stores": {
   "billa": {
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -39,8 +39,7 @@
      "name": "BILLA Brokkoli",
      "price": 1.79,
      "qty": 500,
-     "date": "2026-12-01",
-     "was": 1.89
+     "date": "2026-12-01"
     },
     "weisskraut": {
      "name": "Da komm ich her! Weißkraut",
@@ -183,9 +182,16 @@
     },
     "huhn": {
      "name": "Clever Hendlfilet",
-     "price": 9.09,
+     "price": 6.99,
      "qty": 700,
-     "date": "2026-04-12"
+     "was": 9.09,
+     "offer": {
+      "adv": "BILLA PLUS",
+      "from": "2026-12-16",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "in Selbstbedienung, 700 g"
+     }
     },
     "penne": {
      "name": "Barilla Penne Rigate",
@@ -249,10 +255,17 @@
      "date": "2026-11-12"
     },
     "mais": {
-     "name": "BILLA Mais dampfgegart",
-     "price": 1.49,
-     "qty": 340,
-     "date": "2026-07-30"
+     "name": "Bonduelle Goldmais",
+     "price": 1.09,
+     "qty": 300,
+     "was": 2.19,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-16",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "und Hülsenfrüchte div. Sorten 300 g–400 g"
+     }
     },
     "passata": {
      "name": "Clever Passierte Tomaten",
@@ -468,10 +481,17 @@
      "date": "2026-10-14"
     },
     "orange": {
-     "name": "SanLucar Orangen",
-     "price": 2.49,
-     "qty": 1000,
-     "date": "2026-05-16"
+     "name": "Billa immer gut Orangen",
+     "price": 1.99,
+     "qty": 2010,
+     "was": 3.49,
+     "offer": {
+      "adv": "BILLA PLUS",
+      "from": "2026-12-16",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "2 kg"
+     }
     },
     "cremefraiche": {
      "name": "Clever Crème Fraîche Natur",
@@ -818,10 +838,17 @@
      "date": "2026-09-10"
     },
     "salat": {
-     "name": "Kopfsalat             Kl.1 Stk 1 STK",
-     "price": 1.51,
+     "name": "Spar Eisbergsalat",
+     "price": 1.19,
      "qty": 1,
-     "date": "2026-08-31"
+     "was": 1.69,
+     "offer": {
+      "adv": "SPAR",
+      "from": "2026-12-16",
+      "to": "2026-12-19",
+      "loyalty": true,
+      "note": "HINWEIS: MIT SPAR-APP-GUTSCHEIN  aus Spanien, Klasse 1 per Stk."
+     }
     },
     "gurke": {
      "name": "SPAR Gurke",
@@ -975,10 +1002,17 @@
      "date": "2026-04-14"
     },
     "huhn": {
-     "name": "SPAR Feinstes Geflügel Hendlfilet 2 Stück",
-     "price": 6.48,
-     "qty": 400,
-     "date": "2026-07-30"
+     "name": "S Budget Hühnerbrust Geschnetzeltes",
+     "price": 4.49,
+     "qty": 350,
+     "was": 4.99,
+     "offer": {
+      "adv": "SPAR-Gourmet",
+      "from": "2026-12-16",
+      "to": "2026-12-31",
+      "loyalty": false,
+      "note": "zu 100% aus Österreich, mit gentechnikfreiem Soja gefüttert, in Selbstbedienung, 350-g-Packung"
+     }
     },
     "penne": {
      "name": "DESPAR Penne Rigate",
@@ -1114,16 +1148,30 @@
      "date": "2025-08-28"
     },
     "speck": {
-     "name": "TANN Speckwürfel per KG",
-     "price": 2.74,
-     "qty": 125,
-     "date": "2023-11-18"
+     "name": "Tann Speckwürfel",
+     "price": 2.99,
+     "qty": 150,
+     "was": 3.39,
+     "offer": {
+      "adv": "SPAR",
+      "from": "2026-12-16",
+      "to": "2027-01-02",
+      "loyalty": false,
+      "note": "aus Österreich, küchenfertige Speckwürfel vom luftgetrockneten Selchkarree, gluten- und laktosefrei, 150-g-Pkg."
+     }
     },
     "schinken": {
-     "name": "TANN Toastschinken per KG",
-     "price": 1.64,
+     "name": "Tann Beinschinken",
+     "price": 1.35,
      "qty": 150,
-     "date": "2026-09-24"
+     "was": 1.8,
+     "offer": {
+      "adv": "INTERSPAR",
+      "from": "2026-12-16",
+      "to": "2027-01-02",
+      "loyalty": false,
+      "note": "aus Österreich Mild-würzig im Geschmack, leicht geräuchert. Ca. 800-g-Packung, per kg"
+     }
     },
     "knoedelbrot": {
      "name": "S-BUDGET Semmelwürfel",
@@ -1186,16 +1234,30 @@
      "date": "2024-05-02"
     },
     "rindsteak": {
-     "name": "TANN Rinds-Gustosteak SKIN ca. 350g",
-     "price": 8.1,
+     "name": "Tann Rumpsteak",
+     "price": 7.5,
      "qty": 300,
-     "date": "2025-09-08"
+     "was": 9,
+     "offer": {
+      "adv": "SPAR-Gourmet",
+      "from": "2026-12-16",
+      "to": "2026-12-31",
+      "loyalty": false,
+      "note": "oder Ribeye-Steak aus Niederösterreich, von der Kalbin, geschnitten, zart gereift, in Bedienung, per Kilo"
+     }
     },
     "avocado": {
-     "name": "S-BUDGET Avocado genussreif",
-     "price": 0.99,
+     "name": "S Budget Avocado",
+     "price": 0.74,
      "qty": 1,
-     "date": "2026-09-20"
+     "was": 1.29,
+     "offer": {
+      "adv": "INTERSPAR",
+      "from": "2026-12-13",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "genussreif Klasse 1, aus Spanien, per Stück, Niedrigster 30-Tage-Preis 1,-"
+     }
     },
     "spargel": {
      "name": "Spargel grün 500 G",
@@ -1318,10 +1380,17 @@
      "date": "2020-09-28"
     },
     "huhnkeulen": {
-     "name": "S-BUDGET Maishendl Unterkeulen",
-     "price": 7.19,
+     "name": "S Budget Hendl Unterkeulen",
+     "price": 4.99,
      "qty": 800,
-     "date": "2026-09-03"
+     "was": 7.19,
+     "offer": {
+      "adv": "SPAR",
+      "from": "2026-12-16",
+      "to": "2027-01-02",
+      "loyalty": false,
+      "note": "aus Österreich, in Selbstbedienung, 800 g"
+     }
     },
     "bratwurst": {
      "name": "S-BUDGET Bratwürstel XXL",
@@ -1610,7 +1679,7 @@
    }
   },
   "lidl": {
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "offersOnly": true,
    "items": {
     "cashews": {
@@ -1785,7 +1854,7 @@
    }
   },
   "penny": {
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "offersOnly": true,
    "items": {
     "frischkaese": {
@@ -2090,7 +2159,7 @@
    }
   },
   "hofer": {
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "offersOnly": true,
    "items": {
     "pommes": {
@@ -2195,6 +2264,136 @@
       "to": "2026-12-17",
       "loyalty": false,
       "note": "250 g"
+     }
+    },
+    "huhn": {
+     "name": "XXL Hendlbrustfilet",
+     "price": 3.08,
+     "qty": 400,
+     "was": 4.39,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-20",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "natur per kg"
+     }
+    },
+    "raeucherlachs": {
+     "name": "Almare Räucherlachs",
+     "price": 3.49,
+     "qty": 200,
+     "was": 4.99,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-17",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "200 g per Packung"
+     }
+    },
+    "avocado": {
+     "name": "Avocado",
+     "price": 1.49,
+     "qty": 2,
+     "was": 2.38,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-20",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "Genussreif Klasse I 2 Stück"
+     }
+    },
+    "aepfel": {
+     "name": "Äpfel Berggolden",
+     "price": 1.29,
+     "qty": 1000,
+     "was": 1.99,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-20",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "aus Österreich per kg"
+     }
+    },
+    "rotwein": {
+     "name": "Rotwein Cuvée",
+     "price": 1.49,
+     "qty": 1000,
+     "was": 2.29,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-17",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "12,5% Vol. 1 l"
+     }
+    },
+    "schinken": {
+     "name": "Sonnhof Toastschinken",
+     "price": 1.74,
+     "qty": 200,
+     "was": 2.49,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-17",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "200 g"
+     }
+    },
+    "bratwurst": {
+     "name": "Sonnhof Schweinsbratwürstel",
+     "price": 2.65,
+     "qty": 360,
+     "was": 3.79,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-17",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "360 g"
+     }
+    },
+    "blaetterteig": {
+     "name": "Good Choice Blätterteig",
+     "price": 0.69,
+     "qty": 275,
+     "was": 0.99,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-17",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "275 g"
+     }
+    },
+    "topfen": {
+     "name": "Milsani Speisetopfen",
+     "price": 0.79,
+     "qty": 250,
+     "was": 1.19,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-17",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "250 g"
+     }
+    },
+    "weisswein": {
+     "name": "Grüner Veltliner",
+     "price": 1.49,
+     "qty": 1000,
+     "was": 2.99,
+     "offer": {
+      "adv": "HOFER",
+      "from": "2026-12-17",
+      "to": "2026-12-19",
+      "loyalty": false,
+      "note": "11,5% Vol. 1 l"
      }
     }
    }
