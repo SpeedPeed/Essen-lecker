@@ -377,10 +377,17 @@
      "date": "2026-11-22"
     },
     "blaetterteig": {
-     "name": "Clever Blätterteig",
+     "name": "Tante Fanny Blätterteig",
      "price": 0.99,
-     "qty": 275,
-     "date": "2026-08-27"
+     "qty": 300,
+     "was": 1.99,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-16",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "300 g"
+     }
     },
     "frischkaese": {
      "name": "Clever Frischkäse Natur",
@@ -407,10 +414,17 @@
      "date": "2026-11-22"
     },
     "rindsteak": {
-     "name": "Clever Hüftsteak vom Rind",
-     "price": 7.8,
+     "name": "Clever Rumpsteak",
+     "price": 7.5,
      "qty": 300,
-     "date": "2026-09-24"
+     "was": 7.8,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-16",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "oder Rib Eye Steak in Selbstbedienung, per Kilo"
+     }
     },
     "avocado": {
      "name": "Clever Avocado",
@@ -462,6 +476,12 @@
      "date": "2026-12-06",
      "was": 3.32
     },
+    "chilischote": {
+     "name": "SanLucar Pfefferoni Chili Mix",
+     "price": 1.99,
+     "qty": 75,
+     "date": "2024-12-03"
+    },
     "rucola": {
      "name": "Simply Good Rucola Salat",
      "price": 1.7,
@@ -486,7 +506,7 @@
      "qty": 2010,
      "was": 3.49,
      "offer": {
-      "adv": "BILLA PLUS",
+      "adv": "BILLA",
       "from": "2026-12-16",
       "to": "2026-12-24",
       "loyalty": false,
@@ -596,10 +616,17 @@
      "date": "2026-11-22"
     },
     "lachs": {
-     "name": "Clever Wildlachsfilet ohne Haut",
-     "price": 4.49,
-     "qty": 250,
-     "date": "2026-11-22"
+     "name": "Clever Lachsfilet",
+     "price": 4.99,
+     "qty": 300,
+     "was": 6.59,
+     "offer": {
+      "adv": "BILLA",
+      "from": "2026-12-16",
+      "to": "2026-12-24",
+      "loyalty": false,
+      "note": "300 g"
+     }
     },
     "garnelen": {
      "name": "Clever Riesengarnelen geschält",
