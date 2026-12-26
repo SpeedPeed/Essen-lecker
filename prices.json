@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-12-25",
+ "fetched": "2026-12-26",
  "stores": {
   "billa": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -412,8 +412,7 @@
      "name": "Baguette",
      "price": 0.99,
      "qty": 400,
-     "date": "2026-12-11",
-     "was": 1.49
+     "date": "2026-12-11"
     },
     "toastbrot": {
      "name": "Clever Weizentoast",
@@ -696,8 +695,7 @@
      "name": "Clever Haferflocken Kernig",
      "price": 0.69,
      "qty": 500,
-     "date": "2026-12-11",
-     "was": 0.79
+     "date": "2026-12-11"
     },
     "polenta": {
      "name": "BILLA Polenta",
@@ -1658,7 +1656,7 @@
    }
   },
   "lidl": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "offersOnly": true,
    "items": {
     "avocado": {
@@ -1755,7 +1753,7 @@
    }
   },
   "penny": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "offersOnly": true,
    "items": {
     "raeucherlachs": {
@@ -1956,7 +1954,7 @@
    }
   },
   "hofer": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "offersOnly": true,
    "items": {
     "mais": {
@@ -2001,7 +1999,7 @@
    }
   },
   "adeg": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "offersOnly": true,
    "items": {
     "rotwein": {
