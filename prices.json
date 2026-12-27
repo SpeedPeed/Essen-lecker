@@ -1,9 +1,9 @@
 {
  "source": "heisse-preise.io + marktguru.at",
- "fetched": "2026-12-26",
+ "fetched": "2026-12-27",
  "stores": {
   "billa": {
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "items": {
     "erdaepfel": {
      "name": "Wunderlinge Erdäpfel",
@@ -939,10 +939,17 @@
      "date": "2025-05-14"
     },
     "sauerrahm": {
-     "name": "SPAR Sauerrahm 18% Fett",
-     "price": 0.89,
+     "name": "Spar Sauerrahm",
+     "price": 0.72,
      "qty": 250,
-     "date": "2023-04-14"
+     "was": 1.09,
+     "offer": {
+      "adv": "SPAR",
+      "from": "2026-12-27",
+      "to": "2027-01-02",
+      "loyalty": false,
+      "note": "24% Fett, mit 100% Milch aus Österreich, 250 g"
+     }
     },
     "milch": {
      "name": "S-BUDGET Vollmilch 3,5% Fett länger frisch",
@@ -1656,7 +1663,7 @@
    }
   },
   "lidl": {
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "offersOnly": true,
    "items": {
     "avocado": {
@@ -1749,11 +1756,128 @@
       "loyalty": false,
       "note": "Mit Dip, 250 g"
      }
+    },
+    "milch": {
+     "name": "Milbona H-Milch",
+     "price": 0.79,
+     "qty": 1000,
+     "was": 1.15,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2027-01-01",
+      "to": "2027-01-02",
+      "loyalty": false,
+      "note": "1,5 % oder 3,5 % Fett 1 l"
+     }
+    },
+    "mozzarella": {
+     "name": "Milbona Mozzarella",
+     "price": 0.65,
+     "qty": 125,
+     "was": 0.75,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2027-01-01",
+      "to": "2027-01-02",
+      "loyalty": false,
+      "note": "Classic oder light Je 125 g."
+     }
+    },
+    "schinken": {
+     "name": "Wiesentaler Toastschinken",
+     "price": 1.99,
+     "qty": 200,
+     "was": 2.49,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2027-01-01",
+      "to": "2027-01-02",
+      "loyalty": false,
+      "note": "Je 200 g"
+     }
+    },
+    "butter": {
+     "name": "Milbona Teebutter",
+     "price": 0.99,
+     "qty": 250,
+     "was": 2.48,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-29",
+      "to": "2026-12-31",
+      "loyalty": false,
+      "note": "je 250 g"
+     }
+    },
+    "sauerrahm": {
+     "name": "Alpengut Sauerrahm",
+     "price": 0.79,
+     "qty": 250,
+     "was": 0.99,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-29",
+      "to": "2026-12-31",
+      "loyalty": false,
+      "note": "Je 250 g."
+     }
+    },
+    "cherryparadeiser": {
+     "name": "Cherrytomaten",
+     "price": 1,
+     "qty": 250,
+     "was": 1.5,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-29",
+      "to": "2027-01-02",
+      "loyalty": false,
+      "note": "Klasse I 250g"
+     }
+    },
+    "baguette": {
+     "name": "Baguette",
+     "price": 0.42,
+     "qty": 250,
+     "was": 0.84,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-29",
+      "to": "2026-12-31",
+      "loyalty": true,
+      "note": "HINWEIS: MIT LIDL PLUS APP Je 250 g"
+     }
+    },
+    "lachs": {
+     "name": "XXL Lachsfilet",
+     "price": 3.75,
+     "qty": 250,
+     "was": 4,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-29",
+      "to": "2026-12-31",
+      "loyalty": false,
+      "note": "im Ganzen, Mit Haut, per kg"
+     }
+    },
+    "putenbrust": {
+     "name": "XXL Putenbrustschnitzel",
+     "price": 3.4,
+     "qty": 400,
+     "was": 4.89,
+     "offer": {
+      "adv": "Lidl",
+      "from": "2026-12-29",
+      "to": "2026-12-31",
+      "loyalty": false,
+      "note": "Familienpackung, per kg"
+     }
     }
    }
   },
   "penny": {
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "offersOnly": true,
    "items": {
     "raeucherlachs": {
@@ -1954,7 +2078,7 @@
    }
   },
   "hofer": {
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "offersOnly": true,
    "items": {
     "mais": {
@@ -1999,7 +2123,7 @@
    }
   },
   "adeg": {
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "offersOnly": true,
    "items": {
     "rotwein": {
